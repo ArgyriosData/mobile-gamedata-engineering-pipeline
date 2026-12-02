@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: mart_players_by_acquisition
+    description: "Number of players grouped by acquisition source."
+
+  - name: mart_players_by_country
+    description: "Number of players grouped by country."
+
+  - name: mart_paying_players_by_acquisition
+    description: "Number of paying players grouped by acquisition source."
+
+  - name: mart_paying_vs_total_players
+    description: "Comparison of total players and paying players by acquisition source."
+
+  - name: mart_revenue_by_acquisition
+    description: "Revenue and average revenue per paying user (ARPPU) grouped by acquisition source."

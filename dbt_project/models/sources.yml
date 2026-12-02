@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: main
+    tables:
+      - name: players
+      - name: events
+      - name: activity
+      - name: purchases
+

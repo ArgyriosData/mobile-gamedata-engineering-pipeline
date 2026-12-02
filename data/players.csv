@@ -1,0 +1,5001 @@
+player_id,install_date,country,acquisition_source,device
+1,2026-01-03,Greece,Paid Social,iOS
+2,2026-01-24,USA,Search Ads,Android
+3,2026-01-20,Spain,Organic,Android
+4,2026-01-14,France,Paid Social,iOS
+5,2026-01-13,UK,Paid Social,Android
+6,2026-01-26,Greece,Search Ads,Android
+7,2026-01-03,Spain,Referral,iOS
+8,2026-01-21,Spain,Search Ads,Android
+9,2026-01-07,USA,Paid Social,iOS
+10,2026-01-03,USA,Paid Social,iOS
+11,2026-01-16,Germany,Paid Social,Android
+12,2026-01-30,Germany,Paid Social,Android
+13,2026-01-23,Greece,Organic,Android
+14,2026-01-23,Greece,Search Ads,iOS
+15,2026-01-22,UK,Search Ads,Android
+16,2026-01-24,France,Paid Social,iOS
+17,2026-01-16,Greece,Referral,Android
+18,2026-01-04,UK,Search Ads,Android
+19,2026-01-26,USA,Paid Social,Android
+20,2026-01-14,UK,Organic,Android
+21,2026-01-16,UK,Organic,Android
+22,2026-01-12,USA,Paid Social,Android
+23,2026-01-06,Germany,Paid Social,iOS
+24,2026-01-28,USA,Organic,Android
+25,2026-01-24,Spain,Organic,iOS
+26,2026-01-20,UK,Organic,Android
+27,2026-01-13,Spain,Search Ads,iOS
+28,2026-01-25,Spain,Search Ads,Android
+29,2026-01-17,France,Paid Social,iOS
+30,2026-01-14,USA,Organic,Android
+31,2026-01-14,USA,Organic,Android
+32,2026-01-07,USA,Organic,Android
+33,2026-01-03,USA,Paid Social,Android
+34,2026-01-17,Greece,Organic,Android
+35,2026-01-27,Spain,Paid Social,Android
+36,2026-01-02,USA,Referral,iOS
+37,2026-01-26,France,Paid Social,Android
+38,2026-01-25,Germany,Search Ads,Android
+39,2026-01-09,Greece,Organic,iOS
+40,2026-01-19,USA,Organic,iOS
+41,2026-01-05,USA,Referral,Android
+42,2026-01-23,Germany,Paid Social,Android
+43,2026-01-22,UK,Paid Social,Android
+44,2026-01-11,UK,Referral,Android
+45,2026-01-03,USA,Paid Social,Android
+46,2026-01-30,Germany,Paid Social,iOS
+47,2026-01-14,Spain,Paid Social,iOS
+48,2026-01-27,UK,Organic,Android
+49,2026-01-21,UK,Organic,Android
+50,2026-01-24,UK,Organic,Android
+51,2026-01-23,USA,Referral,Android
+52,2026-01-06,Germany,Search Ads,Android
+53,2026-01-11,USA,Organic,iOS
+54,2026-01-15,Spain,Organic,Android
+55,2026-01-15,UK,Search Ads,iOS
+56,2026-01-02,USA,Referral,Android
+57,2026-01-17,Greece,Organic,Android
+58,2026-01-05,UK,Paid Social,Android
+59,2026-01-23,Germany,Referral,iOS
+60,2026-01-21,Greece,Referral,Android
+61,2026-01-28,USA,Referral,Android
+62,2026-01-23,USA,Organic,Android
+63,2026-01-11,USA,Organic,iOS
+64,2026-01-30,USA,Paid Social,iOS
+65,2026-01-13,USA,Organic,Android
+66,2026-01-10,Germany,Referral,Android
+67,2026-01-28,Greece,Organic,Android
+68,2026-01-12,Greece,Paid Social,Android
+69,2026-01-03,USA,Referral,iOS
+70,2026-01-15,Spain,Referral,Android
+71,2026-01-24,Greece,Search Ads,iOS
+72,2026-01-06,USA,Referral,iOS
+73,2026-01-14,France,Organic,iOS
+74,2026-01-04,France,Paid Social,Android
+75,2026-01-21,USA,Organic,iOS
+76,2026-01-15,USA,Referral,Android
+77,2026-01-10,USA,Referral,Android
+78,2026-01-07,France,Organic,iOS
+79,2026-01-17,Greece,Organic,Android
+80,2026-01-21,Spain,Paid Social,Android
+81,2026-01-29,Greece,Organic,Android
+82,2026-01-14,France,Search Ads,Android
+83,2026-01-05,Greece,Organic,iOS
+84,2026-01-25,UK,Search Ads,iOS
+85,2026-01-19,Greece,Paid Social,iOS
+86,2026-01-22,Germany,Paid Social,Android
+87,2026-01-03,UK,Organic,Android
+88,2026-01-10,UK,Referral,Android
+89,2026-01-24,Germany,Paid Social,Android
+90,2026-01-25,Germany,Paid Social,iOS
+91,2026-01-14,France,Paid Social,iOS
+92,2026-01-25,France,Referral,iOS
+93,2026-01-26,USA,Search Ads,iOS
+94,2026-01-12,Greece,Search Ads,Android
+95,2026-01-27,UK,Paid Social,iOS
+96,2026-01-09,Spain,Referral,iOS
+97,2026-01-08,Greece,Organic,iOS
+98,2026-01-21,Germany,Search Ads,Android
+99,2026-01-20,Spain,Paid Social,iOS
+100,2026-01-05,Spain,Paid Social,Android
+101,2026-01-25,Germany,Referral,iOS
+102,2026-01-06,USA,Referral,iOS
+103,2026-01-25,Germany,Paid Social,iOS
+104,2026-01-01,France,Paid Social,Android
+105,2026-01-24,Greece,Referral,Android
+106,2026-01-24,Greece,Referral,iOS
+107,2026-01-24,USA,Search Ads,iOS
+108,2026-01-20,UK,Organic,iOS
+109,2026-01-15,USA,Paid Social,Android
+110,2026-01-22,Germany,Referral,iOS
+111,2026-01-09,France,Search Ads,iOS
+112,2026-01-24,France,Search Ads,Android
+113,2026-01-17,Germany,Search Ads,Android
+114,2026-01-14,France,Paid Social,iOS
+115,2026-01-16,UK,Paid Social,Android
+116,2026-01-18,Germany,Search Ads,iOS
+117,2026-01-02,UK,Organic,Android
+118,2026-01-05,France,Search Ads,Android
+119,2026-01-08,France,Search Ads,Android
+120,2026-01-04,Spain,Search Ads,iOS
+121,2026-01-14,France,Paid Social,iOS
+122,2026-01-21,Spain,Search Ads,iOS
+123,2026-01-20,UK,Organic,iOS
+124,2026-01-15,Spain,Organic,Android
+125,2026-01-26,USA,Paid Social,iOS
+126,2026-01-17,Germany,Organic,Android
+127,2026-01-03,USA,Referral,Android
+128,2026-01-23,UK,Referral,Android
+129,2026-01-18,UK,Organic,Android
+130,2026-01-20,UK,Search Ads,iOS
+131,2026-01-17,Greece,Paid Social,Android
+132,2026-01-17,Germany,Search Ads,iOS
+133,2026-01-03,France,Referral,iOS
+134,2026-01-17,USA,Paid Social,Android
+135,2026-01-24,USA,Organic,Android
+136,2026-01-10,Germany,Organic,iOS
+137,2026-01-19,Germany,Paid Social,Android
+138,2026-01-01,UK,Referral,iOS
+139,2026-01-11,France,Paid Social,Android
+140,2026-01-14,UK,Paid Social,Android
+141,2026-01-30,USA,Organic,Android
+142,2026-01-07,France,Referral,Android
+143,2026-01-09,USA,Paid Social,Android
+144,2026-01-13,France,Search Ads,Android
+145,2026-01-30,UK,Search Ads,Android
+146,2026-01-26,France,Organic,iOS
+147,2026-01-02,USA,Organic,Android
+148,2026-01-08,France,Paid Social,Android
+149,2026-01-25,USA,Paid Social,Android
+150,2026-01-02,France,Search Ads,Android
+151,2026-01-26,Spain,Search Ads,Android
+152,2026-01-09,Germany,Organic,iOS
+153,2026-01-28,France,Paid Social,Android
+154,2026-01-09,USA,Organic,iOS
+155,2026-01-14,Germany,Organic,Android
+156,2026-01-20,Spain,Search Ads,Android
+157,2026-01-04,Germany,Search Ads,Android
+158,2026-01-17,USA,Search Ads,iOS
+159,2026-01-16,Greece,Organic,iOS
+160,2026-01-24,UK,Paid Social,Android
+161,2026-01-30,France,Paid Social,iOS
+162,2026-01-20,Germany,Referral,Android
+163,2026-01-13,Germany,Search Ads,Android
+164,2026-01-13,UK,Referral,iOS
+165,2026-01-13,Germany,Organic,Android
+166,2026-01-25,France,Paid Social,Android
+167,2026-01-10,France,Search Ads,Android
+168,2026-01-06,Greece,Paid Social,iOS
+169,2026-01-11,USA,Paid Social,Android
+170,2026-01-01,Germany,Paid Social,iOS
+171,2026-01-04,USA,Referral,Android
+172,2026-01-03,Germany,Organic,iOS
+173,2026-01-24,Germany,Referral,Android
+174,2026-01-22,Germany,Paid Social,iOS
+175,2026-01-21,USA,Paid Social,Android
+176,2026-01-14,USA,Paid Social,Android
+177,2026-01-22,Germany,Organic,Android
+178,2026-01-05,France,Referral,iOS
+179,2026-01-28,USA,Referral,Android
+180,2026-01-16,UK,Referral,Android
+181,2026-01-29,France,Referral,iOS
+182,2026-01-05,France,Search Ads,Android
+183,2026-01-15,UK,Paid Social,Android
+184,2026-01-21,USA,Referral,Android
+185,2026-01-15,UK,Organic,Android
+186,2026-01-14,USA,Search Ads,Android
+187,2026-01-05,UK,Paid Social,iOS
+188,2026-01-12,USA,Search Ads,Android
+189,2026-01-08,UK,Paid Social,Android
+190,2026-01-10,USA,Paid Social,iOS
+191,2026-01-21,Spain,Organic,Android
+192,2026-01-19,Germany,Paid Social,Android
+193,2026-01-19,France,Paid Social,iOS
+194,2026-01-11,Spain,Organic,Android
+195,2026-01-29,France,Organic,Android
+196,2026-01-03,UK,Paid Social,iOS
+197,2026-01-11,France,Paid Social,iOS
+198,2026-01-04,Greece,Search Ads,iOS
+199,2026-01-11,Germany,Organic,iOS
+200,2026-01-29,France,Paid Social,Android
+201,2026-01-11,USA,Organic,Android
+202,2026-01-28,USA,Paid Social,iOS
+203,2026-01-15,Germany,Paid Social,iOS
+204,2026-01-21,France,Paid Social,iOS
+205,2026-01-14,USA,Paid Social,Android
+206,2026-01-08,Germany,Paid Social,iOS
+207,2026-01-23,France,Organic,Android
+208,2026-01-30,UK,Paid Social,Android
+209,2026-01-08,UK,Paid Social,Android
+210,2026-01-24,USA,Search Ads,Android
+211,2026-01-08,Spain,Paid Social,iOS
+212,2026-01-22,UK,Search Ads,Android
+213,2026-01-24,UK,Paid Social,iOS
+214,2026-01-14,Greece,Organic,Android
+215,2026-01-23,France,Organic,Android
+216,2026-01-09,UK,Organic,Android
+217,2026-01-03,USA,Paid Social,Android
+218,2026-01-03,Spain,Search Ads,iOS
+219,2026-01-14,Greece,Search Ads,Android
+220,2026-01-28,USA,Paid Social,Android
+221,2026-01-04,USA,Organic,Android
+222,2026-01-14,France,Referral,Android
+223,2026-01-22,Germany,Organic,Android
+224,2026-01-07,Germany,Paid Social,iOS
+225,2026-01-22,UK,Referral,Android
+226,2026-01-10,USA,Paid Social,Android
+227,2026-01-25,France,Organic,iOS
+228,2026-01-18,Greece,Organic,iOS
+229,2026-01-17,Germany,Paid Social,Android
+230,2026-01-06,France,Organic,iOS
+231,2026-01-14,Greece,Search Ads,iOS
+232,2026-01-26,UK,Paid Social,Android
+233,2026-01-01,USA,Paid Social,Android
+234,2026-01-23,UK,Organic,iOS
+235,2026-01-15,UK,Search Ads,iOS
+236,2026-01-22,Germany,Paid Social,iOS
+237,2026-01-20,UK,Search Ads,Android
+238,2026-01-13,USA,Paid Social,iOS
+239,2026-01-10,USA,Organic,Android
+240,2026-01-19,USA,Paid Social,iOS
+241,2026-01-05,Greece,Paid Social,iOS
+242,2026-01-18,France,Paid Social,Android
+243,2026-01-03,UK,Search Ads,Android
+244,2026-01-20,France,Referral,Android
+245,2026-01-19,Germany,Search Ads,iOS
+246,2026-01-03,France,Paid Social,Android
+247,2026-01-23,UK,Paid Social,iOS
+248,2026-01-13,UK,Paid Social,Android
+249,2026-01-24,Germany,Organic,Android
+250,2026-01-02,Greece,Search Ads,Android
+251,2026-01-06,UK,Referral,iOS
+252,2026-01-15,USA,Organic,Android
+253,2026-01-06,France,Referral,Android
+254,2026-01-10,Greece,Search Ads,Android
+255,2026-01-20,France,Paid Social,iOS
+256,2026-01-05,France,Referral,iOS
+257,2026-01-21,France,Organic,Android
+258,2026-01-04,USA,Organic,Android
+259,2026-01-06,USA,Paid Social,Android
+260,2026-01-18,USA,Paid Social,Android
+261,2026-01-24,USA,Paid Social,iOS
+262,2026-01-06,Spain,Referral,Android
+263,2026-01-09,Greece,Organic,Android
+264,2026-01-28,UK,Organic,iOS
+265,2026-01-30,Greece,Paid Social,Android
+266,2026-01-18,Spain,Organic,Android
+267,2026-01-14,Germany,Search Ads,Android
+268,2026-01-11,USA,Paid Social,Android
+269,2026-01-19,France,Referral,iOS
+270,2026-01-18,Spain,Search Ads,Android
+271,2026-01-09,UK,Organic,Android
+272,2026-01-01,France,Organic,Android
+273,2026-01-05,France,Organic,iOS
+274,2026-01-29,Greece,Referral,Android
+275,2026-01-13,France,Search Ads,Android
+276,2026-01-15,Germany,Paid Social,Android
+277,2026-01-15,USA,Organic,Android
+278,2026-01-24,USA,Referral,Android
+279,2026-01-02,UK,Organic,Android
+280,2026-01-03,Greece,Search Ads,iOS
+281,2026-01-09,Greece,Search Ads,Android
+282,2026-01-15,Greece,Organic,iOS
+283,2026-01-21,USA,Paid Social,Android
+284,2026-01-15,Germany,Organic,Android
+285,2026-01-14,UK,Paid Social,Android
+286,2026-01-29,USA,Referral,Android
+287,2026-01-05,USA,Search Ads,iOS
+288,2026-01-18,USA,Search Ads,iOS
+289,2026-01-17,Spain,Paid Social,iOS
+290,2026-01-15,Germany,Organic,Android
+291,2026-01-25,France,Search Ads,iOS
+292,2026-01-09,Greece,Paid Social,Android
+293,2026-01-29,USA,Organic,Android
+294,2026-01-10,Spain,Paid Social,Android
+295,2026-01-17,France,Paid Social,Android
+296,2026-01-16,USA,Search Ads,iOS
+297,2026-01-26,USA,Organic,iOS
+298,2026-01-14,Germany,Referral,Android
+299,2026-01-09,USA,Paid Social,Android
+300,2026-01-01,France,Organic,iOS
+301,2026-01-11,Spain,Organic,iOS
+302,2026-01-25,Germany,Search Ads,iOS
+303,2026-01-01,Greece,Paid Social,Android
+304,2026-01-27,USA,Paid Social,Android
+305,2026-01-17,Greece,Organic,iOS
+306,2026-01-05,UK,Search Ads,Android
+307,2026-01-10,UK,Search Ads,iOS
+308,2026-01-17,USA,Paid Social,iOS
+309,2026-01-10,UK,Referral,iOS
+310,2026-01-04,UK,Organic,Android
+311,2026-01-20,Greece,Organic,iOS
+312,2026-01-21,France,Paid Social,iOS
+313,2026-01-04,USA,Search Ads,Android
+314,2026-01-09,Greece,Organic,Android
+315,2026-01-08,Greece,Paid Social,Android
+316,2026-01-20,USA,Paid Social,Android
+317,2026-01-22,UK,Paid Social,iOS
+318,2026-01-22,USA,Search Ads,iOS
+319,2026-01-29,Germany,Referral,Android
+320,2026-01-24,Spain,Paid Social,Android
+321,2026-01-10,UK,Paid Social,Android
+322,2026-01-04,USA,Paid Social,Android
+323,2026-01-19,Greece,Paid Social,Android
+324,2026-01-28,Spain,Organic,iOS
+325,2026-01-30,Spain,Referral,iOS
+326,2026-01-07,USA,Organic,iOS
+327,2026-01-08,Germany,Search Ads,iOS
+328,2026-01-02,UK,Organic,Android
+329,2026-01-05,France,Search Ads,iOS
+330,2026-01-17,USA,Organic,Android
+331,2026-01-17,UK,Referral,Android
+332,2026-01-12,Germany,Search Ads,Android
+333,2026-01-10,Germany,Organic,Android
+334,2026-01-25,France,Search Ads,Android
+335,2026-01-14,USA,Paid Social,Android
+336,2026-01-25,USA,Paid Social,Android
+337,2026-01-29,USA,Organic,iOS
+338,2026-01-10,UK,Search Ads,Android
+339,2026-01-07,Germany,Search Ads,Android
+340,2026-01-29,Greece,Paid Social,iOS
+341,2026-01-20,France,Referral,Android
+342,2026-01-09,Germany,Organic,Android
+343,2026-01-19,Germany,Organic,iOS
+344,2026-01-16,UK,Paid Social,Android
+345,2026-01-28,UK,Organic,Android
+346,2026-01-08,USA,Organic,Android
+347,2026-01-30,UK,Paid Social,Android
+348,2026-01-29,Greece,Organic,iOS
+349,2026-01-06,France,Organic,Android
+350,2026-01-05,Germany,Search Ads,iOS
+351,2026-01-16,Germany,Paid Social,iOS
+352,2026-01-02,Germany,Search Ads,iOS
+353,2026-01-09,France,Paid Social,Android
+354,2026-01-14,UK,Paid Social,Android
+355,2026-01-30,France,Organic,iOS
+356,2026-01-30,Spain,Search Ads,iOS
+357,2026-01-05,USA,Organic,Android
+358,2026-01-27,Germany,Organic,Android
+359,2026-01-03,USA,Search Ads,iOS
+360,2026-01-23,Germany,Search Ads,Android
+361,2026-01-26,Germany,Paid Social,Android
+362,2026-01-27,USA,Organic,iOS
+363,2026-01-07,UK,Organic,Android
+364,2026-01-27,Greece,Paid Social,Android
+365,2026-01-04,Germany,Search Ads,iOS
+366,2026-01-16,Greece,Paid Social,iOS
+367,2026-01-15,Germany,Organic,Android
+368,2026-01-10,USA,Organic,iOS
+369,2026-01-01,Spain,Paid Social,Android
+370,2026-01-24,Greece,Search Ads,Android
+371,2026-01-11,USA,Organic,iOS
+372,2026-01-20,Germany,Organic,Android
+373,2026-01-13,Greece,Organic,Android
+374,2026-01-12,UK,Organic,iOS
+375,2026-01-27,Greece,Paid Social,Android
+376,2026-01-03,UK,Organic,Android
+377,2026-01-23,UK,Paid Social,iOS
+378,2026-01-23,Germany,Search Ads,Android
+379,2026-01-12,USA,Referral,iOS
+380,2026-01-08,Greece,Referral,Android
+381,2026-01-01,UK,Organic,Android
+382,2026-01-29,Greece,Organic,iOS
+383,2026-01-29,USA,Paid Social,Android
+384,2026-01-08,UK,Search Ads,iOS
+385,2026-01-01,USA,Organic,iOS
+386,2026-01-04,UK,Paid Social,iOS
+387,2026-01-03,Greece,Organic,Android
+388,2026-01-25,Spain,Organic,Android
+389,2026-01-27,Greece,Search Ads,iOS
+390,2026-01-05,Greece,Search Ads,Android
+391,2026-01-23,Greece,Paid Social,iOS
+392,2026-01-06,Spain,Referral,iOS
+393,2026-01-12,USA,Organic,Android
+394,2026-01-18,USA,Organic,Android
+395,2026-01-22,Spain,Paid Social,iOS
+396,2026-01-27,Greece,Search Ads,Android
+397,2026-01-02,Spain,Paid Social,Android
+398,2026-01-06,UK,Organic,Android
+399,2026-01-09,USA,Referral,iOS
+400,2026-01-10,Germany,Paid Social,Android
+401,2026-01-30,Germany,Paid Social,Android
+402,2026-01-24,Spain,Paid Social,iOS
+403,2026-01-10,Greece,Referral,iOS
+404,2026-01-30,Spain,Search Ads,iOS
+405,2026-01-15,Germany,Referral,Android
+406,2026-01-16,USA,Organic,iOS
+407,2026-01-14,Spain,Paid Social,iOS
+408,2026-01-05,Greece,Search Ads,iOS
+409,2026-01-29,Spain,Paid Social,Android
+410,2026-01-01,USA,Paid Social,Android
+411,2026-01-06,USA,Referral,Android
+412,2026-01-07,Greece,Organic,Android
+413,2026-01-09,USA,Paid Social,Android
+414,2026-01-04,USA,Referral,iOS
+415,2026-01-01,Germany,Referral,Android
+416,2026-01-21,UK,Referral,iOS
+417,2026-01-30,UK,Referral,Android
+418,2026-01-04,France,Organic,iOS
+419,2026-01-09,Greece,Referral,Android
+420,2026-01-16,USA,Paid Social,iOS
+421,2026-01-28,Spain,Search Ads,Android
+422,2026-01-21,Greece,Paid Social,iOS
+423,2026-01-23,UK,Search Ads,Android
+424,2026-01-18,USA,Paid Social,Android
+425,2026-01-13,Greece,Search Ads,iOS
+426,2026-01-06,USA,Organic,Android
+427,2026-01-26,USA,Organic,iOS
+428,2026-01-25,USA,Paid Social,Android
+429,2026-01-01,Germany,Organic,Android
+430,2026-01-22,USA,Search Ads,Android
+431,2026-01-03,USA,Organic,Android
+432,2026-01-23,UK,Paid Social,Android
+433,2026-01-25,USA,Organic,Android
+434,2026-01-04,France,Organic,iOS
+435,2026-01-14,USA,Paid Social,iOS
+436,2026-01-04,Germany,Paid Social,Android
+437,2026-01-18,UK,Organic,Android
+438,2026-01-28,Greece,Organic,Android
+439,2026-01-03,UK,Organic,iOS
+440,2026-01-12,Greece,Paid Social,Android
+441,2026-01-30,Spain,Organic,iOS
+442,2026-01-10,UK,Paid Social,Android
+443,2026-01-04,France,Search Ads,iOS
+444,2026-01-15,UK,Paid Social,iOS
+445,2026-01-16,UK,Paid Social,Android
+446,2026-01-20,Germany,Organic,Android
+447,2026-01-10,UK,Referral,Android
+448,2026-01-29,France,Paid Social,Android
+449,2026-01-16,Spain,Organic,Android
+450,2026-01-09,France,Referral,iOS
+451,2026-01-29,UK,Search Ads,Android
+452,2026-01-28,France,Paid Social,Android
+453,2026-01-15,Greece,Referral,Android
+454,2026-01-01,Spain,Organic,Android
+455,2026-01-18,USA,Search Ads,iOS
+456,2026-01-17,UK,Search Ads,Android
+457,2026-01-05,UK,Paid Social,Android
+458,2026-01-20,Greece,Organic,Android
+459,2026-01-26,UK,Organic,iOS
+460,2026-01-04,Spain,Referral,iOS
+461,2026-01-22,France,Organic,Android
+462,2026-01-05,Spain,Organic,iOS
+463,2026-01-23,Greece,Search Ads,iOS
+464,2026-01-13,USA,Search Ads,iOS
+465,2026-01-01,UK,Organic,Android
+466,2026-01-29,USA,Search Ads,iOS
+467,2026-01-05,UK,Paid Social,Android
+468,2026-01-18,UK,Search Ads,Android
+469,2026-01-06,USA,Organic,Android
+470,2026-01-28,UK,Organic,Android
+471,2026-01-23,Germany,Paid Social,Android
+472,2026-01-25,USA,Organic,Android
+473,2026-01-13,Greece,Paid Social,iOS
+474,2026-01-15,Spain,Organic,iOS
+475,2026-01-20,USA,Search Ads,Android
+476,2026-01-24,France,Referral,Android
+477,2026-01-26,USA,Search Ads,iOS
+478,2026-01-01,USA,Referral,Android
+479,2026-01-20,USA,Referral,Android
+480,2026-01-04,France,Paid Social,iOS
+481,2026-01-09,USA,Paid Social,Android
+482,2026-01-25,UK,Referral,Android
+483,2026-01-08,Greece,Referral,iOS
+484,2026-01-24,USA,Referral,iOS
+485,2026-01-14,Greece,Search Ads,Android
+486,2026-01-07,UK,Organic,iOS
+487,2026-01-11,Greece,Referral,iOS
+488,2026-01-16,USA,Referral,Android
+489,2026-01-23,UK,Search Ads,iOS
+490,2026-01-19,USA,Referral,Android
+491,2026-01-28,France,Paid Social,Android
+492,2026-01-27,France,Referral,Android
+493,2026-01-23,UK,Organic,Android
+494,2026-01-19,USA,Referral,Android
+495,2026-01-09,USA,Organic,iOS
+496,2026-01-13,Germany,Paid Social,Android
+497,2026-01-04,USA,Organic,iOS
+498,2026-01-12,UK,Paid Social,Android
+499,2026-01-28,Spain,Organic,iOS
+500,2026-01-13,Greece,Referral,Android
+501,2026-01-04,France,Paid Social,Android
+502,2026-01-20,USA,Referral,iOS
+503,2026-01-29,UK,Organic,iOS
+504,2026-01-27,USA,Organic,Android
+505,2026-01-09,Greece,Search Ads,Android
+506,2026-01-14,France,Search Ads,Android
+507,2026-01-16,USA,Paid Social,Android
+508,2026-01-08,Greece,Search Ads,Android
+509,2026-01-09,Greece,Search Ads,iOS
+510,2026-01-08,France,Paid Social,Android
+511,2026-01-30,UK,Referral,Android
+512,2026-01-23,France,Search Ads,iOS
+513,2026-01-26,France,Search Ads,iOS
+514,2026-01-25,USA,Paid Social,Android
+515,2026-01-29,UK,Organic,Android
+516,2026-01-04,USA,Organic,Android
+517,2026-01-27,Spain,Search Ads,iOS
+518,2026-01-02,Greece,Search Ads,Android
+519,2026-01-15,UK,Paid Social,Android
+520,2026-01-18,UK,Paid Social,Android
+521,2026-01-11,Germany,Organic,iOS
+522,2026-01-05,USA,Organic,Android
+523,2026-01-06,Germany,Referral,iOS
+524,2026-01-25,USA,Paid Social,Android
+525,2026-01-10,UK,Organic,Android
+526,2026-01-10,Greece,Paid Social,Android
+527,2026-01-28,UK,Paid Social,Android
+528,2026-01-05,France,Search Ads,Android
+529,2026-01-28,USA,Referral,Android
+530,2026-01-28,Germany,Paid Social,Android
+531,2026-01-18,France,Paid Social,Android
+532,2026-01-05,Greece,Paid Social,Android
+533,2026-01-05,UK,Paid Social,Android
+534,2026-01-09,UK,Paid Social,Android
+535,2026-01-18,Spain,Organic,Android
+536,2026-01-05,USA,Referral,iOS
+537,2026-01-14,USA,Paid Social,iOS
+538,2026-01-04,Greece,Paid Social,iOS
+539,2026-01-17,UK,Organic,Android
+540,2026-01-01,USA,Search Ads,iOS
+541,2026-01-22,Germany,Organic,iOS
+542,2026-01-02,Spain,Paid Social,Android
+543,2026-01-06,France,Search Ads,Android
+544,2026-01-06,Germany,Paid Social,iOS
+545,2026-01-25,USA,Referral,iOS
+546,2026-01-02,Spain,Organic,iOS
+547,2026-01-13,Germany,Search Ads,iOS
+548,2026-01-18,USA,Referral,iOS
+549,2026-01-16,Spain,Paid Social,iOS
+550,2026-01-21,UK,Search Ads,Android
+551,2026-01-25,France,Paid Social,Android
+552,2026-01-12,Greece,Search Ads,iOS
+553,2026-01-25,USA,Referral,Android
+554,2026-01-10,France,Search Ads,Android
+555,2026-01-30,USA,Referral,Android
+556,2026-01-16,Germany,Paid Social,Android
+557,2026-01-23,USA,Paid Social,Android
+558,2026-01-27,UK,Paid Social,Android
+559,2026-01-24,UK,Search Ads,Android
+560,2026-01-26,UK,Referral,Android
+561,2026-01-17,USA,Paid Social,Android
+562,2026-01-02,Germany,Organic,iOS
+563,2026-01-15,UK,Paid Social,Android
+564,2026-01-06,France,Search Ads,iOS
+565,2026-01-27,Germany,Referral,Android
+566,2026-01-08,Germany,Organic,Android
+567,2026-01-07,Germany,Organic,iOS
+568,2026-01-08,UK,Paid Social,iOS
+569,2026-01-20,USA,Organic,Android
+570,2026-01-18,Germany,Referral,iOS
+571,2026-01-29,Greece,Paid Social,iOS
+572,2026-01-13,Spain,Paid Social,Android
+573,2026-01-09,France,Organic,Android
+574,2026-01-02,USA,Paid Social,Android
+575,2026-01-01,France,Referral,Android
+576,2026-01-12,Spain,Paid Social,iOS
+577,2026-01-28,UK,Organic,Android
+578,2026-01-16,USA,Organic,iOS
+579,2026-01-27,USA,Referral,iOS
+580,2026-01-04,UK,Referral,iOS
+581,2026-01-03,UK,Organic,Android
+582,2026-01-26,Greece,Paid Social,Android
+583,2026-01-04,USA,Organic,Android
+584,2026-01-02,France,Paid Social,iOS
+585,2026-01-13,France,Organic,Android
+586,2026-01-28,UK,Search Ads,iOS
+587,2026-01-21,UK,Referral,Android
+588,2026-01-03,Germany,Organic,Android
+589,2026-01-26,USA,Paid Social,iOS
+590,2026-01-26,Spain,Organic,iOS
+591,2026-01-25,France,Paid Social,Android
+592,2026-01-28,Spain,Organic,iOS
+593,2026-01-08,France,Organic,Android
+594,2026-01-30,Spain,Referral,iOS
+595,2026-01-10,Germany,Organic,Android
+596,2026-01-25,Greece,Referral,Android
+597,2026-01-18,Greece,Organic,Android
+598,2026-01-24,Germany,Paid Social,Android
+599,2026-01-19,UK,Paid Social,iOS
+600,2026-01-20,UK,Referral,Android
+601,2026-01-19,Spain,Organic,Android
+602,2026-01-24,UK,Organic,Android
+603,2026-01-23,Spain,Search Ads,Android
+604,2026-01-05,France,Search Ads,iOS
+605,2026-01-25,USA,Search Ads,Android
+606,2026-01-17,USA,Organic,iOS
+607,2026-01-10,UK,Organic,iOS
+608,2026-01-16,USA,Search Ads,Android
+609,2026-01-30,UK,Paid Social,iOS
+610,2026-01-26,Spain,Paid Social,Android
+611,2026-01-26,UK,Organic,Android
+612,2026-01-14,UK,Organic,Android
+613,2026-01-24,USA,Referral,Android
+614,2026-01-12,USA,Search Ads,Android
+615,2026-01-21,Germany,Organic,Android
+616,2026-01-20,USA,Referral,iOS
+617,2026-01-08,UK,Paid Social,Android
+618,2026-01-08,USA,Paid Social,iOS
+619,2026-01-02,UK,Paid Social,Android
+620,2026-01-05,UK,Search Ads,iOS
+621,2026-01-14,UK,Paid Social,Android
+622,2026-01-15,UK,Paid Social,Android
+623,2026-01-05,UK,Search Ads,Android
+624,2026-01-13,Germany,Organic,iOS
+625,2026-01-19,UK,Referral,iOS
+626,2026-01-07,UK,Paid Social,Android
+627,2026-01-11,USA,Paid Social,iOS
+628,2026-01-12,Greece,Search Ads,iOS
+629,2026-01-16,USA,Paid Social,Android
+630,2026-01-11,Spain,Paid Social,Android
+631,2026-01-23,Germany,Paid Social,iOS
+632,2026-01-10,Spain,Referral,iOS
+633,2026-01-14,Greece,Search Ads,Android
+634,2026-01-12,Greece,Search Ads,Android
+635,2026-01-06,USA,Organic,Android
+636,2026-01-21,France,Paid Social,iOS
+637,2026-01-08,France,Paid Social,Android
+638,2026-01-09,Greece,Organic,Android
+639,2026-01-24,France,Search Ads,Android
+640,2026-01-29,Germany,Paid Social,iOS
+641,2026-01-21,UK,Organic,iOS
+642,2026-01-28,UK,Organic,Android
+643,2026-01-26,Spain,Organic,Android
+644,2026-01-15,Greece,Paid Social,iOS
+645,2026-01-24,France,Paid Social,Android
+646,2026-01-10,USA,Paid Social,Android
+647,2026-01-14,USA,Organic,iOS
+648,2026-01-17,USA,Organic,Android
+649,2026-01-29,France,Search Ads,Android
+650,2026-01-26,UK,Organic,Android
+651,2026-01-15,Greece,Paid Social,iOS
+652,2026-01-20,USA,Paid Social,iOS
+653,2026-01-07,Germany,Paid Social,Android
+654,2026-01-25,Greece,Referral,iOS
+655,2026-01-17,UK,Paid Social,iOS
+656,2026-01-16,UK,Referral,iOS
+657,2026-01-23,Greece,Referral,Android
+658,2026-01-19,Greece,Organic,Android
+659,2026-01-03,Spain,Organic,iOS
+660,2026-01-09,UK,Paid Social,Android
+661,2026-01-06,Spain,Paid Social,Android
+662,2026-01-23,Spain,Paid Social,Android
+663,2026-01-02,Greece,Organic,iOS
+664,2026-01-07,USA,Organic,Android
+665,2026-01-18,USA,Paid Social,Android
+666,2026-01-21,USA,Search Ads,iOS
+667,2026-01-16,Greece,Search Ads,Android
+668,2026-01-26,UK,Referral,Android
+669,2026-01-28,Greece,Organic,Android
+670,2026-01-04,USA,Paid Social,Android
+671,2026-01-29,Spain,Referral,iOS
+672,2026-01-19,USA,Search Ads,Android
+673,2026-01-20,USA,Paid Social,iOS
+674,2026-01-03,Spain,Paid Social,Android
+675,2026-01-19,USA,Organic,Android
+676,2026-01-22,Greece,Referral,Android
+677,2026-01-18,France,Paid Social,Android
+678,2026-01-03,Germany,Paid Social,Android
+679,2026-01-16,Greece,Paid Social,Android
+680,2026-01-29,USA,Paid Social,iOS
+681,2026-01-22,Spain,Organic,Android
+682,2026-01-05,UK,Search Ads,iOS
+683,2026-01-29,Germany,Paid Social,Android
+684,2026-01-29,UK,Organic,Android
+685,2026-01-06,Greece,Paid Social,Android
+686,2026-01-25,Greece,Referral,Android
+687,2026-01-13,USA,Paid Social,Android
+688,2026-01-18,France,Paid Social,Android
+689,2026-01-14,Greece,Paid Social,Android
+690,2026-01-24,UK,Search Ads,iOS
+691,2026-01-30,UK,Search Ads,Android
+692,2026-01-24,Greece,Referral,iOS
+693,2026-01-28,USA,Organic,Android
+694,2026-01-29,USA,Referral,Android
+695,2026-01-03,USA,Referral,Android
+696,2026-01-08,Germany,Paid Social,Android
+697,2026-01-22,USA,Paid Social,iOS
+698,2026-01-18,Greece,Organic,iOS
+699,2026-01-02,UK,Paid Social,Android
+700,2026-01-03,Spain,Organic,Android
+701,2026-01-16,France,Organic,iOS
+702,2026-01-19,Spain,Referral,Android
+703,2026-01-06,Spain,Organic,Android
+704,2026-01-06,USA,Paid Social,Android
+705,2026-01-04,Spain,Paid Social,Android
+706,2026-01-17,Germany,Paid Social,Android
+707,2026-01-01,Greece,Paid Social,Android
+708,2026-01-18,Greece,Paid Social,iOS
+709,2026-01-15,Greece,Paid Social,Android
+710,2026-01-14,Greece,Referral,iOS
+711,2026-01-21,Germany,Paid Social,iOS
+712,2026-01-16,USA,Referral,Android
+713,2026-01-22,France,Search Ads,Android
+714,2026-01-23,USA,Paid Social,Android
+715,2026-01-28,Greece,Organic,iOS
+716,2026-01-24,USA,Organic,Android
+717,2026-01-16,Germany,Referral,iOS
+718,2026-01-15,Greece,Paid Social,Android
+719,2026-01-08,UK,Paid Social,iOS
+720,2026-01-18,UK,Search Ads,Android
+721,2026-01-05,UK,Paid Social,Android
+722,2026-01-28,France,Search Ads,iOS
+723,2026-01-26,France,Paid Social,iOS
+724,2026-01-04,USA,Referral,Android
+725,2026-01-24,Greece,Organic,Android
+726,2026-01-04,France,Organic,Android
+727,2026-01-22,USA,Search Ads,iOS
+728,2026-01-03,UK,Organic,Android
+729,2026-01-15,USA,Referral,Android
+730,2026-01-20,Germany,Search Ads,iOS
+731,2026-01-22,Germany,Organic,Android
+732,2026-01-13,Greece,Organic,Android
+733,2026-01-28,USA,Referral,iOS
+734,2026-01-24,Greece,Paid Social,iOS
+735,2026-01-07,UK,Referral,iOS
+736,2026-01-21,Greece,Organic,Android
+737,2026-01-22,Spain,Referral,Android
+738,2026-01-11,UK,Paid Social,iOS
+739,2026-01-23,Germany,Search Ads,Android
+740,2026-01-27,UK,Paid Social,Android
+741,2026-01-25,France,Organic,Android
+742,2026-01-23,USA,Referral,Android
+743,2026-01-20,Spain,Referral,iOS
+744,2026-01-09,UK,Paid Social,Android
+745,2026-01-24,Greece,Referral,Android
+746,2026-01-11,USA,Organic,iOS
+747,2026-01-16,UK,Organic,iOS
+748,2026-01-10,France,Organic,Android
+749,2026-01-10,France,Paid Social,iOS
+750,2026-01-05,Germany,Organic,Android
+751,2026-01-29,Spain,Paid Social,iOS
+752,2026-01-05,USA,Organic,Android
+753,2026-01-03,UK,Search Ads,Android
+754,2026-01-29,Germany,Search Ads,Android
+755,2026-01-17,Greece,Search Ads,iOS
+756,2026-01-14,France,Organic,Android
+757,2026-01-23,Greece,Search Ads,Android
+758,2026-01-12,UK,Organic,iOS
+759,2026-01-04,USA,Search Ads,Android
+760,2026-01-22,Greece,Paid Social,iOS
+761,2026-01-06,Greece,Paid Social,Android
+762,2026-01-17,USA,Organic,Android
+763,2026-01-29,Greece,Search Ads,Android
+764,2026-01-29,Germany,Referral,Android
+765,2026-01-11,UK,Search Ads,Android
+766,2026-01-24,UK,Referral,Android
+767,2026-01-19,UK,Referral,iOS
+768,2026-01-15,France,Organic,Android
+769,2026-01-05,Spain,Search Ads,Android
+770,2026-01-12,Greece,Paid Social,iOS
+771,2026-01-20,Spain,Paid Social,Android
+772,2026-01-30,USA,Organic,iOS
+773,2026-01-01,USA,Referral,iOS
+774,2026-01-22,USA,Search Ads,Android
+775,2026-01-26,USA,Organic,iOS
+776,2026-01-29,France,Paid Social,iOS
+777,2026-01-13,Germany,Paid Social,Android
+778,2026-01-04,USA,Search Ads,iOS
+779,2026-01-09,UK,Referral,Android
+780,2026-01-26,Greece,Paid Social,Android
+781,2026-01-27,USA,Paid Social,Android
+782,2026-01-20,Greece,Paid Social,Android
+783,2026-01-04,UK,Paid Social,iOS
+784,2026-01-04,Greece,Paid Social,Android
+785,2026-01-15,UK,Organic,iOS
+786,2026-01-18,USA,Organic,iOS
+787,2026-01-01,USA,Paid Social,iOS
+788,2026-01-21,Germany,Referral,iOS
+789,2026-01-17,Greece,Paid Social,Android
+790,2026-01-01,Germany,Organic,iOS
+791,2026-01-03,Germany,Search Ads,iOS
+792,2026-01-14,USA,Referral,Android
+793,2026-01-22,USA,Paid Social,iOS
+794,2026-01-25,Germany,Organic,Android
+795,2026-01-13,Germany,Search Ads,Android
+796,2026-01-09,Spain,Paid Social,Android
+797,2026-01-30,France,Search Ads,Android
+798,2026-01-14,Germany,Organic,Android
+799,2026-01-10,Germany,Organic,Android
+800,2026-01-14,Greece,Paid Social,iOS
+801,2026-01-01,Spain,Search Ads,iOS
+802,2026-01-10,UK,Paid Social,iOS
+803,2026-01-16,UK,Organic,iOS
+804,2026-01-28,Spain,Paid Social,iOS
+805,2026-01-23,USA,Search Ads,iOS
+806,2026-01-24,Greece,Organic,Android
+807,2026-01-17,Greece,Search Ads,iOS
+808,2026-01-04,Greece,Search Ads,Android
+809,2026-01-12,USA,Paid Social,Android
+810,2026-01-30,Greece,Referral,Android
+811,2026-01-02,Spain,Referral,Android
+812,2026-01-27,Spain,Paid Social,iOS
+813,2026-01-21,USA,Organic,Android
+814,2026-01-09,USA,Paid Social,iOS
+815,2026-01-24,UK,Organic,Android
+816,2026-01-26,Greece,Paid Social,Android
+817,2026-01-02,USA,Referral,Android
+818,2026-01-04,Greece,Referral,Android
+819,2026-01-20,Greece,Paid Social,iOS
+820,2026-01-30,UK,Paid Social,Android
+821,2026-01-01,Greece,Organic,Android
+822,2026-01-20,Germany,Paid Social,Android
+823,2026-01-05,USA,Organic,iOS
+824,2026-01-20,France,Referral,iOS
+825,2026-01-19,USA,Referral,iOS
+826,2026-01-03,France,Organic,Android
+827,2026-01-21,Germany,Search Ads,iOS
+828,2026-01-27,France,Paid Social,Android
+829,2026-01-26,USA,Search Ads,Android
+830,2026-01-01,UK,Paid Social,Android
+831,2026-01-08,Spain,Organic,Android
+832,2026-01-08,UK,Paid Social,Android
+833,2026-01-14,Greece,Organic,Android
+834,2026-01-05,UK,Paid Social,Android
+835,2026-01-26,Germany,Organic,Android
+836,2026-01-24,Germany,Search Ads,Android
+837,2026-01-25,USA,Search Ads,Android
+838,2026-01-06,France,Organic,iOS
+839,2026-01-01,UK,Paid Social,iOS
+840,2026-01-28,USA,Search Ads,Android
+841,2026-01-09,UK,Organic,Android
+842,2026-01-20,France,Paid Social,Android
+843,2026-01-28,UK,Search Ads,Android
+844,2026-01-02,Greece,Paid Social,Android
+845,2026-01-01,USA,Search Ads,Android
+846,2026-01-01,USA,Paid Social,iOS
+847,2026-01-05,France,Paid Social,iOS
+848,2026-01-02,USA,Organic,iOS
+849,2026-01-25,France,Organic,iOS
+850,2026-01-19,Germany,Organic,iOS
+851,2026-01-30,Greece,Referral,iOS
+852,2026-01-25,Greece,Referral,iOS
+853,2026-01-29,Greece,Search Ads,iOS
+854,2026-01-08,UK,Organic,iOS
+855,2026-01-09,Germany,Paid Social,iOS
+856,2026-01-26,Germany,Search Ads,Android
+857,2026-01-08,USA,Search Ads,Android
+858,2026-01-02,Germany,Organic,Android
+859,2026-01-21,USA,Referral,Android
+860,2026-01-25,USA,Organic,Android
+861,2026-01-30,UK,Organic,Android
+862,2026-01-28,UK,Referral,Android
+863,2026-01-04,USA,Paid Social,Android
+864,2026-01-24,USA,Paid Social,iOS
+865,2026-01-26,UK,Paid Social,Android
+866,2026-01-21,UK,Referral,Android
+867,2026-01-25,USA,Organic,Android
+868,2026-01-26,USA,Search Ads,Android
+869,2026-01-14,Greece,Paid Social,iOS
+870,2026-01-02,Germany,Organic,iOS
+871,2026-01-14,France,Paid Social,Android
+872,2026-01-07,Greece,Paid Social,Android
+873,2026-01-04,France,Organic,Android
+874,2026-01-04,UK,Paid Social,iOS
+875,2026-01-21,USA,Paid Social,iOS
+876,2026-01-16,Germany,Paid Social,iOS
+877,2026-01-17,Greece,Search Ads,Android
+878,2026-01-23,Spain,Search Ads,iOS
+879,2026-01-17,Germany,Paid Social,iOS
+880,2026-01-19,Spain,Paid Social,iOS
+881,2026-01-03,UK,Paid Social,Android
+882,2026-01-26,France,Paid Social,Android
+883,2026-01-14,Spain,Organic,Android
+884,2026-01-05,USA,Paid Social,Android
+885,2026-01-25,UK,Organic,iOS
+886,2026-01-23,USA,Paid Social,Android
+887,2026-01-02,USA,Referral,Android
+888,2026-01-06,Spain,Paid Social,iOS
+889,2026-01-01,Germany,Paid Social,Android
+890,2026-01-09,UK,Paid Social,iOS
+891,2026-01-03,Greece,Search Ads,iOS
+892,2026-01-22,USA,Paid Social,iOS
+893,2026-01-16,Spain,Paid Social,iOS
+894,2026-01-30,Greece,Search Ads,Android
+895,2026-01-23,USA,Organic,Android
+896,2026-01-19,Spain,Paid Social,iOS
+897,2026-01-16,Greece,Paid Social,Android
+898,2026-01-02,Greece,Search Ads,Android
+899,2026-01-03,USA,Referral,iOS
+900,2026-01-19,USA,Search Ads,Android
+901,2026-01-01,Greece,Paid Social,Android
+902,2026-01-02,France,Organic,Android
+903,2026-01-07,USA,Paid Social,Android
+904,2026-01-27,Spain,Search Ads,iOS
+905,2026-01-14,France,Referral,Android
+906,2026-01-22,France,Search Ads,Android
+907,2026-01-13,USA,Organic,Android
+908,2026-01-06,UK,Search Ads,iOS
+909,2026-01-12,USA,Referral,Android
+910,2026-01-03,Greece,Search Ads,Android
+911,2026-01-24,USA,Search Ads,iOS
+912,2026-01-06,Greece,Paid Social,Android
+913,2026-01-12,USA,Paid Social,iOS
+914,2026-01-30,Greece,Organic,Android
+915,2026-01-18,UK,Organic,Android
+916,2026-01-14,UK,Search Ads,Android
+917,2026-01-17,USA,Referral,iOS
+918,2026-01-24,France,Referral,Android
+919,2026-01-08,Greece,Paid Social,Android
+920,2026-01-20,France,Organic,Android
+921,2026-01-27,France,Organic,Android
+922,2026-01-18,UK,Search Ads,iOS
+923,2026-01-14,USA,Search Ads,iOS
+924,2026-01-05,Germany,Referral,Android
+925,2026-01-08,UK,Paid Social,Android
+926,2026-01-29,USA,Paid Social,Android
+927,2026-01-17,Greece,Search Ads,iOS
+928,2026-01-10,France,Organic,Android
+929,2026-01-13,Spain,Referral,Android
+930,2026-01-18,France,Paid Social,iOS
+931,2026-01-17,USA,Organic,iOS
+932,2026-01-21,USA,Organic,Android
+933,2026-01-08,Spain,Referral,Android
+934,2026-01-20,UK,Paid Social,iOS
+935,2026-01-14,Greece,Search Ads,iOS
+936,2026-01-29,USA,Search Ads,Android
+937,2026-01-05,UK,Paid Social,Android
+938,2026-01-05,UK,Search Ads,Android
+939,2026-01-14,Greece,Referral,Android
+940,2026-01-16,USA,Organic,Android
+941,2026-01-21,UK,Search Ads,iOS
+942,2026-01-13,UK,Paid Social,Android
+943,2026-01-28,Greece,Paid Social,Android
+944,2026-01-15,Germany,Paid Social,iOS
+945,2026-01-04,France,Referral,Android
+946,2026-01-04,UK,Organic,Android
+947,2026-01-30,USA,Paid Social,iOS
+948,2026-01-05,France,Search Ads,Android
+949,2026-01-29,UK,Organic,iOS
+950,2026-01-09,France,Search Ads,Android
+951,2026-01-03,USA,Referral,Android
+952,2026-01-10,USA,Organic,iOS
+953,2026-01-19,Greece,Organic,Android
+954,2026-01-13,Greece,Referral,Android
+955,2026-01-24,Spain,Organic,Android
+956,2026-01-19,France,Organic,Android
+957,2026-01-13,Spain,Referral,Android
+958,2026-01-20,Spain,Referral,iOS
+959,2026-01-30,Greece,Search Ads,Android
+960,2026-01-13,France,Paid Social,Android
+961,2026-01-05,Germany,Referral,Android
+962,2026-01-13,France,Search Ads,Android
+963,2026-01-26,Greece,Search Ads,Android
+964,2026-01-07,UK,Search Ads,Android
+965,2026-01-29,France,Search Ads,iOS
+966,2026-01-18,France,Paid Social,Android
+967,2026-01-19,USA,Paid Social,Android
+968,2026-01-10,UK,Paid Social,iOS
+969,2026-01-28,UK,Paid Social,Android
+970,2026-01-02,Spain,Paid Social,Android
+971,2026-01-09,Germany,Paid Social,iOS
+972,2026-01-13,Germany,Search Ads,iOS
+973,2026-01-15,USA,Paid Social,Android
+974,2026-01-15,Germany,Organic,Android
+975,2026-01-05,USA,Organic,Android
+976,2026-01-07,Germany,Organic,Android
+977,2026-01-03,France,Search Ads,Android
+978,2026-01-18,Spain,Paid Social,iOS
+979,2026-01-11,Spain,Organic,iOS
+980,2026-01-17,USA,Search Ads,iOS
+981,2026-01-18,Germany,Organic,Android
+982,2026-01-22,USA,Organic,Android
+983,2026-01-17,France,Search Ads,Android
+984,2026-01-20,USA,Paid Social,Android
+985,2026-01-18,USA,Search Ads,Android
+986,2026-01-20,USA,Search Ads,iOS
+987,2026-01-19,USA,Referral,Android
+988,2026-01-10,USA,Organic,Android
+989,2026-01-08,UK,Search Ads,Android
+990,2026-01-24,Germany,Search Ads,iOS
+991,2026-01-11,USA,Organic,Android
+992,2026-01-17,Greece,Referral,iOS
+993,2026-01-06,France,Paid Social,iOS
+994,2026-01-13,USA,Referral,Android
+995,2026-01-16,Greece,Paid Social,iOS
+996,2026-01-19,France,Paid Social,Android
+997,2026-01-16,USA,Organic,Android
+998,2026-01-11,France,Referral,Android
+999,2026-01-29,Germany,Paid Social,Android
+1000,2026-01-16,France,Organic,iOS
+1001,2026-01-25,Germany,Organic,iOS
+1002,2026-01-23,USA,Search Ads,Android
+1003,2026-01-17,Greece,Organic,Android
+1004,2026-01-27,USA,Paid Social,Android
+1005,2026-01-04,USA,Search Ads,Android
+1006,2026-01-28,USA,Organic,iOS
+1007,2026-01-26,Germany,Paid Social,Android
+1008,2026-01-16,France,Organic,iOS
+1009,2026-01-23,USA,Referral,Android
+1010,2026-01-16,UK,Referral,iOS
+1011,2026-01-09,Spain,Organic,Android
+1012,2026-01-24,USA,Paid Social,Android
+1013,2026-01-08,Spain,Paid Social,iOS
+1014,2026-01-10,Spain,Referral,Android
+1015,2026-01-16,Spain,Paid Social,Android
+1016,2026-01-26,France,Paid Social,iOS
+1017,2026-01-12,USA,Referral,Android
+1018,2026-01-15,UK,Organic,Android
+1019,2026-01-02,USA,Paid Social,Android
+1020,2026-01-04,France,Organic,Android
+1021,2026-01-02,USA,Paid Social,iOS
+1022,2026-01-03,France,Paid Social,iOS
+1023,2026-01-27,Greece,Referral,Android
+1024,2026-01-26,Germany,Paid Social,Android
+1025,2026-01-25,USA,Organic,Android
+1026,2026-01-02,Germany,Search Ads,Android
+1027,2026-01-03,Greece,Search Ads,iOS
+1028,2026-01-09,UK,Search Ads,Android
+1029,2026-01-17,France,Search Ads,iOS
+1030,2026-01-11,Germany,Organic,Android
+1031,2026-01-15,Greece,Paid Social,iOS
+1032,2026-01-06,Greece,Organic,Android
+1033,2026-01-22,Germany,Organic,Android
+1034,2026-01-10,UK,Referral,iOS
+1035,2026-01-02,USA,Search Ads,Android
+1036,2026-01-23,France,Organic,Android
+1037,2026-01-28,UK,Organic,iOS
+1038,2026-01-01,USA,Referral,iOS
+1039,2026-01-14,UK,Organic,Android
+1040,2026-01-25,UK,Organic,iOS
+1041,2026-01-22,France,Organic,Android
+1042,2026-01-26,USA,Organic,iOS
+1043,2026-01-13,France,Paid Social,Android
+1044,2026-01-12,UK,Referral,Android
+1045,2026-01-22,UK,Paid Social,Android
+1046,2026-01-05,Germany,Paid Social,iOS
+1047,2026-01-08,Germany,Search Ads,iOS
+1048,2026-01-19,Spain,Paid Social,Android
+1049,2026-01-21,Greece,Search Ads,Android
+1050,2026-01-04,France,Search Ads,Android
+1051,2026-01-16,France,Paid Social,Android
+1052,2026-01-11,USA,Paid Social,iOS
+1053,2026-01-16,UK,Search Ads,Android
+1054,2026-01-29,USA,Search Ads,iOS
+1055,2026-01-03,UK,Search Ads,iOS
+1056,2026-01-30,France,Organic,Android
+1057,2026-01-14,Germany,Search Ads,Android
+1058,2026-01-24,Spain,Search Ads,iOS
+1059,2026-01-13,USA,Organic,iOS
+1060,2026-01-10,USA,Referral,iOS
+1061,2026-01-24,USA,Paid Social,Android
+1062,2026-01-21,USA,Organic,Android
+1063,2026-01-05,Spain,Referral,iOS
+1064,2026-01-22,UK,Organic,Android
+1065,2026-01-23,Spain,Paid Social,iOS
+1066,2026-01-12,France,Paid Social,iOS
+1067,2026-01-28,France,Referral,Android
+1068,2026-01-20,Germany,Paid Social,Android
+1069,2026-01-11,France,Search Ads,Android
+1070,2026-01-01,UK,Search Ads,iOS
+1071,2026-01-21,France,Paid Social,Android
+1072,2026-01-07,Greece,Referral,Android
+1073,2026-01-23,UK,Search Ads,iOS
+1074,2026-01-16,Germany,Paid Social,iOS
+1075,2026-01-15,UK,Referral,Android
+1076,2026-01-05,Germany,Paid Social,iOS
+1077,2026-01-22,France,Organic,Android
+1078,2026-01-05,UK,Organic,iOS
+1079,2026-01-13,USA,Paid Social,iOS
+1080,2026-01-26,Greece,Organic,Android
+1081,2026-01-28,France,Paid Social,Android
+1082,2026-01-30,France,Paid Social,Android
+1083,2026-01-29,Germany,Paid Social,iOS
+1084,2026-01-17,USA,Organic,iOS
+1085,2026-01-07,Spain,Search Ads,Android
+1086,2026-01-26,France,Paid Social,iOS
+1087,2026-01-25,Germany,Organic,Android
+1088,2026-01-30,Germany,Paid Social,iOS
+1089,2026-01-20,France,Paid Social,iOS
+1090,2026-01-05,UK,Paid Social,Android
+1091,2026-01-16,France,Paid Social,Android
+1092,2026-01-14,UK,Organic,iOS
+1093,2026-01-26,France,Referral,iOS
+1094,2026-01-12,Greece,Paid Social,Android
+1095,2026-01-10,Greece,Organic,iOS
+1096,2026-01-03,Spain,Search Ads,Android
+1097,2026-01-26,France,Search Ads,Android
+1098,2026-01-23,France,Paid Social,iOS
+1099,2026-01-02,Spain,Paid Social,Android
+1100,2026-01-14,Germany,Paid Social,iOS
+1101,2026-01-15,UK,Paid Social,iOS
+1102,2026-01-15,Greece,Organic,Android
+1103,2026-01-28,USA,Organic,Android
+1104,2026-01-05,UK,Referral,Android
+1105,2026-01-10,Spain,Search Ads,Android
+1106,2026-01-06,Greece,Paid Social,iOS
+1107,2026-01-08,Greece,Organic,Android
+1108,2026-01-28,UK,Search Ads,iOS
+1109,2026-01-29,UK,Organic,Android
+1110,2026-01-02,UK,Organic,Android
+1111,2026-01-19,USA,Organic,iOS
+1112,2026-01-07,UK,Search Ads,Android
+1113,2026-01-06,USA,Paid Social,iOS
+1114,2026-01-09,France,Organic,iOS
+1115,2026-01-06,USA,Organic,iOS
+1116,2026-01-15,USA,Paid Social,Android
+1117,2026-01-30,Germany,Paid Social,Android
+1118,2026-01-18,UK,Search Ads,iOS
+1119,2026-01-22,UK,Organic,Android
+1120,2026-01-15,Spain,Search Ads,iOS
+1121,2026-01-01,USA,Referral,iOS
+1122,2026-01-03,UK,Paid Social,Android
+1123,2026-01-09,Germany,Organic,iOS
+1124,2026-01-08,France,Search Ads,iOS
+1125,2026-01-26,USA,Paid Social,Android
+1126,2026-01-26,USA,Organic,iOS
+1127,2026-01-26,France,Paid Social,iOS
+1128,2026-01-20,USA,Referral,Android
+1129,2026-01-17,USA,Paid Social,iOS
+1130,2026-01-20,UK,Referral,Android
+1131,2026-01-13,Greece,Paid Social,Android
+1132,2026-01-21,Spain,Paid Social,iOS
+1133,2026-01-24,USA,Organic,iOS
+1134,2026-01-23,Germany,Paid Social,Android
+1135,2026-01-19,USA,Organic,iOS
+1136,2026-01-02,Greece,Paid Social,Android
+1137,2026-01-22,France,Organic,Android
+1138,2026-01-11,UK,Paid Social,Android
+1139,2026-01-23,France,Paid Social,iOS
+1140,2026-01-17,USA,Organic,Android
+1141,2026-01-27,UK,Organic,Android
+1142,2026-01-11,Greece,Referral,iOS
+1143,2026-01-28,France,Organic,Android
+1144,2026-01-26,UK,Paid Social,Android
+1145,2026-01-10,Greece,Paid Social,Android
+1146,2026-01-15,France,Paid Social,iOS
+1147,2026-01-16,Germany,Search Ads,iOS
+1148,2026-01-24,Germany,Organic,iOS
+1149,2026-01-21,UK,Paid Social,Android
+1150,2026-01-26,France,Paid Social,Android
+1151,2026-01-12,UK,Paid Social,iOS
+1152,2026-01-16,UK,Referral,Android
+1153,2026-01-13,UK,Referral,Android
+1154,2026-01-28,UK,Organic,Android
+1155,2026-01-10,UK,Paid Social,Android
+1156,2026-01-18,Greece,Organic,Android
+1157,2026-01-04,UK,Organic,iOS
+1158,2026-01-26,Germany,Paid Social,Android
+1159,2026-01-12,France,Paid Social,iOS
+1160,2026-01-11,Greece,Paid Social,Android
+1161,2026-01-18,UK,Organic,iOS
+1162,2026-01-15,Spain,Organic,Android
+1163,2026-01-26,France,Referral,iOS
+1164,2026-01-16,USA,Referral,Android
+1165,2026-01-16,UK,Organic,iOS
+1166,2026-01-04,Germany,Search Ads,Android
+1167,2026-01-01,UK,Paid Social,Android
+1168,2026-01-12,Greece,Search Ads,iOS
+1169,2026-01-30,Germany,Paid Social,iOS
+1170,2026-01-28,USA,Referral,iOS
+1171,2026-01-19,Germany,Organic,iOS
+1172,2026-01-19,USA,Paid Social,iOS
+1173,2026-01-12,UK,Referral,Android
+1174,2026-01-06,UK,Organic,Android
+1175,2026-01-01,France,Organic,Android
+1176,2026-01-11,France,Search Ads,iOS
+1177,2026-01-10,UK,Search Ads,Android
+1178,2026-01-06,USA,Search Ads,Android
+1179,2026-01-08,UK,Search Ads,Android
+1180,2026-01-01,Greece,Search Ads,Android
+1181,2026-01-19,USA,Organic,Android
+1182,2026-01-28,UK,Paid Social,Android
+1183,2026-01-21,Germany,Search Ads,Android
+1184,2026-01-14,Germany,Referral,iOS
+1185,2026-01-13,UK,Organic,Android
+1186,2026-01-10,Greece,Organic,Android
+1187,2026-01-05,UK,Search Ads,Android
+1188,2026-01-18,Spain,Organic,Android
+1189,2026-01-17,USA,Organic,Android
+1190,2026-01-01,Germany,Search Ads,Android
+1191,2026-01-13,Greece,Paid Social,Android
+1192,2026-01-09,USA,Paid Social,iOS
+1193,2026-01-06,Greece,Organic,Android
+1194,2026-01-22,USA,Organic,Android
+1195,2026-01-16,France,Search Ads,Android
+1196,2026-01-20,Germany,Paid Social,Android
+1197,2026-01-22,UK,Organic,Android
+1198,2026-01-30,Greece,Paid Social,Android
+1199,2026-01-25,Greece,Organic,Android
+1200,2026-01-19,Germany,Organic,Android
+1201,2026-01-27,France,Organic,iOS
+1202,2026-01-15,UK,Paid Social,Android
+1203,2026-01-30,USA,Organic,Android
+1204,2026-01-23,USA,Paid Social,Android
+1205,2026-01-20,Greece,Paid Social,Android
+1206,2026-01-28,UK,Paid Social,iOS
+1207,2026-01-16,UK,Organic,Android
+1208,2026-01-22,USA,Organic,Android
+1209,2026-01-09,Germany,Organic,iOS
+1210,2026-01-29,USA,Paid Social,Android
+1211,2026-01-19,France,Search Ads,Android
+1212,2026-01-24,France,Organic,iOS
+1213,2026-01-14,Spain,Search Ads,iOS
+1214,2026-01-27,France,Search Ads,Android
+1215,2026-01-03,France,Organic,iOS
+1216,2026-01-04,France,Organic,Android
+1217,2026-01-16,USA,Organic,iOS
+1218,2026-01-22,France,Organic,Android
+1219,2026-01-25,Spain,Paid Social,iOS
+1220,2026-01-14,Germany,Organic,Android
+1221,2026-01-20,USA,Search Ads,Android
+1222,2026-01-17,USA,Paid Social,Android
+1223,2026-01-29,France,Search Ads,iOS
+1224,2026-01-20,Germany,Search Ads,iOS
+1225,2026-01-13,France,Paid Social,iOS
+1226,2026-01-30,France,Referral,iOS
+1227,2026-01-04,Spain,Referral,Android
+1228,2026-01-30,UK,Paid Social,iOS
+1229,2026-01-05,USA,Organic,Android
+1230,2026-01-09,France,Paid Social,iOS
+1231,2026-01-25,Spain,Organic,iOS
+1232,2026-01-23,Spain,Paid Social,Android
+1233,2026-01-30,USA,Paid Social,Android
+1234,2026-01-23,USA,Paid Social,iOS
+1235,2026-01-20,UK,Search Ads,iOS
+1236,2026-01-11,Spain,Organic,iOS
+1237,2026-01-01,UK,Paid Social,Android
+1238,2026-01-04,USA,Paid Social,Android
+1239,2026-01-09,France,Search Ads,iOS
+1240,2026-01-02,Germany,Paid Social,iOS
+1241,2026-01-16,UK,Organic,Android
+1242,2026-01-24,UK,Search Ads,Android
+1243,2026-01-29,France,Organic,iOS
+1244,2026-01-15,USA,Search Ads,iOS
+1245,2026-01-27,Greece,Paid Social,Android
+1246,2026-01-30,USA,Paid Social,iOS
+1247,2026-01-26,UK,Search Ads,iOS
+1248,2026-01-14,France,Referral,Android
+1249,2026-01-10,UK,Search Ads,Android
+1250,2026-01-30,UK,Paid Social,Android
+1251,2026-01-08,Greece,Search Ads,iOS
+1252,2026-01-13,USA,Paid Social,Android
+1253,2026-01-03,Germany,Search Ads,iOS
+1254,2026-01-24,France,Search Ads,Android
+1255,2026-01-20,Germany,Organic,Android
+1256,2026-01-03,UK,Organic,iOS
+1257,2026-01-07,UK,Organic,iOS
+1258,2026-01-17,UK,Organic,Android
+1259,2026-01-17,Spain,Paid Social,Android
+1260,2026-01-25,UK,Organic,Android
+1261,2026-01-08,Spain,Paid Social,Android
+1262,2026-01-28,UK,Organic,Android
+1263,2026-01-14,Greece,Organic,Android
+1264,2026-01-25,UK,Search Ads,Android
+1265,2026-01-08,Greece,Paid Social,iOS
+1266,2026-01-02,France,Paid Social,iOS
+1267,2026-01-02,USA,Search Ads,iOS
+1268,2026-01-12,UK,Referral,Android
+1269,2026-01-29,USA,Paid Social,Android
+1270,2026-01-02,USA,Organic,Android
+1271,2026-01-12,Spain,Organic,iOS
+1272,2026-01-04,Spain,Referral,Android
+1273,2026-01-28,USA,Search Ads,iOS
+1274,2026-01-21,France,Search Ads,Android
+1275,2026-01-23,France,Search Ads,iOS
+1276,2026-01-22,Germany,Organic,Android
+1277,2026-01-20,USA,Paid Social,Android
+1278,2026-01-24,Greece,Search Ads,iOS
+1279,2026-01-01,France,Referral,Android
+1280,2026-01-26,Spain,Organic,Android
+1281,2026-01-23,Greece,Paid Social,Android
+1282,2026-01-23,France,Organic,iOS
+1283,2026-01-12,Spain,Referral,iOS
+1284,2026-01-25,UK,Organic,Android
+1285,2026-01-12,USA,Search Ads,iOS
+1286,2026-01-02,Spain,Organic,iOS
+1287,2026-01-28,Spain,Paid Social,Android
+1288,2026-01-08,Greece,Search Ads,Android
+1289,2026-01-04,UK,Paid Social,Android
+1290,2026-01-19,USA,Search Ads,iOS
+1291,2026-01-08,UK,Referral,Android
+1292,2026-01-26,UK,Referral,iOS
+1293,2026-01-14,Greece,Paid Social,Android
+1294,2026-01-01,UK,Search Ads,iOS
+1295,2026-01-29,USA,Paid Social,Android
+1296,2026-01-16,USA,Paid Social,iOS
+1297,2026-01-08,USA,Paid Social,Android
+1298,2026-01-21,France,Paid Social,Android
+1299,2026-01-16,Germany,Organic,Android
+1300,2026-01-01,UK,Paid Social,iOS
+1301,2026-01-23,Greece,Organic,Android
+1302,2026-01-13,UK,Organic,iOS
+1303,2026-01-21,UK,Organic,Android
+1304,2026-01-27,UK,Organic,Android
+1305,2026-01-19,Greece,Search Ads,Android
+1306,2026-01-21,UK,Paid Social,Android
+1307,2026-01-08,USA,Organic,Android
+1308,2026-01-08,USA,Search Ads,Android
+1309,2026-01-13,Spain,Referral,iOS
+1310,2026-01-26,France,Referral,iOS
+1311,2026-01-16,USA,Search Ads,Android
+1312,2026-01-11,Greece,Referral,iOS
+1313,2026-01-24,USA,Paid Social,iOS
+1314,2026-01-26,Greece,Referral,iOS
+1315,2026-01-28,Germany,Referral,Android
+1316,2026-01-09,Germany,Paid Social,iOS
+1317,2026-01-22,Germany,Referral,Android
+1318,2026-01-18,UK,Search Ads,iOS
+1319,2026-01-14,USA,Search Ads,Android
+1320,2026-01-12,France,Referral,iOS
+1321,2026-01-04,France,Paid Social,iOS
+1322,2026-01-09,USA,Paid Social,iOS
+1323,2026-01-17,USA,Paid Social,Android
+1324,2026-01-27,Greece,Search Ads,iOS
+1325,2026-01-26,USA,Referral,Android
+1326,2026-01-06,USA,Referral,iOS
+1327,2026-01-21,UK,Search Ads,Android
+1328,2026-01-03,UK,Referral,iOS
+1329,2026-01-21,Spain,Organic,Android
+1330,2026-01-11,USA,Referral,Android
+1331,2026-01-14,Germany,Organic,Android
+1332,2026-01-22,USA,Paid Social,Android
+1333,2026-01-13,Germany,Organic,Android
+1334,2026-01-25,Germany,Paid Social,iOS
+1335,2026-01-17,UK,Paid Social,iOS
+1336,2026-01-30,Germany,Organic,iOS
+1337,2026-01-20,USA,Paid Social,iOS
+1338,2026-01-09,Greece,Search Ads,Android
+1339,2026-01-24,France,Organic,Android
+1340,2026-01-13,UK,Search Ads,Android
+1341,2026-01-17,USA,Organic,Android
+1342,2026-01-05,USA,Organic,Android
+1343,2026-01-04,USA,Organic,iOS
+1344,2026-01-18,USA,Paid Social,iOS
+1345,2026-01-06,Spain,Search Ads,iOS
+1346,2026-01-30,USA,Paid Social,Android
+1347,2026-01-26,USA,Search Ads,iOS
+1348,2026-01-22,USA,Paid Social,Android
+1349,2026-01-23,UK,Search Ads,iOS
+1350,2026-01-18,UK,Referral,Android
+1351,2026-01-02,Germany,Paid Social,Android
+1352,2026-01-12,UK,Organic,Android
+1353,2026-01-15,Germany,Organic,Android
+1354,2026-01-28,Germany,Paid Social,Android
+1355,2026-01-07,USA,Paid Social,Android
+1356,2026-01-15,UK,Organic,Android
+1357,2026-01-11,France,Referral,iOS
+1358,2026-01-05,Germany,Referral,Android
+1359,2026-01-04,USA,Organic,Android
+1360,2026-01-11,Greece,Organic,iOS
+1361,2026-01-03,Germany,Organic,Android
+1362,2026-01-03,Greece,Paid Social,iOS
+1363,2026-01-11,USA,Referral,Android
+1364,2026-01-07,UK,Paid Social,Android
+1365,2026-01-17,Spain,Organic,Android
+1366,2026-01-01,UK,Paid Social,Android
+1367,2026-01-10,USA,Organic,iOS
+1368,2026-01-14,UK,Paid Social,iOS
+1369,2026-01-29,USA,Paid Social,Android
+1370,2026-01-20,Germany,Paid Social,iOS
+1371,2026-01-27,Germany,Paid Social,Android
+1372,2026-01-11,UK,Referral,Android
+1373,2026-01-14,Greece,Organic,iOS
+1374,2026-01-13,Greece,Search Ads,iOS
+1375,2026-01-27,Spain,Organic,Android
+1376,2026-01-29,Germany,Paid Social,Android
+1377,2026-01-29,Greece,Referral,Android
+1378,2026-01-23,Spain,Search Ads,Android
+1379,2026-01-16,Greece,Organic,iOS
+1380,2026-01-17,Germany,Paid Social,Android
+1381,2026-01-30,USA,Search Ads,iOS
+1382,2026-01-09,Spain,Referral,Android
+1383,2026-01-11,USA,Paid Social,Android
+1384,2026-01-27,Germany,Organic,Android
+1385,2026-01-12,Spain,Paid Social,Android
+1386,2026-01-08,Greece,Organic,Android
+1387,2026-01-17,Spain,Organic,iOS
+1388,2026-01-10,France,Paid Social,iOS
+1389,2026-01-27,Spain,Search Ads,iOS
+1390,2026-01-28,UK,Organic,Android
+1391,2026-01-10,Greece,Search Ads,iOS
+1392,2026-01-16,USA,Search Ads,iOS
+1393,2026-01-30,USA,Search Ads,iOS
+1394,2026-01-23,USA,Organic,Android
+1395,2026-01-07,Spain,Paid Social,Android
+1396,2026-01-18,USA,Organic,iOS
+1397,2026-01-19,UK,Organic,Android
+1398,2026-01-20,Germany,Paid Social,Android
+1399,2026-01-01,Greece,Paid Social,Android
+1400,2026-01-09,UK,Organic,Android
+1401,2026-01-26,Greece,Organic,Android
+1402,2026-01-08,France,Referral,iOS
+1403,2026-01-09,USA,Search Ads,iOS
+1404,2026-01-10,USA,Paid Social,Android
+1405,2026-01-06,Germany,Referral,Android
+1406,2026-01-05,USA,Organic,iOS
+1407,2026-01-11,France,Paid Social,Android
+1408,2026-01-27,France,Search Ads,Android
+1409,2026-01-01,USA,Paid Social,Android
+1410,2026-01-09,France,Organic,Android
+1411,2026-01-02,USA,Paid Social,iOS
+1412,2026-01-17,Germany,Paid Social,Android
+1413,2026-01-08,France,Paid Social,iOS
+1414,2026-01-24,Germany,Paid Social,Android
+1415,2026-01-18,Germany,Paid Social,iOS
+1416,2026-01-24,UK,Organic,iOS
+1417,2026-01-20,USA,Paid Social,Android
+1418,2026-01-14,USA,Organic,Android
+1419,2026-01-26,USA,Referral,Android
+1420,2026-01-15,Germany,Search Ads,iOS
+1421,2026-01-29,UK,Paid Social,iOS
+1422,2026-01-30,France,Search Ads,Android
+1423,2026-01-18,UK,Organic,Android
+1424,2026-01-21,Spain,Paid Social,iOS
+1425,2026-01-08,UK,Paid Social,iOS
+1426,2026-01-25,USA,Paid Social,Android
+1427,2026-01-21,USA,Search Ads,Android
+1428,2026-01-28,France,Referral,Android
+1429,2026-01-09,Greece,Paid Social,iOS
+1430,2026-01-24,Spain,Paid Social,Android
+1431,2026-01-15,USA,Paid Social,iOS
+1432,2026-01-06,USA,Organic,Android
+1433,2026-01-06,USA,Organic,Android
+1434,2026-01-17,Greece,Referral,Android
+1435,2026-01-10,Germany,Search Ads,iOS
+1436,2026-01-04,UK,Referral,Android
+1437,2026-01-13,UK,Organic,iOS
+1438,2026-01-20,USA,Organic,Android
+1439,2026-01-10,Germany,Paid Social,iOS
+1440,2026-01-29,Greece,Referral,iOS
+1441,2026-01-24,Greece,Organic,iOS
+1442,2026-01-16,UK,Organic,Android
+1443,2026-01-29,UK,Organic,iOS
+1444,2026-01-13,USA,Search Ads,Android
+1445,2026-01-05,UK,Search Ads,Android
+1446,2026-01-02,France,Search Ads,iOS
+1447,2026-01-29,UK,Organic,iOS
+1448,2026-01-29,Greece,Search Ads,Android
+1449,2026-01-23,France,Paid Social,iOS
+1450,2026-01-04,UK,Organic,Android
+1451,2026-01-09,Germany,Organic,iOS
+1452,2026-01-02,Spain,Paid Social,iOS
+1453,2026-01-02,Spain,Paid Social,iOS
+1454,2026-01-08,USA,Referral,iOS
+1455,2026-01-18,Greece,Paid Social,iOS
+1456,2026-01-02,USA,Paid Social,iOS
+1457,2026-01-30,Spain,Search Ads,Android
+1458,2026-01-14,Spain,Search Ads,Android
+1459,2026-01-08,Greece,Organic,iOS
+1460,2026-01-16,Germany,Paid Social,Android
+1461,2026-01-24,UK,Organic,iOS
+1462,2026-01-10,Greece,Paid Social,Android
+1463,2026-01-02,USA,Search Ads,iOS
+1464,2026-01-02,UK,Paid Social,Android
+1465,2026-01-26,UK,Paid Social,iOS
+1466,2026-01-04,Greece,Organic,iOS
+1467,2026-01-20,Germany,Paid Social,Android
+1468,2026-01-12,UK,Paid Social,iOS
+1469,2026-01-24,Germany,Referral,Android
+1470,2026-01-02,Greece,Paid Social,iOS
+1471,2026-01-27,Spain,Referral,iOS
+1472,2026-01-21,Greece,Paid Social,Android
+1473,2026-01-14,USA,Search Ads,Android
+1474,2026-01-07,UK,Organic,Android
+1475,2026-01-30,Greece,Organic,Android
+1476,2026-01-10,UK,Organic,iOS
+1477,2026-01-15,Greece,Organic,Android
+1478,2026-01-12,Greece,Referral,iOS
+1479,2026-01-07,Germany,Search Ads,iOS
+1480,2026-01-13,USA,Paid Social,iOS
+1481,2026-01-05,Greece,Paid Social,Android
+1482,2026-01-01,Germany,Paid Social,Android
+1483,2026-01-09,USA,Paid Social,iOS
+1484,2026-01-04,UK,Search Ads,iOS
+1485,2026-01-13,Germany,Paid Social,iOS
+1486,2026-01-26,Greece,Search Ads,Android
+1487,2026-01-05,UK,Organic,Android
+1488,2026-01-01,Germany,Referral,iOS
+1489,2026-01-04,Spain,Organic,iOS
+1490,2026-01-16,Spain,Paid Social,Android
+1491,2026-01-09,Spain,Referral,iOS
+1492,2026-01-15,Germany,Organic,Android
+1493,2026-01-01,Greece,Organic,Android
+1494,2026-01-10,UK,Paid Social,Android
+1495,2026-01-13,UK,Paid Social,Android
+1496,2026-01-13,Greece,Referral,Android
+1497,2026-01-17,Greece,Search Ads,Android
+1498,2026-01-24,Germany,Paid Social,Android
+1499,2026-01-15,UK,Referral,Android
+1500,2026-01-26,UK,Paid Social,Android
+1501,2026-01-16,USA,Referral,Android
+1502,2026-01-08,Germany,Organic,iOS
+1503,2026-01-07,France,Paid Social,iOS
+1504,2026-01-10,UK,Organic,Android
+1505,2026-01-18,USA,Organic,Android
+1506,2026-01-08,UK,Search Ads,iOS
+1507,2026-01-28,Germany,Organic,iOS
+1508,2026-01-15,UK,Paid Social,iOS
+1509,2026-01-26,UK,Search Ads,iOS
+1510,2026-01-21,USA,Organic,iOS
+1511,2026-01-11,UK,Paid Social,iOS
+1512,2026-01-07,UK,Search Ads,Android
+1513,2026-01-23,Spain,Referral,iOS
+1514,2026-01-10,Greece,Organic,iOS
+1515,2026-01-08,USA,Referral,iOS
+1516,2026-01-28,USA,Search Ads,Android
+1517,2026-01-15,UK,Search Ads,Android
+1518,2026-01-02,Germany,Paid Social,Android
+1519,2026-01-15,Greece,Search Ads,Android
+1520,2026-01-14,USA,Search Ads,iOS
+1521,2026-01-26,UK,Paid Social,iOS
+1522,2026-01-22,UK,Referral,Android
+1523,2026-01-06,UK,Referral,iOS
+1524,2026-01-05,Spain,Paid Social,Android
+1525,2026-01-19,France,Search Ads,Android
+1526,2026-01-02,Spain,Paid Social,Android
+1527,2026-01-10,USA,Search Ads,Android
+1528,2026-01-05,USA,Search Ads,iOS
+1529,2026-01-01,Germany,Organic,iOS
+1530,2026-01-28,Spain,Organic,iOS
+1531,2026-01-03,USA,Paid Social,Android
+1532,2026-01-01,Germany,Referral,iOS
+1533,2026-01-28,USA,Paid Social,Android
+1534,2026-01-06,USA,Referral,Android
+1535,2026-01-25,Greece,Paid Social,Android
+1536,2026-01-01,Germany,Organic,iOS
+1537,2026-01-05,UK,Referral,iOS
+1538,2026-01-04,France,Paid Social,Android
+1539,2026-01-22,Germany,Paid Social,iOS
+1540,2026-01-19,France,Organic,Android
+1541,2026-01-15,Germany,Organic,Android
+1542,2026-01-08,France,Organic,iOS
+1543,2026-01-03,Greece,Paid Social,iOS
+1544,2026-01-18,Spain,Paid Social,iOS
+1545,2026-01-07,Germany,Paid Social,iOS
+1546,2026-01-18,UK,Organic,Android
+1547,2026-01-21,UK,Organic,iOS
+1548,2026-01-26,UK,Paid Social,iOS
+1549,2026-01-15,Germany,Referral,Android
+1550,2026-01-01,USA,Paid Social,Android
+1551,2026-01-09,Spain,Organic,Android
+1552,2026-01-26,USA,Paid Social,iOS
+1553,2026-01-16,USA,Referral,iOS
+1554,2026-01-19,Germany,Search Ads,iOS
+1555,2026-01-14,France,Search Ads,Android
+1556,2026-01-05,France,Referral,Android
+1557,2026-01-27,UK,Paid Social,Android
+1558,2026-01-24,Spain,Referral,Android
+1559,2026-01-30,Germany,Organic,Android
+1560,2026-01-26,France,Search Ads,Android
+1561,2026-01-09,Spain,Referral,Android
+1562,2026-01-08,USA,Referral,Android
+1563,2026-01-08,UK,Paid Social,iOS
+1564,2026-01-28,USA,Search Ads,Android
+1565,2026-01-17,Greece,Organic,Android
+1566,2026-01-14,France,Paid Social,Android
+1567,2026-01-30,UK,Paid Social,iOS
+1568,2026-01-19,USA,Paid Social,iOS
+1569,2026-01-28,Spain,Search Ads,iOS
+1570,2026-01-30,UK,Paid Social,iOS
+1571,2026-01-03,Germany,Organic,iOS
+1572,2026-01-11,USA,Paid Social,iOS
+1573,2026-01-23,Germany,Search Ads,Android
+1574,2026-01-25,UK,Search Ads,Android
+1575,2026-01-05,Greece,Search Ads,Android
+1576,2026-01-10,Germany,Organic,Android
+1577,2026-01-17,USA,Search Ads,Android
+1578,2026-01-24,USA,Search Ads,Android
+1579,2026-01-04,UK,Organic,Android
+1580,2026-01-19,Germany,Paid Social,Android
+1581,2026-01-09,Germany,Paid Social,Android
+1582,2026-01-07,UK,Paid Social,Android
+1583,2026-01-16,USA,Organic,Android
+1584,2026-01-13,UK,Organic,Android
+1585,2026-01-20,USA,Organic,iOS
+1586,2026-01-10,Spain,Organic,Android
+1587,2026-01-25,USA,Organic,Android
+1588,2026-01-03,USA,Search Ads,Android
+1589,2026-01-26,Greece,Paid Social,Android
+1590,2026-01-01,UK,Paid Social,Android
+1591,2026-01-23,Greece,Search Ads,Android
+1592,2026-01-11,France,Paid Social,Android
+1593,2026-01-12,France,Organic,iOS
+1594,2026-01-01,UK,Organic,iOS
+1595,2026-01-22,UK,Organic,Android
+1596,2026-01-05,UK,Paid Social,Android
+1597,2026-01-20,USA,Paid Social,iOS
+1598,2026-01-22,USA,Paid Social,Android
+1599,2026-01-26,USA,Paid Social,iOS
+1600,2026-01-22,Spain,Referral,Android
+1601,2026-01-10,UK,Paid Social,Android
+1602,2026-01-23,USA,Paid Social,Android
+1603,2026-01-25,USA,Paid Social,iOS
+1604,2026-01-10,UK,Search Ads,iOS
+1605,2026-01-04,Spain,Search Ads,iOS
+1606,2026-01-27,Greece,Search Ads,Android
+1607,2026-01-05,USA,Organic,iOS
+1608,2026-01-18,USA,Paid Social,Android
+1609,2026-01-08,Spain,Search Ads,Android
+1610,2026-01-04,USA,Paid Social,iOS
+1611,2026-01-24,UK,Referral,iOS
+1612,2026-01-05,France,Paid Social,Android
+1613,2026-01-21,France,Paid Social,Android
+1614,2026-01-21,USA,Paid Social,Android
+1615,2026-01-02,France,Paid Social,Android
+1616,2026-01-06,UK,Search Ads,Android
+1617,2026-01-24,USA,Organic,iOS
+1618,2026-01-16,France,Paid Social,Android
+1619,2026-01-04,UK,Paid Social,iOS
+1620,2026-01-30,Germany,Referral,Android
+1621,2026-01-08,Spain,Paid Social,Android
+1622,2026-01-01,France,Referral,Android
+1623,2026-01-28,France,Referral,Android
+1624,2026-01-01,Germany,Paid Social,Android
+1625,2026-01-17,Spain,Referral,iOS
+1626,2026-01-30,UK,Referral,iOS
+1627,2026-01-18,USA,Organic,Android
+1628,2026-01-18,Germany,Paid Social,Android
+1629,2026-01-12,France,Organic,iOS
+1630,2026-01-04,Spain,Paid Social,Android
+1631,2026-01-18,USA,Organic,iOS
+1632,2026-01-27,USA,Search Ads,iOS
+1633,2026-01-03,Germany,Paid Social,iOS
+1634,2026-01-27,USA,Paid Social,Android
+1635,2026-01-13,USA,Organic,iOS
+1636,2026-01-17,Greece,Search Ads,Android
+1637,2026-01-05,USA,Paid Social,Android
+1638,2026-01-19,France,Paid Social,iOS
+1639,2026-01-06,USA,Paid Social,Android
+1640,2026-01-09,France,Organic,iOS
+1641,2026-01-22,Germany,Paid Social,Android
+1642,2026-01-02,USA,Referral,Android
+1643,2026-01-14,Greece,Organic,iOS
+1644,2026-01-18,Germany,Search Ads,iOS
+1645,2026-01-04,Germany,Organic,Android
+1646,2026-01-09,UK,Search Ads,iOS
+1647,2026-01-11,Greece,Organic,Android
+1648,2026-01-20,USA,Paid Social,iOS
+1649,2026-01-30,Germany,Paid Social,iOS
+1650,2026-01-26,Germany,Organic,iOS
+1651,2026-01-06,UK,Paid Social,Android
+1652,2026-01-01,USA,Paid Social,Android
+1653,2026-01-02,Germany,Paid Social,iOS
+1654,2026-01-18,Germany,Referral,Android
+1655,2026-01-05,USA,Paid Social,Android
+1656,2026-01-07,Greece,Referral,iOS
+1657,2026-01-26,Spain,Paid Social,iOS
+1658,2026-01-27,Greece,Organic,iOS
+1659,2026-01-26,Germany,Organic,iOS
+1660,2026-01-08,UK,Paid Social,iOS
+1661,2026-01-19,USA,Paid Social,Android
+1662,2026-01-19,UK,Referral,iOS
+1663,2026-01-06,France,Search Ads,iOS
+1664,2026-01-17,Germany,Paid Social,iOS
+1665,2026-01-16,USA,Paid Social,Android
+1666,2026-01-12,UK,Paid Social,Android
+1667,2026-01-23,Greece,Paid Social,Android
+1668,2026-01-21,Germany,Organic,iOS
+1669,2026-01-16,USA,Organic,Android
+1670,2026-01-22,Germany,Paid Social,iOS
+1671,2026-01-23,Spain,Organic,iOS
+1672,2026-01-18,USA,Search Ads,Android
+1673,2026-01-09,Spain,Organic,iOS
+1674,2026-01-23,UK,Organic,Android
+1675,2026-01-22,France,Referral,Android
+1676,2026-01-30,USA,Referral,Android
+1677,2026-01-05,USA,Paid Social,Android
+1678,2026-01-13,Spain,Paid Social,iOS
+1679,2026-01-28,USA,Search Ads,Android
+1680,2026-01-16,France,Organic,Android
+1681,2026-01-29,USA,Paid Social,Android
+1682,2026-01-01,Greece,Organic,iOS
+1683,2026-01-02,USA,Paid Social,Android
+1684,2026-01-24,Germany,Referral,Android
+1685,2026-01-11,Spain,Search Ads,iOS
+1686,2026-01-16,France,Referral,Android
+1687,2026-01-13,Greece,Search Ads,Android
+1688,2026-01-13,Greece,Paid Social,Android
+1689,2026-01-29,Greece,Search Ads,iOS
+1690,2026-01-03,Germany,Search Ads,iOS
+1691,2026-01-24,Greece,Paid Social,Android
+1692,2026-01-27,USA,Organic,iOS
+1693,2026-01-20,USA,Paid Social,iOS
+1694,2026-01-12,France,Organic,iOS
+1695,2026-01-05,UK,Paid Social,iOS
+1696,2026-01-21,USA,Organic,iOS
+1697,2026-01-15,Greece,Paid Social,Android
+1698,2026-01-05,France,Organic,Android
+1699,2026-01-11,UK,Organic,iOS
+1700,2026-01-29,Greece,Paid Social,Android
+1701,2026-01-08,UK,Organic,Android
+1702,2026-01-06,France,Referral,iOS
+1703,2026-01-21,Greece,Paid Social,iOS
+1704,2026-01-06,USA,Paid Social,iOS
+1705,2026-01-28,USA,Organic,iOS
+1706,2026-01-26,France,Search Ads,Android
+1707,2026-01-30,UK,Paid Social,iOS
+1708,2026-01-28,Greece,Paid Social,iOS
+1709,2026-01-08,Germany,Organic,Android
+1710,2026-01-07,UK,Search Ads,Android
+1711,2026-01-11,USA,Referral,iOS
+1712,2026-01-15,Germany,Paid Social,Android
+1713,2026-01-27,Germany,Organic,Android
+1714,2026-01-23,Greece,Organic,Android
+1715,2026-01-20,USA,Organic,Android
+1716,2026-01-27,UK,Search Ads,Android
+1717,2026-01-20,USA,Referral,iOS
+1718,2026-01-12,Greece,Referral,iOS
+1719,2026-01-13,Spain,Search Ads,iOS
+1720,2026-01-16,USA,Organic,Android
+1721,2026-01-03,UK,Referral,Android
+1722,2026-01-23,Greece,Paid Social,Android
+1723,2026-01-20,UK,Paid Social,iOS
+1724,2026-01-22,UK,Search Ads,iOS
+1725,2026-01-17,UK,Organic,Android
+1726,2026-01-24,France,Search Ads,iOS
+1727,2026-01-29,USA,Referral,Android
+1728,2026-01-18,UK,Search Ads,Android
+1729,2026-01-14,USA,Search Ads,iOS
+1730,2026-01-04,UK,Paid Social,Android
+1731,2026-01-24,Spain,Organic,iOS
+1732,2026-01-28,Greece,Search Ads,Android
+1733,2026-01-21,USA,Paid Social,iOS
+1734,2026-01-26,France,Referral,Android
+1735,2026-01-26,Greece,Organic,Android
+1736,2026-01-24,UK,Paid Social,Android
+1737,2026-01-16,Germany,Paid Social,iOS
+1738,2026-01-03,France,Search Ads,Android
+1739,2026-01-01,USA,Search Ads,iOS
+1740,2026-01-07,USA,Referral,Android
+1741,2026-01-13,France,Organic,Android
+1742,2026-01-23,France,Paid Social,Android
+1743,2026-01-14,Germany,Organic,iOS
+1744,2026-01-01,USA,Organic,Android
+1745,2026-01-07,USA,Paid Social,Android
+1746,2026-01-30,UK,Paid Social,iOS
+1747,2026-01-30,France,Paid Social,Android
+1748,2026-01-12,Greece,Paid Social,Android
+1749,2026-01-25,UK,Paid Social,Android
+1750,2026-01-22,France,Search Ads,Android
+1751,2026-01-28,UK,Organic,iOS
+1752,2026-01-27,Greece,Paid Social,Android
+1753,2026-01-19,UK,Search Ads,iOS
+1754,2026-01-12,USA,Search Ads,Android
+1755,2026-01-19,France,Search Ads,iOS
+1756,2026-01-10,Greece,Organic,iOS
+1757,2026-01-11,Greece,Paid Social,Android
+1758,2026-01-19,Germany,Referral,Android
+1759,2026-01-18,Spain,Paid Social,Android
+1760,2026-01-18,UK,Paid Social,iOS
+1761,2026-01-12,Spain,Referral,Android
+1762,2026-01-13,France,Organic,iOS
+1763,2026-01-01,UK,Search Ads,Android
+1764,2026-01-19,France,Referral,Android
+1765,2026-01-18,USA,Organic,iOS
+1766,2026-01-29,USA,Search Ads,iOS
+1767,2026-01-16,Germany,Paid Social,iOS
+1768,2026-01-15,France,Referral,iOS
+1769,2026-01-03,France,Referral,iOS
+1770,2026-01-06,France,Referral,Android
+1771,2026-01-11,Spain,Organic,iOS
+1772,2026-01-12,Germany,Search Ads,iOS
+1773,2026-01-11,France,Referral,iOS
+1774,2026-01-12,France,Paid Social,iOS
+1775,2026-01-24,UK,Paid Social,Android
+1776,2026-01-04,Greece,Organic,iOS
+1777,2026-01-10,Germany,Referral,iOS
+1778,2026-01-05,France,Organic,Android
+1779,2026-01-10,UK,Paid Social,iOS
+1780,2026-01-21,USA,Referral,Android
+1781,2026-01-02,Greece,Referral,Android
+1782,2026-01-11,Germany,Referral,Android
+1783,2026-01-01,USA,Paid Social,iOS
+1784,2026-01-29,Greece,Organic,iOS
+1785,2026-01-22,France,Paid Social,Android
+1786,2026-01-08,UK,Organic,Android
+1787,2026-01-06,Spain,Referral,Android
+1788,2026-01-03,UK,Paid Social,Android
+1789,2026-01-15,Spain,Paid Social,Android
+1790,2026-01-23,USA,Organic,Android
+1791,2026-01-18,Greece,Paid Social,iOS
+1792,2026-01-27,Greece,Referral,Android
+1793,2026-01-11,Greece,Search Ads,Android
+1794,2026-01-09,USA,Organic,iOS
+1795,2026-01-15,France,Organic,Android
+1796,2026-01-07,Germany,Paid Social,iOS
+1797,2026-01-30,Germany,Organic,Android
+1798,2026-01-06,USA,Referral,Android
+1799,2026-01-15,USA,Search Ads,Android
+1800,2026-01-16,USA,Organic,Android
+1801,2026-01-02,Germany,Search Ads,iOS
+1802,2026-01-15,USA,Paid Social,iOS
+1803,2026-01-14,Spain,Organic,iOS
+1804,2026-01-08,Germany,Paid Social,Android
+1805,2026-01-04,Greece,Organic,iOS
+1806,2026-01-02,Greece,Paid Social,Android
+1807,2026-01-01,USA,Search Ads,Android
+1808,2026-01-15,UK,Referral,iOS
+1809,2026-01-03,Spain,Paid Social,Android
+1810,2026-01-29,USA,Paid Social,Android
+1811,2026-01-08,USA,Organic,Android
+1812,2026-01-20,France,Paid Social,Android
+1813,2026-01-21,UK,Organic,iOS
+1814,2026-01-15,France,Paid Social,Android
+1815,2026-01-27,Greece,Organic,iOS
+1816,2026-01-04,USA,Referral,Android
+1817,2026-01-08,Spain,Referral,iOS
+1818,2026-01-08,France,Paid Social,iOS
+1819,2026-01-05,France,Search Ads,iOS
+1820,2026-01-09,Germany,Organic,Android
+1821,2026-01-10,France,Search Ads,Android
+1822,2026-01-23,USA,Organic,iOS
+1823,2026-01-10,USA,Organic,iOS
+1824,2026-01-27,Greece,Search Ads,Android
+1825,2026-01-24,UK,Paid Social,Android
+1826,2026-01-28,USA,Paid Social,iOS
+1827,2026-01-04,Greece,Paid Social,Android
+1828,2026-01-30,USA,Organic,Android
+1829,2026-01-19,France,Organic,iOS
+1830,2026-01-30,Spain,Paid Social,Android
+1831,2026-01-11,Greece,Paid Social,Android
+1832,2026-01-29,Spain,Organic,iOS
+1833,2026-01-18,Greece,Paid Social,Android
+1834,2026-01-03,Germany,Paid Social,Android
+1835,2026-01-13,France,Search Ads,Android
+1836,2026-01-05,Greece,Search Ads,Android
+1837,2026-01-29,Greece,Paid Social,Android
+1838,2026-01-10,Greece,Paid Social,iOS
+1839,2026-01-07,USA,Paid Social,Android
+1840,2026-01-17,France,Paid Social,Android
+1841,2026-01-13,Greece,Organic,iOS
+1842,2026-01-03,Greece,Organic,Android
+1843,2026-01-25,USA,Search Ads,Android
+1844,2026-01-26,UK,Organic,Android
+1845,2026-01-23,USA,Paid Social,Android
+1846,2026-01-19,Spain,Paid Social,Android
+1847,2026-01-13,France,Paid Social,Android
+1848,2026-01-17,France,Search Ads,iOS
+1849,2026-01-16,USA,Search Ads,iOS
+1850,2026-01-05,France,Organic,iOS
+1851,2026-01-03,UK,Search Ads,Android
+1852,2026-01-08,Greece,Paid Social,iOS
+1853,2026-01-14,USA,Paid Social,Android
+1854,2026-01-05,Greece,Search Ads,Android
+1855,2026-01-04,France,Search Ads,iOS
+1856,2026-01-26,USA,Paid Social,iOS
+1857,2026-01-12,Spain,Referral,Android
+1858,2026-01-18,UK,Paid Social,iOS
+1859,2026-01-16,Germany,Paid Social,Android
+1860,2026-01-23,USA,Organic,Android
+1861,2026-01-23,UK,Organic,Android
+1862,2026-01-09,USA,Paid Social,Android
+1863,2026-01-26,USA,Paid Social,iOS
+1864,2026-01-12,Spain,Paid Social,Android
+1865,2026-01-26,USA,Search Ads,Android
+1866,2026-01-13,Greece,Organic,iOS
+1867,2026-01-04,Germany,Search Ads,iOS
+1868,2026-01-23,USA,Search Ads,iOS
+1869,2026-01-01,Greece,Search Ads,iOS
+1870,2026-01-24,Germany,Search Ads,iOS
+1871,2026-01-02,UK,Referral,iOS
+1872,2026-01-07,Greece,Organic,Android
+1873,2026-01-19,USA,Search Ads,iOS
+1874,2026-01-29,UK,Referral,Android
+1875,2026-01-13,USA,Paid Social,Android
+1876,2026-01-04,UK,Organic,Android
+1877,2026-01-07,USA,Referral,Android
+1878,2026-01-27,UK,Organic,iOS
+1879,2026-01-22,France,Paid Social,iOS
+1880,2026-01-04,Greece,Organic,Android
+1881,2026-01-12,USA,Paid Social,Android
+1882,2026-01-08,UK,Paid Social,Android
+1883,2026-01-06,UK,Paid Social,iOS
+1884,2026-01-26,Germany,Referral,Android
+1885,2026-01-19,France,Paid Social,Android
+1886,2026-01-06,Spain,Paid Social,iOS
+1887,2026-01-20,UK,Referral,Android
+1888,2026-01-13,UK,Search Ads,Android
+1889,2026-01-02,USA,Organic,Android
+1890,2026-01-14,USA,Organic,Android
+1891,2026-01-06,UK,Paid Social,iOS
+1892,2026-01-08,France,Search Ads,Android
+1893,2026-01-27,USA,Paid Social,Android
+1894,2026-01-22,USA,Organic,iOS
+1895,2026-01-05,Germany,Search Ads,iOS
+1896,2026-01-26,Germany,Search Ads,Android
+1897,2026-01-18,UK,Paid Social,iOS
+1898,2026-01-27,France,Referral,Android
+1899,2026-01-23,UK,Search Ads,Android
+1900,2026-01-11,France,Search Ads,iOS
+1901,2026-01-17,France,Search Ads,Android
+1902,2026-01-16,USA,Search Ads,Android
+1903,2026-01-22,Greece,Paid Social,iOS
+1904,2026-01-08,UK,Paid Social,iOS
+1905,2026-01-10,Germany,Search Ads,iOS
+1906,2026-01-08,USA,Paid Social,iOS
+1907,2026-01-09,Spain,Paid Social,Android
+1908,2026-01-05,Germany,Organic,iOS
+1909,2026-01-02,France,Search Ads,Android
+1910,2026-01-29,UK,Paid Social,iOS
+1911,2026-01-03,Germany,Paid Social,Android
+1912,2026-01-27,Greece,Paid Social,Android
+1913,2026-01-01,USA,Organic,Android
+1914,2026-01-24,UK,Referral,iOS
+1915,2026-01-10,UK,Referral,Android
+1916,2026-01-16,France,Paid Social,Android
+1917,2026-01-09,USA,Paid Social,iOS
+1918,2026-01-15,Greece,Search Ads,iOS
+1919,2026-01-14,Greece,Paid Social,Android
+1920,2026-01-16,USA,Referral,Android
+1921,2026-01-12,UK,Organic,iOS
+1922,2026-01-17,UK,Organic,Android
+1923,2026-01-25,USA,Paid Social,Android
+1924,2026-01-14,UK,Organic,iOS
+1925,2026-01-11,USA,Paid Social,Android
+1926,2026-01-04,Germany,Search Ads,Android
+1927,2026-01-11,UK,Organic,Android
+1928,2026-01-04,Greece,Paid Social,Android
+1929,2026-01-06,UK,Search Ads,Android
+1930,2026-01-29,Greece,Search Ads,iOS
+1931,2026-01-03,UK,Paid Social,Android
+1932,2026-01-15,Spain,Organic,iOS
+1933,2026-01-26,France,Paid Social,iOS
+1934,2026-01-29,Germany,Paid Social,iOS
+1935,2026-01-05,USA,Search Ads,Android
+1936,2026-01-05,USA,Paid Social,iOS
+1937,2026-01-12,France,Organic,Android
+1938,2026-01-17,UK,Search Ads,iOS
+1939,2026-01-29,UK,Paid Social,Android
+1940,2026-01-07,UK,Organic,iOS
+1941,2026-01-05,Greece,Paid Social,Android
+1942,2026-01-08,UK,Referral,iOS
+1943,2026-01-27,France,Search Ads,Android
+1944,2026-01-01,Spain,Organic,Android
+1945,2026-01-12,Greece,Search Ads,iOS
+1946,2026-01-04,Germany,Organic,Android
+1947,2026-01-05,Germany,Paid Social,iOS
+1948,2026-01-28,Germany,Paid Social,iOS
+1949,2026-01-01,USA,Organic,iOS
+1950,2026-01-10,Greece,Paid Social,iOS
+1951,2026-01-28,France,Referral,iOS
+1952,2026-01-19,Spain,Organic,iOS
+1953,2026-01-03,USA,Search Ads,Android
+1954,2026-01-14,USA,Search Ads,Android
+1955,2026-01-30,USA,Paid Social,iOS
+1956,2026-01-13,UK,Organic,Android
+1957,2026-01-16,Greece,Organic,Android
+1958,2026-01-16,USA,Organic,Android
+1959,2026-01-20,Greece,Paid Social,Android
+1960,2026-01-06,France,Referral,Android
+1961,2026-01-26,Germany,Referral,iOS
+1962,2026-01-30,Germany,Organic,iOS
+1963,2026-01-05,UK,Organic,iOS
+1964,2026-01-25,Spain,Organic,Android
+1965,2026-01-25,UK,Referral,iOS
+1966,2026-01-23,UK,Organic,iOS
+1967,2026-01-12,UK,Organic,Android
+1968,2026-01-15,USA,Paid Social,Android
+1969,2026-01-26,Spain,Paid Social,Android
+1970,2026-01-05,UK,Organic,iOS
+1971,2026-01-25,Spain,Search Ads,Android
+1972,2026-01-28,UK,Organic,Android
+1973,2026-01-21,USA,Organic,Android
+1974,2026-01-11,Greece,Organic,Android
+1975,2026-01-17,Germany,Paid Social,Android
+1976,2026-01-02,USA,Referral,iOS
+1977,2026-01-28,USA,Paid Social,Android
+1978,2026-01-11,UK,Search Ads,iOS
+1979,2026-01-02,France,Paid Social,Android
+1980,2026-01-24,Spain,Search Ads,Android
+1981,2026-01-20,Germany,Referral,iOS
+1982,2026-01-19,USA,Paid Social,iOS
+1983,2026-01-02,France,Referral,iOS
+1984,2026-01-23,UK,Paid Social,Android
+1985,2026-01-20,France,Search Ads,Android
+1986,2026-01-24,UK,Organic,iOS
+1987,2026-01-25,France,Paid Social,Android
+1988,2026-01-07,Greece,Paid Social,iOS
+1989,2026-01-07,UK,Referral,Android
+1990,2026-01-28,USA,Referral,Android
+1991,2026-01-16,USA,Paid Social,iOS
+1992,2026-01-14,France,Referral,iOS
+1993,2026-01-09,Spain,Referral,iOS
+1994,2026-01-20,Greece,Paid Social,iOS
+1995,2026-01-23,UK,Organic,Android
+1996,2026-01-01,Germany,Organic,iOS
+1997,2026-01-17,Germany,Organic,iOS
+1998,2026-01-30,Germany,Organic,Android
+1999,2026-01-09,France,Referral,Android
+2000,2026-01-09,France,Organic,iOS
+2001,2026-01-27,Greece,Search Ads,Android
+2002,2026-01-02,Germany,Paid Social,iOS
+2003,2026-01-12,USA,Paid Social,Android
+2004,2026-01-14,Germany,Organic,iOS
+2005,2026-01-24,Greece,Paid Social,iOS
+2006,2026-01-04,Germany,Paid Social,iOS
+2007,2026-01-14,Germany,Paid Social,iOS
+2008,2026-01-05,UK,Organic,Android
+2009,2026-01-24,France,Search Ads,iOS
+2010,2026-01-19,UK,Organic,iOS
+2011,2026-01-15,USA,Paid Social,iOS
+2012,2026-01-12,USA,Paid Social,iOS
+2013,2026-01-05,France,Organic,iOS
+2014,2026-01-28,Greece,Search Ads,iOS
+2015,2026-01-20,Greece,Organic,Android
+2016,2026-01-10,UK,Referral,iOS
+2017,2026-01-13,Germany,Referral,iOS
+2018,2026-01-22,UK,Paid Social,Android
+2019,2026-01-22,France,Paid Social,Android
+2020,2026-01-14,UK,Organic,iOS
+2021,2026-01-10,Greece,Referral,Android
+2022,2026-01-20,Germany,Paid Social,Android
+2023,2026-01-20,France,Organic,Android
+2024,2026-01-18,France,Paid Social,iOS
+2025,2026-01-03,USA,Organic,iOS
+2026,2026-01-15,USA,Paid Social,iOS
+2027,2026-01-19,USA,Paid Social,iOS
+2028,2026-01-29,USA,Organic,iOS
+2029,2026-01-16,UK,Search Ads,Android
+2030,2026-01-11,USA,Organic,Android
+2031,2026-01-17,France,Paid Social,Android
+2032,2026-01-06,UK,Paid Social,Android
+2033,2026-01-03,USA,Referral,Android
+2034,2026-01-21,Germany,Paid Social,Android
+2035,2026-01-30,USA,Referral,iOS
+2036,2026-01-26,Greece,Paid Social,iOS
+2037,2026-01-18,USA,Referral,Android
+2038,2026-01-02,France,Organic,iOS
+2039,2026-01-30,Greece,Search Ads,iOS
+2040,2026-01-14,Germany,Organic,iOS
+2041,2026-01-09,Greece,Referral,iOS
+2042,2026-01-27,Greece,Referral,iOS
+2043,2026-01-23,Spain,Paid Social,iOS
+2044,2026-01-23,Germany,Paid Social,iOS
+2045,2026-01-09,Germany,Paid Social,Android
+2046,2026-01-30,UK,Organic,Android
+2047,2026-01-14,Spain,Search Ads,Android
+2048,2026-01-16,UK,Search Ads,Android
+2049,2026-01-23,USA,Paid Social,Android
+2050,2026-01-20,UK,Organic,Android
+2051,2026-01-06,Greece,Referral,Android
+2052,2026-01-10,USA,Organic,Android
+2053,2026-01-11,Greece,Paid Social,Android
+2054,2026-01-29,USA,Organic,iOS
+2055,2026-01-22,UK,Organic,iOS
+2056,2026-01-11,USA,Organic,iOS
+2057,2026-01-23,France,Paid Social,Android
+2058,2026-01-23,USA,Paid Social,iOS
+2059,2026-01-12,Greece,Paid Social,Android
+2060,2026-01-13,USA,Search Ads,Android
+2061,2026-01-27,Spain,Search Ads,Android
+2062,2026-01-17,UK,Organic,iOS
+2063,2026-01-05,UK,Organic,iOS
+2064,2026-01-22,France,Paid Social,iOS
+2065,2026-01-18,UK,Search Ads,iOS
+2066,2026-01-16,USA,Paid Social,Android
+2067,2026-01-22,France,Organic,iOS
+2068,2026-01-28,Greece,Search Ads,Android
+2069,2026-01-10,USA,Organic,Android
+2070,2026-01-13,USA,Paid Social,iOS
+2071,2026-01-06,UK,Organic,iOS
+2072,2026-01-20,France,Search Ads,Android
+2073,2026-01-13,UK,Paid Social,Android
+2074,2026-01-11,Germany,Search Ads,Android
+2075,2026-01-21,France,Organic,Android
+2076,2026-01-13,UK,Paid Social,Android
+2077,2026-01-14,France,Organic,iOS
+2078,2026-01-14,Greece,Search Ads,Android
+2079,2026-01-08,Germany,Organic,Android
+2080,2026-01-04,Greece,Organic,Android
+2081,2026-01-25,USA,Search Ads,iOS
+2082,2026-01-03,France,Organic,Android
+2083,2026-01-10,France,Organic,Android
+2084,2026-01-21,Spain,Search Ads,iOS
+2085,2026-01-04,USA,Search Ads,iOS
+2086,2026-01-20,France,Referral,Android
+2087,2026-01-22,USA,Paid Social,iOS
+2088,2026-01-20,Spain,Paid Social,Android
+2089,2026-01-10,USA,Search Ads,iOS
+2090,2026-01-01,France,Organic,Android
+2091,2026-01-27,UK,Search Ads,iOS
+2092,2026-01-10,Germany,Organic,iOS
+2093,2026-01-25,USA,Referral,iOS
+2094,2026-01-06,UK,Paid Social,iOS
+2095,2026-01-05,UK,Paid Social,Android
+2096,2026-01-24,Spain,Paid Social,iOS
+2097,2026-01-29,Germany,Organic,Android
+2098,2026-01-26,UK,Paid Social,Android
+2099,2026-01-23,UK,Search Ads,Android
+2100,2026-01-08,Germany,Paid Social,iOS
+2101,2026-01-28,USA,Paid Social,iOS
+2102,2026-01-21,Spain,Organic,iOS
+2103,2026-01-06,Spain,Search Ads,Android
+2104,2026-01-04,USA,Paid Social,iOS
+2105,2026-01-27,USA,Organic,iOS
+2106,2026-01-09,UK,Referral,iOS
+2107,2026-01-23,France,Paid Social,Android
+2108,2026-01-05,UK,Paid Social,Android
+2109,2026-01-09,Greece,Referral,iOS
+2110,2026-01-09,Spain,Paid Social,iOS
+2111,2026-01-09,France,Referral,Android
+2112,2026-01-21,UK,Search Ads,Android
+2113,2026-01-28,USA,Paid Social,Android
+2114,2026-01-28,Germany,Organic,Android
+2115,2026-01-23,UK,Organic,iOS
+2116,2026-01-07,UK,Paid Social,Android
+2117,2026-01-29,Greece,Organic,Android
+2118,2026-01-17,USA,Organic,iOS
+2119,2026-01-17,Germany,Paid Social,Android
+2120,2026-01-22,USA,Search Ads,Android
+2121,2026-01-24,UK,Organic,iOS
+2122,2026-01-29,Spain,Search Ads,Android
+2123,2026-01-18,USA,Referral,iOS
+2124,2026-01-19,France,Search Ads,iOS
+2125,2026-01-23,Greece,Search Ads,iOS
+2126,2026-01-08,USA,Search Ads,Android
+2127,2026-01-10,France,Organic,iOS
+2128,2026-01-19,UK,Paid Social,Android
+2129,2026-01-02,UK,Referral,iOS
+2130,2026-01-10,UK,Search Ads,Android
+2131,2026-01-22,UK,Search Ads,Android
+2132,2026-01-30,Germany,Referral,Android
+2133,2026-01-16,UK,Organic,iOS
+2134,2026-01-12,UK,Paid Social,iOS
+2135,2026-01-14,USA,Paid Social,Android
+2136,2026-01-21,Greece,Organic,iOS
+2137,2026-01-17,UK,Paid Social,iOS
+2138,2026-01-01,USA,Search Ads,Android
+2139,2026-01-17,UK,Paid Social,Android
+2140,2026-01-13,UK,Organic,iOS
+2141,2026-01-22,UK,Search Ads,iOS
+2142,2026-01-27,Greece,Organic,iOS
+2143,2026-01-29,Germany,Referral,iOS
+2144,2026-01-19,Greece,Organic,iOS
+2145,2026-01-11,UK,Referral,Android
+2146,2026-01-14,Spain,Paid Social,iOS
+2147,2026-01-06,Spain,Paid Social,Android
+2148,2026-01-29,UK,Paid Social,iOS
+2149,2026-01-26,UK,Organic,iOS
+2150,2026-01-26,Germany,Paid Social,iOS
+2151,2026-01-10,France,Search Ads,Android
+2152,2026-01-10,France,Search Ads,Android
+2153,2026-01-26,Greece,Organic,Android
+2154,2026-01-17,Greece,Search Ads,iOS
+2155,2026-01-22,Germany,Referral,Android
+2156,2026-01-15,France,Search Ads,Android
+2157,2026-01-14,France,Paid Social,iOS
+2158,2026-01-19,Greece,Organic,Android
+2159,2026-01-25,USA,Referral,Android
+2160,2026-01-11,UK,Paid Social,Android
+2161,2026-01-25,USA,Paid Social,iOS
+2162,2026-01-08,Spain,Search Ads,Android
+2163,2026-01-13,Germany,Organic,iOS
+2164,2026-01-28,Greece,Search Ads,Android
+2165,2026-01-29,USA,Organic,Android
+2166,2026-01-28,Germany,Search Ads,Android
+2167,2026-01-10,France,Referral,Android
+2168,2026-01-26,UK,Referral,iOS
+2169,2026-01-29,France,Referral,Android
+2170,2026-01-30,UK,Referral,Android
+2171,2026-01-01,UK,Organic,Android
+2172,2026-01-23,UK,Referral,Android
+2173,2026-01-30,Greece,Referral,Android
+2174,2026-01-23,UK,Paid Social,Android
+2175,2026-01-07,USA,Paid Social,iOS
+2176,2026-01-23,Greece,Organic,Android
+2177,2026-01-04,Greece,Paid Social,Android
+2178,2026-01-15,Greece,Search Ads,iOS
+2179,2026-01-19,Greece,Paid Social,Android
+2180,2026-01-14,France,Paid Social,iOS
+2181,2026-01-21,Spain,Paid Social,iOS
+2182,2026-01-08,Greece,Organic,iOS
+2183,2026-01-19,France,Referral,iOS
+2184,2026-01-20,USA,Organic,iOS
+2185,2026-01-20,Spain,Organic,Android
+2186,2026-01-09,UK,Organic,iOS
+2187,2026-01-10,UK,Referral,Android
+2188,2026-01-08,Germany,Referral,Android
+2189,2026-01-14,France,Organic,iOS
+2190,2026-01-18,USA,Organic,iOS
+2191,2026-01-11,Germany,Paid Social,iOS
+2192,2026-01-13,UK,Organic,Android
+2193,2026-01-09,USA,Search Ads,iOS
+2194,2026-01-07,France,Organic,Android
+2195,2026-01-20,Germany,Paid Social,iOS
+2196,2026-01-25,USA,Paid Social,iOS
+2197,2026-01-09,Germany,Paid Social,Android
+2198,2026-01-26,Germany,Paid Social,iOS
+2199,2026-01-18,USA,Organic,Android
+2200,2026-01-06,France,Organic,Android
+2201,2026-01-11,Spain,Organic,iOS
+2202,2026-01-01,Germany,Organic,iOS
+2203,2026-01-02,UK,Referral,Android
+2204,2026-01-11,Germany,Organic,Android
+2205,2026-01-14,Greece,Paid Social,Android
+2206,2026-01-24,UK,Organic,Android
+2207,2026-01-05,Greece,Search Ads,Android
+2208,2026-01-26,Germany,Referral,Android
+2209,2026-01-08,UK,Search Ads,Android
+2210,2026-01-05,UK,Paid Social,iOS
+2211,2026-01-21,France,Search Ads,Android
+2212,2026-01-24,UK,Paid Social,iOS
+2213,2026-01-19,USA,Referral,iOS
+2214,2026-01-04,Spain,Search Ads,Android
+2215,2026-01-04,USA,Organic,iOS
+2216,2026-01-12,UK,Paid Social,Android
+2217,2026-01-14,UK,Organic,Android
+2218,2026-01-30,USA,Organic,iOS
+2219,2026-01-09,USA,Search Ads,Android
+2220,2026-01-06,Greece,Organic,Android
+2221,2026-01-29,Germany,Search Ads,iOS
+2222,2026-01-05,USA,Referral,Android
+2223,2026-01-01,UK,Paid Social,iOS
+2224,2026-01-13,USA,Paid Social,iOS
+2225,2026-01-13,Greece,Paid Social,Android
+2226,2026-01-19,UK,Search Ads,iOS
+2227,2026-01-27,France,Organic,Android
+2228,2026-01-28,UK,Organic,Android
+2229,2026-01-09,USA,Paid Social,iOS
+2230,2026-01-30,Germany,Referral,Android
+2231,2026-01-19,UK,Organic,iOS
+2232,2026-01-03,Spain,Paid Social,Android
+2233,2026-01-29,UK,Referral,Android
+2234,2026-01-05,UK,Organic,iOS
+2235,2026-01-18,Spain,Organic,iOS
+2236,2026-01-24,USA,Paid Social,Android
+2237,2026-01-08,USA,Organic,iOS
+2238,2026-01-09,Greece,Organic,Android
+2239,2026-01-15,Greece,Paid Social,Android
+2240,2026-01-27,USA,Search Ads,iOS
+2241,2026-01-07,UK,Paid Social,iOS
+2242,2026-01-20,UK,Paid Social,Android
+2243,2026-01-14,France,Paid Social,iOS
+2244,2026-01-04,UK,Paid Social,Android
+2245,2026-01-22,Greece,Search Ads,iOS
+2246,2026-01-25,Greece,Search Ads,iOS
+2247,2026-01-18,Germany,Search Ads,Android
+2248,2026-01-06,USA,Referral,Android
+2249,2026-01-05,France,Search Ads,iOS
+2250,2026-01-13,Greece,Organic,iOS
+2251,2026-01-16,UK,Referral,Android
+2252,2026-01-17,USA,Referral,Android
+2253,2026-01-08,Germany,Paid Social,Android
+2254,2026-01-16,Germany,Organic,iOS
+2255,2026-01-09,Spain,Paid Social,iOS
+2256,2026-01-21,USA,Paid Social,iOS
+2257,2026-01-24,Germany,Search Ads,Android
+2258,2026-01-20,Spain,Paid Social,iOS
+2259,2026-01-01,Greece,Organic,Android
+2260,2026-01-30,Spain,Organic,Android
+2261,2026-01-01,USA,Referral,Android
+2262,2026-01-30,USA,Organic,Android
+2263,2026-01-01,Spain,Search Ads,Android
+2264,2026-01-16,USA,Organic,Android
+2265,2026-01-04,Germany,Paid Social,Android
+2266,2026-01-03,UK,Paid Social,iOS
+2267,2026-01-21,USA,Organic,Android
+2268,2026-01-22,USA,Search Ads,Android
+2269,2026-01-04,UK,Search Ads,Android
+2270,2026-01-30,USA,Organic,Android
+2271,2026-01-10,USA,Paid Social,Android
+2272,2026-01-10,Germany,Search Ads,iOS
+2273,2026-01-09,Greece,Search Ads,Android
+2274,2026-01-14,Germany,Paid Social,Android
+2275,2026-01-06,Greece,Search Ads,iOS
+2276,2026-01-13,Greece,Organic,Android
+2277,2026-01-07,Germany,Organic,iOS
+2278,2026-01-02,Greece,Search Ads,Android
+2279,2026-01-12,UK,Search Ads,iOS
+2280,2026-01-21,USA,Search Ads,Android
+2281,2026-01-23,UK,Organic,Android
+2282,2026-01-11,Spain,Paid Social,iOS
+2283,2026-01-10,Spain,Search Ads,Android
+2284,2026-01-24,USA,Organic,iOS
+2285,2026-01-21,Spain,Paid Social,Android
+2286,2026-01-25,France,Paid Social,Android
+2287,2026-01-28,UK,Organic,iOS
+2288,2026-01-25,USA,Paid Social,iOS
+2289,2026-01-29,Greece,Organic,Android
+2290,2026-01-13,USA,Referral,Android
+2291,2026-01-12,Germany,Organic,iOS
+2292,2026-01-10,Greece,Organic,iOS
+2293,2026-01-08,UK,Organic,iOS
+2294,2026-01-23,Spain,Organic,iOS
+2295,2026-01-22,UK,Organic,Android
+2296,2026-01-25,UK,Paid Social,iOS
+2297,2026-01-06,UK,Organic,Android
+2298,2026-01-15,Germany,Organic,Android
+2299,2026-01-07,France,Organic,iOS
+2300,2026-01-27,France,Paid Social,iOS
+2301,2026-01-09,Germany,Organic,Android
+2302,2026-01-05,UK,Paid Social,iOS
+2303,2026-01-18,Greece,Search Ads,Android
+2304,2026-01-27,Germany,Search Ads,Android
+2305,2026-01-28,France,Organic,iOS
+2306,2026-01-03,USA,Referral,iOS
+2307,2026-01-10,Germany,Search Ads,Android
+2308,2026-01-05,USA,Organic,Android
+2309,2026-01-10,Germany,Paid Social,Android
+2310,2026-01-17,USA,Search Ads,Android
+2311,2026-01-09,USA,Paid Social,iOS
+2312,2026-01-03,USA,Paid Social,Android
+2313,2026-01-16,USA,Paid Social,iOS
+2314,2026-01-02,Spain,Organic,Android
+2315,2026-01-07,Germany,Referral,Android
+2316,2026-01-01,Greece,Organic,Android
+2317,2026-01-03,UK,Organic,iOS
+2318,2026-01-14,USA,Organic,iOS
+2319,2026-01-26,USA,Paid Social,Android
+2320,2026-01-24,USA,Referral,Android
+2321,2026-01-03,USA,Search Ads,Android
+2322,2026-01-02,UK,Referral,Android
+2323,2026-01-11,USA,Paid Social,Android
+2324,2026-01-20,USA,Paid Social,iOS
+2325,2026-01-23,Germany,Paid Social,Android
+2326,2026-01-25,Germany,Organic,iOS
+2327,2026-01-11,UK,Referral,iOS
+2328,2026-01-06,Germany,Paid Social,Android
+2329,2026-01-01,France,Paid Social,Android
+2330,2026-01-05,Spain,Paid Social,iOS
+2331,2026-01-02,USA,Search Ads,Android
+2332,2026-01-26,UK,Organic,Android
+2333,2026-01-09,USA,Search Ads,iOS
+2334,2026-01-25,USA,Search Ads,Android
+2335,2026-01-17,UK,Search Ads,iOS
+2336,2026-01-17,France,Organic,Android
+2337,2026-01-14,Greece,Organic,Android
+2338,2026-01-25,Greece,Paid Social,Android
+2339,2026-01-02,Greece,Referral,Android
+2340,2026-01-03,UK,Referral,Android
+2341,2026-01-13,France,Paid Social,Android
+2342,2026-01-12,Germany,Organic,Android
+2343,2026-01-17,UK,Organic,Android
+2344,2026-01-23,Germany,Paid Social,iOS
+2345,2026-01-18,Germany,Organic,Android
+2346,2026-01-08,UK,Paid Social,Android
+2347,2026-01-10,Greece,Search Ads,Android
+2348,2026-01-23,USA,Paid Social,Android
+2349,2026-01-07,Greece,Paid Social,Android
+2350,2026-01-16,France,Organic,Android
+2351,2026-01-17,UK,Organic,Android
+2352,2026-01-23,USA,Search Ads,iOS
+2353,2026-01-22,France,Paid Social,iOS
+2354,2026-01-14,Greece,Organic,Android
+2355,2026-01-10,Greece,Organic,iOS
+2356,2026-01-12,Spain,Organic,iOS
+2357,2026-01-13,Germany,Search Ads,iOS
+2358,2026-01-07,USA,Paid Social,Android
+2359,2026-01-19,Greece,Paid Social,Android
+2360,2026-01-07,UK,Paid Social,Android
+2361,2026-01-20,USA,Organic,Android
+2362,2026-01-23,France,Paid Social,iOS
+2363,2026-01-29,UK,Organic,Android
+2364,2026-01-04,France,Referral,Android
+2365,2026-01-23,USA,Organic,Android
+2366,2026-01-03,Greece,Paid Social,Android
+2367,2026-01-11,UK,Organic,Android
+2368,2026-01-06,UK,Search Ads,Android
+2369,2026-01-05,Germany,Organic,Android
+2370,2026-01-06,USA,Referral,Android
+2371,2026-01-02,Germany,Organic,Android
+2372,2026-01-25,UK,Search Ads,iOS
+2373,2026-01-02,USA,Search Ads,iOS
+2374,2026-01-12,USA,Organic,Android
+2375,2026-01-21,USA,Organic,Android
+2376,2026-01-30,USA,Paid Social,iOS
+2377,2026-01-26,UK,Search Ads,iOS
+2378,2026-01-05,USA,Referral,Android
+2379,2026-01-30,Germany,Organic,Android
+2380,2026-01-20,Germany,Paid Social,iOS
+2381,2026-01-06,Greece,Organic,Android
+2382,2026-01-14,USA,Organic,iOS
+2383,2026-01-28,USA,Paid Social,Android
+2384,2026-01-12,UK,Paid Social,Android
+2385,2026-01-06,France,Organic,iOS
+2386,2026-01-27,France,Referral,iOS
+2387,2026-01-29,Greece,Search Ads,Android
+2388,2026-01-30,USA,Search Ads,iOS
+2389,2026-01-29,Germany,Organic,iOS
+2390,2026-01-27,Spain,Referral,Android
+2391,2026-01-14,UK,Paid Social,iOS
+2392,2026-01-06,UK,Paid Social,Android
+2393,2026-01-19,Germany,Organic,Android
+2394,2026-01-07,UK,Referral,iOS
+2395,2026-01-15,USA,Paid Social,Android
+2396,2026-01-20,Germany,Search Ads,iOS
+2397,2026-01-29,UK,Search Ads,Android
+2398,2026-01-09,USA,Search Ads,Android
+2399,2026-01-08,France,Search Ads,Android
+2400,2026-01-23,France,Referral,iOS
+2401,2026-01-01,Germany,Organic,iOS
+2402,2026-01-17,UK,Organic,Android
+2403,2026-01-23,UK,Search Ads,Android
+2404,2026-01-17,France,Paid Social,Android
+2405,2026-01-12,USA,Paid Social,Android
+2406,2026-01-25,USA,Search Ads,iOS
+2407,2026-01-12,France,Paid Social,iOS
+2408,2026-01-22,Greece,Search Ads,Android
+2409,2026-01-14,USA,Paid Social,Android
+2410,2026-01-01,UK,Referral,iOS
+2411,2026-01-16,Greece,Organic,Android
+2412,2026-01-02,Germany,Paid Social,Android
+2413,2026-01-28,Germany,Referral,iOS
+2414,2026-01-19,Spain,Organic,Android
+2415,2026-01-12,UK,Paid Social,Android
+2416,2026-01-15,France,Paid Social,Android
+2417,2026-01-19,USA,Paid Social,iOS
+2418,2026-01-08,USA,Paid Social,Android
+2419,2026-01-09,Spain,Organic,iOS
+2420,2026-01-13,Germany,Referral,Android
+2421,2026-01-08,Germany,Organic,Android
+2422,2026-01-23,UK,Paid Social,iOS
+2423,2026-01-04,UK,Paid Social,Android
+2424,2026-01-25,France,Organic,Android
+2425,2026-01-11,Germany,Organic,Android
+2426,2026-01-17,UK,Referral,iOS
+2427,2026-01-05,UK,Search Ads,Android
+2428,2026-01-12,Germany,Organic,iOS
+2429,2026-01-23,USA,Search Ads,Android
+2430,2026-01-09,UK,Paid Social,Android
+2431,2026-01-04,France,Organic,Android
+2432,2026-01-16,USA,Search Ads,Android
+2433,2026-01-05,France,Paid Social,iOS
+2434,2026-01-10,UK,Organic,Android
+2435,2026-01-14,USA,Referral,iOS
+2436,2026-01-17,UK,Organic,Android
+2437,2026-01-20,Germany,Organic,Android
+2438,2026-01-21,USA,Organic,Android
+2439,2026-01-26,USA,Search Ads,iOS
+2440,2026-01-02,UK,Search Ads,Android
+2441,2026-01-11,France,Referral,Android
+2442,2026-01-01,Greece,Organic,iOS
+2443,2026-01-01,USA,Search Ads,iOS
+2444,2026-01-07,Spain,Paid Social,Android
+2445,2026-01-18,USA,Paid Social,iOS
+2446,2026-01-27,France,Organic,Android
+2447,2026-01-24,USA,Search Ads,Android
+2448,2026-01-20,France,Organic,Android
+2449,2026-01-24,USA,Paid Social,iOS
+2450,2026-01-06,USA,Paid Social,Android
+2451,2026-01-26,UK,Organic,iOS
+2452,2026-01-27,USA,Referral,iOS
+2453,2026-01-03,UK,Search Ads,Android
+2454,2026-01-15,Spain,Paid Social,Android
+2455,2026-01-25,UK,Search Ads,iOS
+2456,2026-01-15,UK,Paid Social,Android
+2457,2026-01-26,France,Search Ads,Android
+2458,2026-01-29,UK,Organic,Android
+2459,2026-01-15,Germany,Paid Social,iOS
+2460,2026-01-02,USA,Paid Social,Android
+2461,2026-01-11,UK,Paid Social,Android
+2462,2026-01-07,UK,Paid Social,Android
+2463,2026-01-15,Germany,Organic,Android
+2464,2026-01-18,UK,Referral,iOS
+2465,2026-01-14,UK,Organic,Android
+2466,2026-01-06,Greece,Organic,iOS
+2467,2026-01-10,Germany,Paid Social,iOS
+2468,2026-01-21,UK,Paid Social,Android
+2469,2026-01-01,Greece,Organic,iOS
+2470,2026-01-07,USA,Paid Social,iOS
+2471,2026-01-27,USA,Search Ads,iOS
+2472,2026-01-03,Greece,Organic,iOS
+2473,2026-01-13,UK,Referral,Android
+2474,2026-01-07,France,Paid Social,iOS
+2475,2026-01-04,USA,Paid Social,Android
+2476,2026-01-13,Germany,Organic,iOS
+2477,2026-01-16,Germany,Search Ads,Android
+2478,2026-01-06,UK,Search Ads,Android
+2479,2026-01-03,France,Organic,iOS
+2480,2026-01-05,Spain,Organic,iOS
+2481,2026-01-20,Spain,Organic,Android
+2482,2026-01-26,UK,Organic,iOS
+2483,2026-01-06,UK,Referral,iOS
+2484,2026-01-10,UK,Paid Social,iOS
+2485,2026-01-11,UK,Paid Social,iOS
+2486,2026-01-11,UK,Referral,iOS
+2487,2026-01-08,USA,Search Ads,iOS
+2488,2026-01-02,UK,Search Ads,Android
+2489,2026-01-16,Spain,Paid Social,Android
+2490,2026-01-11,Greece,Paid Social,iOS
+2491,2026-01-11,Greece,Organic,iOS
+2492,2026-01-08,France,Paid Social,Android
+2493,2026-01-28,USA,Paid Social,Android
+2494,2026-01-19,Germany,Organic,Android
+2495,2026-01-13,USA,Paid Social,iOS
+2496,2026-01-07,UK,Paid Social,iOS
+2497,2026-01-25,UK,Paid Social,Android
+2498,2026-01-27,Germany,Organic,Android
+2499,2026-01-01,Germany,Paid Social,Android
+2500,2026-01-28,USA,Paid Social,iOS
+2501,2026-01-21,UK,Search Ads,Android
+2502,2026-01-03,USA,Search Ads,Android
+2503,2026-01-23,France,Organic,Android
+2504,2026-01-04,UK,Organic,iOS
+2505,2026-01-02,Greece,Paid Social,Android
+2506,2026-01-04,Germany,Organic,Android
+2507,2026-01-14,France,Paid Social,Android
+2508,2026-01-19,USA,Referral,iOS
+2509,2026-01-13,USA,Organic,Android
+2510,2026-01-04,Germany,Paid Social,Android
+2511,2026-01-06,UK,Search Ads,Android
+2512,2026-01-26,USA,Paid Social,Android
+2513,2026-01-29,UK,Organic,iOS
+2514,2026-01-23,USA,Organic,iOS
+2515,2026-01-04,UK,Referral,Android
+2516,2026-01-25,UK,Organic,iOS
+2517,2026-01-21,USA,Paid Social,Android
+2518,2026-01-16,Germany,Search Ads,iOS
+2519,2026-01-05,USA,Organic,Android
+2520,2026-01-30,Germany,Search Ads,Android
+2521,2026-01-14,Spain,Organic,iOS
+2522,2026-01-02,France,Organic,iOS
+2523,2026-01-07,France,Paid Social,iOS
+2524,2026-01-13,USA,Referral,iOS
+2525,2026-01-02,USA,Organic,iOS
+2526,2026-01-10,USA,Organic,iOS
+2527,2026-01-15,Germany,Referral,Android
+2528,2026-01-29,UK,Organic,Android
+2529,2026-01-03,USA,Referral,iOS
+2530,2026-01-18,Greece,Search Ads,Android
+2531,2026-01-28,Greece,Paid Social,iOS
+2532,2026-01-25,France,Search Ads,Android
+2533,2026-01-28,Greece,Search Ads,Android
+2534,2026-01-06,USA,Organic,Android
+2535,2026-01-25,USA,Referral,iOS
+2536,2026-01-30,UK,Referral,Android
+2537,2026-01-10,France,Referral,iOS
+2538,2026-01-15,UK,Paid Social,Android
+2539,2026-01-16,France,Paid Social,Android
+2540,2026-01-15,France,Paid Social,iOS
+2541,2026-01-09,UK,Organic,Android
+2542,2026-01-30,UK,Paid Social,iOS
+2543,2026-01-29,UK,Paid Social,Android
+2544,2026-01-12,Germany,Search Ads,Android
+2545,2026-01-25,UK,Paid Social,Android
+2546,2026-01-12,Spain,Paid Social,iOS
+2547,2026-01-24,UK,Paid Social,Android
+2548,2026-01-18,France,Paid Social,Android
+2549,2026-01-15,UK,Referral,iOS
+2550,2026-01-04,Spain,Search Ads,iOS
+2551,2026-01-20,UK,Organic,iOS
+2552,2026-01-10,Germany,Organic,iOS
+2553,2026-01-07,USA,Search Ads,Android
+2554,2026-01-06,Greece,Paid Social,Android
+2555,2026-01-30,France,Search Ads,iOS
+2556,2026-01-04,UK,Organic,iOS
+2557,2026-01-24,USA,Organic,iOS
+2558,2026-01-26,USA,Paid Social,iOS
+2559,2026-01-01,USA,Search Ads,iOS
+2560,2026-01-18,Greece,Referral,Android
+2561,2026-01-18,UK,Referral,Android
+2562,2026-01-11,UK,Paid Social,iOS
+2563,2026-01-21,UK,Search Ads,Android
+2564,2026-01-13,Greece,Organic,Android
+2565,2026-01-14,Spain,Paid Social,Android
+2566,2026-01-13,USA,Referral,iOS
+2567,2026-01-25,USA,Paid Social,iOS
+2568,2026-01-19,Germany,Referral,iOS
+2569,2026-01-12,UK,Organic,Android
+2570,2026-01-28,USA,Organic,Android
+2571,2026-01-25,UK,Paid Social,Android
+2572,2026-01-28,UK,Referral,iOS
+2573,2026-01-22,Germany,Paid Social,Android
+2574,2026-01-12,USA,Search Ads,iOS
+2575,2026-01-24,Spain,Organic,Android
+2576,2026-01-10,UK,Search Ads,iOS
+2577,2026-01-09,Germany,Paid Social,Android
+2578,2026-01-14,Greece,Organic,iOS
+2579,2026-01-30,UK,Search Ads,iOS
+2580,2026-01-18,USA,Search Ads,Android
+2581,2026-01-12,UK,Paid Social,Android
+2582,2026-01-14,USA,Organic,Android
+2583,2026-01-09,Germany,Organic,Android
+2584,2026-01-20,Greece,Referral,iOS
+2585,2026-01-11,Spain,Search Ads,Android
+2586,2026-01-17,Germany,Search Ads,iOS
+2587,2026-01-12,France,Search Ads,Android
+2588,2026-01-10,Germany,Search Ads,iOS
+2589,2026-01-30,Spain,Organic,Android
+2590,2026-01-11,UK,Paid Social,Android
+2591,2026-01-03,Germany,Search Ads,Android
+2592,2026-01-12,France,Organic,iOS
+2593,2026-01-16,UK,Organic,Android
+2594,2026-01-03,Germany,Paid Social,iOS
+2595,2026-01-10,Spain,Referral,Android
+2596,2026-01-05,USA,Search Ads,iOS
+2597,2026-01-16,USA,Organic,iOS
+2598,2026-01-22,USA,Referral,iOS
+2599,2026-01-30,France,Organic,iOS
+2600,2026-01-12,France,Organic,Android
+2601,2026-01-26,USA,Referral,iOS
+2602,2026-01-07,UK,Search Ads,Android
+2603,2026-01-24,Greece,Referral,iOS
+2604,2026-01-17,USA,Search Ads,Android
+2605,2026-01-23,France,Search Ads,Android
+2606,2026-01-23,Germany,Organic,iOS
+2607,2026-01-16,UK,Paid Social,Android
+2608,2026-01-08,UK,Referral,Android
+2609,2026-01-16,USA,Referral,Android
+2610,2026-01-25,France,Paid Social,iOS
+2611,2026-01-30,UK,Paid Social,Android
+2612,2026-01-28,USA,Organic,Android
+2613,2026-01-06,France,Paid Social,iOS
+2614,2026-01-18,Spain,Referral,iOS
+2615,2026-01-04,Greece,Organic,Android
+2616,2026-01-21,Spain,Paid Social,Android
+2617,2026-01-30,USA,Referral,Android
+2618,2026-01-02,France,Paid Social,iOS
+2619,2026-01-20,Greece,Paid Social,Android
+2620,2026-01-29,USA,Paid Social,Android
+2621,2026-01-26,USA,Organic,Android
+2622,2026-01-12,UK,Organic,Android
+2623,2026-01-04,Germany,Organic,Android
+2624,2026-01-28,USA,Organic,iOS
+2625,2026-01-28,USA,Organic,Android
+2626,2026-01-18,Greece,Paid Social,Android
+2627,2026-01-30,Germany,Organic,iOS
+2628,2026-01-01,UK,Referral,Android
+2629,2026-01-19,Spain,Organic,Android
+2630,2026-01-02,Spain,Paid Social,Android
+2631,2026-01-29,UK,Referral,iOS
+2632,2026-01-21,UK,Organic,Android
+2633,2026-01-28,UK,Paid Social,iOS
+2634,2026-01-17,Germany,Search Ads,Android
+2635,2026-01-03,France,Paid Social,Android
+2636,2026-01-01,USA,Organic,Android
+2637,2026-01-11,Greece,Search Ads,Android
+2638,2026-01-23,Greece,Search Ads,Android
+2639,2026-01-05,UK,Paid Social,iOS
+2640,2026-01-26,France,Organic,Android
+2641,2026-01-08,USA,Organic,Android
+2642,2026-01-15,USA,Search Ads,iOS
+2643,2026-01-07,UK,Paid Social,Android
+2644,2026-01-14,Spain,Organic,Android
+2645,2026-01-14,UK,Paid Social,Android
+2646,2026-01-01,France,Referral,Android
+2647,2026-01-18,France,Organic,iOS
+2648,2026-01-24,Germany,Organic,iOS
+2649,2026-01-29,France,Paid Social,Android
+2650,2026-01-10,UK,Search Ads,iOS
+2651,2026-01-27,USA,Paid Social,Android
+2652,2026-01-27,Greece,Referral,iOS
+2653,2026-01-30,Germany,Organic,iOS
+2654,2026-01-12,UK,Paid Social,Android
+2655,2026-01-26,Greece,Paid Social,Android
+2656,2026-01-17,Greece,Paid Social,iOS
+2657,2026-01-02,UK,Paid Social,Android
+2658,2026-01-09,USA,Search Ads,Android
+2659,2026-01-21,Germany,Paid Social,iOS
+2660,2026-01-05,UK,Search Ads,Android
+2661,2026-01-14,Spain,Organic,Android
+2662,2026-01-24,Spain,Paid Social,Android
+2663,2026-01-05,Greece,Paid Social,iOS
+2664,2026-01-15,Germany,Paid Social,Android
+2665,2026-01-07,USA,Organic,Android
+2666,2026-01-17,USA,Referral,Android
+2667,2026-01-08,Germany,Referral,Android
+2668,2026-01-29,USA,Search Ads,iOS
+2669,2026-01-03,Greece,Referral,Android
+2670,2026-01-29,UK,Organic,iOS
+2671,2026-01-24,USA,Paid Social,Android
+2672,2026-01-26,USA,Paid Social,iOS
+2673,2026-01-26,France,Referral,Android
+2674,2026-01-06,Greece,Organic,iOS
+2675,2026-01-28,UK,Organic,Android
+2676,2026-01-18,Greece,Search Ads,iOS
+2677,2026-01-29,UK,Organic,Android
+2678,2026-01-27,Greece,Search Ads,Android
+2679,2026-01-18,USA,Organic,Android
+2680,2026-01-12,USA,Search Ads,Android
+2681,2026-01-04,USA,Referral,Android
+2682,2026-01-04,Germany,Paid Social,iOS
+2683,2026-01-12,Greece,Organic,iOS
+2684,2026-01-25,USA,Organic,iOS
+2685,2026-01-16,Greece,Organic,iOS
+2686,2026-01-15,France,Organic,Android
+2687,2026-01-08,Greece,Paid Social,Android
+2688,2026-01-17,USA,Paid Social,iOS
+2689,2026-01-20,France,Organic,Android
+2690,2026-01-30,USA,Organic,Android
+2691,2026-01-22,USA,Referral,Android
+2692,2026-01-19,USA,Organic,Android
+2693,2026-01-28,Greece,Paid Social,Android
+2694,2026-01-13,USA,Paid Social,Android
+2695,2026-01-29,France,Organic,Android
+2696,2026-01-12,Spain,Referral,iOS
+2697,2026-01-04,Germany,Organic,iOS
+2698,2026-01-13,UK,Search Ads,Android
+2699,2026-01-04,France,Paid Social,Android
+2700,2026-01-04,USA,Search Ads,Android
+2701,2026-01-27,UK,Search Ads,Android
+2702,2026-01-24,UK,Search Ads,Android
+2703,2026-01-07,UK,Paid Social,iOS
+2704,2026-01-26,Germany,Paid Social,iOS
+2705,2026-01-03,UK,Search Ads,Android
+2706,2026-01-09,Greece,Paid Social,iOS
+2707,2026-01-22,Greece,Paid Social,iOS
+2708,2026-01-10,Spain,Organic,iOS
+2709,2026-01-22,Greece,Organic,Android
+2710,2026-01-27,Greece,Paid Social,iOS
+2711,2026-01-02,Germany,Organic,iOS
+2712,2026-01-01,UK,Paid Social,Android
+2713,2026-01-29,Spain,Organic,iOS
+2714,2026-01-16,Spain,Paid Social,iOS
+2715,2026-01-16,Germany,Search Ads,Android
+2716,2026-01-14,Germany,Paid Social,Android
+2717,2026-01-14,Germany,Search Ads,Android
+2718,2026-01-21,Greece,Organic,iOS
+2719,2026-01-18,UK,Organic,Android
+2720,2026-01-05,Greece,Search Ads,Android
+2721,2026-01-19,Greece,Search Ads,Android
+2722,2026-01-21,USA,Search Ads,iOS
+2723,2026-01-04,Greece,Search Ads,iOS
+2724,2026-01-12,Greece,Search Ads,Android
+2725,2026-01-24,Germany,Search Ads,Android
+2726,2026-01-19,Germany,Search Ads,Android
+2727,2026-01-05,Greece,Search Ads,Android
+2728,2026-01-02,Greece,Organic,iOS
+2729,2026-01-18,UK,Organic,Android
+2730,2026-01-14,UK,Paid Social,iOS
+2731,2026-01-29,France,Paid Social,iOS
+2732,2026-01-16,Spain,Search Ads,iOS
+2733,2026-01-28,Germany,Paid Social,Android
+2734,2026-01-07,Germany,Organic,Android
+2735,2026-01-14,USA,Search Ads,Android
+2736,2026-01-05,USA,Organic,iOS
+2737,2026-01-18,UK,Search Ads,iOS
+2738,2026-01-06,Greece,Organic,iOS
+2739,2026-01-15,Germany,Paid Social,iOS
+2740,2026-01-11,USA,Paid Social,Android
+2741,2026-01-06,Greece,Organic,iOS
+2742,2026-01-03,UK,Organic,iOS
+2743,2026-01-16,UK,Organic,Android
+2744,2026-01-29,UK,Paid Social,iOS
+2745,2026-01-06,Germany,Paid Social,iOS
+2746,2026-01-13,USA,Search Ads,iOS
+2747,2026-01-07,USA,Organic,iOS
+2748,2026-01-25,UK,Paid Social,Android
+2749,2026-01-13,Greece,Organic,Android
+2750,2026-01-30,France,Referral,Android
+2751,2026-01-08,Germany,Search Ads,iOS
+2752,2026-01-03,Greece,Referral,Android
+2753,2026-01-18,UK,Referral,iOS
+2754,2026-01-20,France,Paid Social,Android
+2755,2026-01-30,France,Search Ads,Android
+2756,2026-01-27,France,Paid Social,Android
+2757,2026-01-27,USA,Referral,iOS
+2758,2026-01-20,Germany,Paid Social,Android
+2759,2026-01-11,Germany,Paid Social,Android
+2760,2026-01-13,UK,Referral,Android
+2761,2026-01-05,USA,Search Ads,Android
+2762,2026-01-13,USA,Referral,iOS
+2763,2026-01-11,UK,Organic,Android
+2764,2026-01-02,France,Organic,Android
+2765,2026-01-07,Germany,Paid Social,Android
+2766,2026-01-17,Greece,Paid Social,Android
+2767,2026-01-12,UK,Paid Social,Android
+2768,2026-01-30,France,Organic,Android
+2769,2026-01-15,Spain,Search Ads,Android
+2770,2026-01-29,Germany,Organic,Android
+2771,2026-01-20,Spain,Search Ads,Android
+2772,2026-01-02,France,Referral,iOS
+2773,2026-01-07,France,Paid Social,Android
+2774,2026-01-22,France,Paid Social,iOS
+2775,2026-01-17,Germany,Organic,iOS
+2776,2026-01-10,France,Organic,iOS
+2777,2026-01-16,USA,Search Ads,Android
+2778,2026-01-28,USA,Paid Social,iOS
+2779,2026-01-12,UK,Organic,iOS
+2780,2026-01-02,USA,Referral,iOS
+2781,2026-01-10,Spain,Search Ads,iOS
+2782,2026-01-29,UK,Search Ads,Android
+2783,2026-01-23,Spain,Paid Social,iOS
+2784,2026-01-26,Germany,Referral,iOS
+2785,2026-01-28,UK,Organic,Android
+2786,2026-01-04,Greece,Organic,Android
+2787,2026-01-09,France,Referral,iOS
+2788,2026-01-02,USA,Referral,Android
+2789,2026-01-01,UK,Paid Social,iOS
+2790,2026-01-26,USA,Organic,Android
+2791,2026-01-29,UK,Paid Social,iOS
+2792,2026-01-05,Germany,Search Ads,Android
+2793,2026-01-22,France,Search Ads,iOS
+2794,2026-01-17,USA,Paid Social,Android
+2795,2026-01-03,France,Organic,iOS
+2796,2026-01-28,USA,Search Ads,Android
+2797,2026-01-27,Spain,Search Ads,Android
+2798,2026-01-18,UK,Paid Social,Android
+2799,2026-01-22,UK,Paid Social,Android
+2800,2026-01-12,Greece,Referral,iOS
+2801,2026-01-24,USA,Organic,Android
+2802,2026-01-14,USA,Paid Social,Android
+2803,2026-01-30,USA,Paid Social,iOS
+2804,2026-01-02,UK,Paid Social,Android
+2805,2026-01-06,Greece,Referral,Android
+2806,2026-01-30,USA,Paid Social,iOS
+2807,2026-01-09,Spain,Paid Social,Android
+2808,2026-01-10,UK,Organic,iOS
+2809,2026-01-24,UK,Search Ads,iOS
+2810,2026-01-06,UK,Organic,Android
+2811,2026-01-16,Germany,Organic,Android
+2812,2026-01-09,UK,Paid Social,iOS
+2813,2026-01-06,UK,Paid Social,Android
+2814,2026-01-29,USA,Referral,iOS
+2815,2026-01-06,UK,Search Ads,Android
+2816,2026-01-03,Germany,Search Ads,Android
+2817,2026-01-21,Greece,Paid Social,iOS
+2818,2026-01-27,Spain,Paid Social,Android
+2819,2026-01-04,Germany,Referral,Android
+2820,2026-01-22,UK,Paid Social,Android
+2821,2026-01-17,Greece,Search Ads,iOS
+2822,2026-01-25,USA,Paid Social,iOS
+2823,2026-01-04,France,Organic,Android
+2824,2026-01-30,Greece,Paid Social,Android
+2825,2026-01-19,Greece,Organic,iOS
+2826,2026-01-26,Greece,Organic,Android
+2827,2026-01-11,USA,Organic,Android
+2828,2026-01-29,Spain,Organic,Android
+2829,2026-01-19,Germany,Paid Social,Android
+2830,2026-01-04,UK,Referral,Android
+2831,2026-01-28,France,Paid Social,iOS
+2832,2026-01-24,USA,Search Ads,iOS
+2833,2026-01-10,UK,Paid Social,Android
+2834,2026-01-17,UK,Organic,Android
+2835,2026-01-12,Germany,Organic,Android
+2836,2026-01-17,France,Referral,Android
+2837,2026-01-29,USA,Paid Social,iOS
+2838,2026-01-27,USA,Referral,Android
+2839,2026-01-07,France,Paid Social,iOS
+2840,2026-01-30,UK,Search Ads,Android
+2841,2026-01-14,UK,Search Ads,Android
+2842,2026-01-22,Greece,Referral,iOS
+2843,2026-01-23,France,Organic,Android
+2844,2026-01-15,USA,Referral,Android
+2845,2026-01-14,UK,Paid Social,Android
+2846,2026-01-14,Greece,Search Ads,iOS
+2847,2026-01-26,USA,Paid Social,Android
+2848,2026-01-12,USA,Paid Social,Android
+2849,2026-01-09,USA,Paid Social,Android
+2850,2026-01-11,UK,Search Ads,Android
+2851,2026-01-06,Spain,Organic,Android
+2852,2026-01-12,France,Paid Social,Android
+2853,2026-01-04,USA,Paid Social,iOS
+2854,2026-01-03,USA,Search Ads,iOS
+2855,2026-01-22,Spain,Paid Social,Android
+2856,2026-01-03,Spain,Search Ads,Android
+2857,2026-01-18,USA,Paid Social,Android
+2858,2026-01-24,Germany,Search Ads,Android
+2859,2026-01-22,Germany,Search Ads,iOS
+2860,2026-01-14,France,Search Ads,Android
+2861,2026-01-06,USA,Search Ads,iOS
+2862,2026-01-28,Greece,Paid Social,Android
+2863,2026-01-26,Greece,Organic,iOS
+2864,2026-01-19,Spain,Search Ads,iOS
+2865,2026-01-03,France,Organic,iOS
+2866,2026-01-02,Spain,Organic,iOS
+2867,2026-01-10,Germany,Search Ads,iOS
+2868,2026-01-05,France,Paid Social,Android
+2869,2026-01-26,France,Paid Social,Android
+2870,2026-01-07,UK,Referral,Android
+2871,2026-01-09,Greece,Organic,iOS
+2872,2026-01-30,Spain,Organic,Android
+2873,2026-01-25,Greece,Organic,iOS
+2874,2026-01-07,USA,Organic,Android
+2875,2026-01-12,USA,Search Ads,iOS
+2876,2026-01-16,USA,Search Ads,Android
+2877,2026-01-20,UK,Paid Social,iOS
+2878,2026-01-29,USA,Organic,Android
+2879,2026-01-27,UK,Paid Social,Android
+2880,2026-01-30,France,Organic,iOS
+2881,2026-01-02,UK,Search Ads,Android
+2882,2026-01-08,USA,Paid Social,Android
+2883,2026-01-17,France,Organic,iOS
+2884,2026-01-02,UK,Search Ads,iOS
+2885,2026-01-11,UK,Search Ads,Android
+2886,2026-01-05,France,Paid Social,Android
+2887,2026-01-28,Greece,Paid Social,Android
+2888,2026-01-02,UK,Paid Social,Android
+2889,2026-01-05,Germany,Organic,iOS
+2890,2026-01-06,Spain,Organic,Android
+2891,2026-01-05,USA,Search Ads,Android
+2892,2026-01-18,Germany,Referral,Android
+2893,2026-01-11,Spain,Paid Social,iOS
+2894,2026-01-28,Germany,Paid Social,Android
+2895,2026-01-08,Germany,Paid Social,Android
+2896,2026-01-17,Germany,Paid Social,iOS
+2897,2026-01-20,UK,Organic,iOS
+2898,2026-01-19,UK,Paid Social,Android
+2899,2026-01-24,USA,Referral,iOS
+2900,2026-01-07,Greece,Search Ads,Android
+2901,2026-01-16,USA,Referral,Android
+2902,2026-01-25,UK,Organic,Android
+2903,2026-01-26,Germany,Paid Social,Android
+2904,2026-01-19,Greece,Paid Social,iOS
+2905,2026-01-20,USA,Organic,Android
+2906,2026-01-26,USA,Organic,iOS
+2907,2026-01-19,Germany,Search Ads,Android
+2908,2026-01-29,UK,Search Ads,Android
+2909,2026-01-04,UK,Paid Social,Android
+2910,2026-01-11,France,Organic,Android
+2911,2026-01-04,UK,Paid Social,iOS
+2912,2026-01-03,France,Organic,iOS
+2913,2026-01-15,UK,Organic,iOS
+2914,2026-01-07,UK,Paid Social,iOS
+2915,2026-01-13,USA,Paid Social,Android
+2916,2026-01-14,Germany,Referral,Android
+2917,2026-01-19,Greece,Paid Social,Android
+2918,2026-01-29,Spain,Organic,iOS
+2919,2026-01-26,Greece,Organic,Android
+2920,2026-01-12,Germany,Search Ads,Android
+2921,2026-01-10,Germany,Organic,iOS
+2922,2026-01-24,Germany,Organic,Android
+2923,2026-01-04,France,Paid Social,Android
+2924,2026-01-17,Greece,Organic,Android
+2925,2026-01-13,Spain,Paid Social,Android
+2926,2026-01-06,USA,Paid Social,Android
+2927,2026-01-19,Spain,Organic,iOS
+2928,2026-01-10,France,Search Ads,iOS
+2929,2026-01-06,Spain,Paid Social,Android
+2930,2026-01-20,USA,Paid Social,iOS
+2931,2026-01-06,Germany,Organic,iOS
+2932,2026-01-21,Germany,Paid Social,iOS
+2933,2026-01-05,USA,Organic,iOS
+2934,2026-01-14,Germany,Paid Social,iOS
+2935,2026-01-25,USA,Organic,Android
+2936,2026-01-07,Greece,Referral,Android
+2937,2026-01-24,France,Organic,Android
+2938,2026-01-22,UK,Referral,Android
+2939,2026-01-28,Spain,Referral,iOS
+2940,2026-01-06,UK,Paid Social,iOS
+2941,2026-01-22,Greece,Paid Social,Android
+2942,2026-01-29,France,Paid Social,iOS
+2943,2026-01-23,France,Referral,iOS
+2944,2026-01-06,USA,Paid Social,Android
+2945,2026-01-25,Spain,Paid Social,iOS
+2946,2026-01-04,UK,Organic,Android
+2947,2026-01-18,France,Search Ads,Android
+2948,2026-01-15,Germany,Organic,Android
+2949,2026-01-16,USA,Organic,iOS
+2950,2026-01-16,Germany,Organic,Android
+2951,2026-01-01,Greece,Paid Social,Android
+2952,2026-01-16,USA,Referral,iOS
+2953,2026-01-29,USA,Search Ads,iOS
+2954,2026-01-14,UK,Organic,Android
+2955,2026-01-09,Spain,Paid Social,Android
+2956,2026-01-30,USA,Search Ads,iOS
+2957,2026-01-03,UK,Paid Social,iOS
+2958,2026-01-15,USA,Organic,Android
+2959,2026-01-16,UK,Paid Social,Android
+2960,2026-01-15,Greece,Paid Social,Android
+2961,2026-01-28,USA,Referral,iOS
+2962,2026-01-13,Greece,Search Ads,Android
+2963,2026-01-30,Greece,Organic,iOS
+2964,2026-01-03,USA,Search Ads,Android
+2965,2026-01-23,Greece,Organic,iOS
+2966,2026-01-18,France,Referral,Android
+2967,2026-01-08,France,Paid Social,iOS
+2968,2026-01-07,Greece,Organic,Android
+2969,2026-01-22,USA,Paid Social,Android
+2970,2026-01-20,Greece,Organic,Android
+2971,2026-01-19,USA,Organic,Android
+2972,2026-01-02,Greece,Paid Social,Android
+2973,2026-01-18,Spain,Search Ads,iOS
+2974,2026-01-30,UK,Search Ads,iOS
+2975,2026-01-01,USA,Paid Social,Android
+2976,2026-01-15,Greece,Organic,Android
+2977,2026-01-15,UK,Paid Social,Android
+2978,2026-01-27,Germany,Paid Social,iOS
+2979,2026-01-09,USA,Organic,Android
+2980,2026-01-15,Spain,Referral,Android
+2981,2026-01-22,Greece,Referral,Android
+2982,2026-01-02,Greece,Organic,Android
+2983,2026-01-25,Germany,Search Ads,Android
+2984,2026-01-25,Germany,Paid Social,Android
+2985,2026-01-22,France,Organic,Android
+2986,2026-01-20,Spain,Paid Social,iOS
+2987,2026-01-23,France,Organic,Android
+2988,2026-01-24,Greece,Organic,iOS
+2989,2026-01-28,Germany,Referral,Android
+2990,2026-01-13,USA,Paid Social,iOS
+2991,2026-01-14,UK,Organic,iOS
+2992,2026-01-20,USA,Paid Social,Android
+2993,2026-01-06,UK,Referral,iOS
+2994,2026-01-26,UK,Paid Social,Android
+2995,2026-01-24,France,Referral,Android
+2996,2026-01-19,UK,Referral,iOS
+2997,2026-01-10,Spain,Paid Social,iOS
+2998,2026-01-11,UK,Search Ads,Android
+2999,2026-01-14,Greece,Search Ads,Android
+3000,2026-01-20,UK,Search Ads,Android
+3001,2026-01-24,UK,Paid Social,Android
+3002,2026-01-21,USA,Organic,iOS
+3003,2026-01-28,Greece,Organic,Android
+3004,2026-01-29,USA,Paid Social,iOS
+3005,2026-01-22,France,Search Ads,Android
+3006,2026-01-12,Germany,Search Ads,iOS
+3007,2026-01-18,UK,Paid Social,iOS
+3008,2026-01-13,Germany,Organic,iOS
+3009,2026-01-19,France,Organic,Android
+3010,2026-01-25,USA,Search Ads,Android
+3011,2026-01-12,Greece,Paid Social,Android
+3012,2026-01-16,USA,Search Ads,iOS
+3013,2026-01-02,Germany,Organic,iOS
+3014,2026-01-23,UK,Paid Social,Android
+3015,2026-01-15,Greece,Referral,Android
+3016,2026-01-14,Spain,Organic,Android
+3017,2026-01-16,UK,Organic,Android
+3018,2026-01-07,UK,Search Ads,Android
+3019,2026-01-18,Greece,Paid Social,Android
+3020,2026-01-23,USA,Referral,iOS
+3021,2026-01-11,Germany,Referral,Android
+3022,2026-01-04,UK,Search Ads,iOS
+3023,2026-01-12,Germany,Organic,Android
+3024,2026-01-06,USA,Paid Social,Android
+3025,2026-01-12,UK,Referral,iOS
+3026,2026-01-19,Spain,Paid Social,iOS
+3027,2026-01-04,UK,Referral,Android
+3028,2026-01-23,UK,Search Ads,iOS
+3029,2026-01-07,Spain,Organic,Android
+3030,2026-01-27,France,Paid Social,Android
+3031,2026-01-22,UK,Search Ads,iOS
+3032,2026-01-09,France,Organic,iOS
+3033,2026-01-17,USA,Paid Social,Android
+3034,2026-01-04,UK,Search Ads,iOS
+3035,2026-01-03,France,Organic,iOS
+3036,2026-01-29,France,Paid Social,Android
+3037,2026-01-25,UK,Search Ads,Android
+3038,2026-01-05,USA,Search Ads,Android
+3039,2026-01-09,Germany,Paid Social,Android
+3040,2026-01-06,Greece,Referral,iOS
+3041,2026-01-12,Spain,Referral,Android
+3042,2026-01-09,USA,Paid Social,Android
+3043,2026-01-10,USA,Organic,Android
+3044,2026-01-16,USA,Search Ads,Android
+3045,2026-01-06,USA,Organic,iOS
+3046,2026-01-27,UK,Search Ads,Android
+3047,2026-01-22,Spain,Paid Social,Android
+3048,2026-01-23,USA,Paid Social,Android
+3049,2026-01-06,USA,Paid Social,iOS
+3050,2026-01-22,Germany,Paid Social,iOS
+3051,2026-01-26,UK,Referral,iOS
+3052,2026-01-06,Greece,Organic,Android
+3053,2026-01-23,Germany,Referral,Android
+3054,2026-01-11,UK,Organic,iOS
+3055,2026-01-24,USA,Search Ads,iOS
+3056,2026-01-15,France,Referral,Android
+3057,2026-01-25,UK,Paid Social,iOS
+3058,2026-01-05,UK,Organic,Android
+3059,2026-01-12,USA,Search Ads,Android
+3060,2026-01-09,Greece,Search Ads,iOS
+3061,2026-01-08,Spain,Paid Social,Android
+3062,2026-01-10,Germany,Paid Social,iOS
+3063,2026-01-12,Greece,Search Ads,iOS
+3064,2026-01-04,UK,Organic,iOS
+3065,2026-01-22,Spain,Paid Social,Android
+3066,2026-01-17,UK,Paid Social,iOS
+3067,2026-01-25,USA,Organic,iOS
+3068,2026-01-22,UK,Search Ads,Android
+3069,2026-01-05,UK,Paid Social,Android
+3070,2026-01-03,France,Referral,Android
+3071,2026-01-13,Greece,Paid Social,Android
+3072,2026-01-15,Greece,Paid Social,iOS
+3073,2026-01-08,USA,Paid Social,Android
+3074,2026-01-24,France,Paid Social,iOS
+3075,2026-01-18,UK,Search Ads,Android
+3076,2026-01-23,Greece,Search Ads,Android
+3077,2026-01-04,Spain,Search Ads,iOS
+3078,2026-01-25,USA,Paid Social,Android
+3079,2026-01-07,France,Organic,Android
+3080,2026-01-14,France,Organic,Android
+3081,2026-01-14,USA,Search Ads,Android
+3082,2026-01-25,Germany,Paid Social,Android
+3083,2026-01-09,UK,Paid Social,iOS
+3084,2026-01-08,USA,Paid Social,Android
+3085,2026-01-11,USA,Paid Social,iOS
+3086,2026-01-11,Spain,Search Ads,iOS
+3087,2026-01-06,USA,Paid Social,Android
+3088,2026-01-06,UK,Referral,Android
+3089,2026-01-07,Germany,Organic,Android
+3090,2026-01-15,USA,Paid Social,iOS
+3091,2026-01-11,Germany,Organic,Android
+3092,2026-01-12,France,Search Ads,Android
+3093,2026-01-22,USA,Paid Social,Android
+3094,2026-01-08,Greece,Paid Social,Android
+3095,2026-01-28,USA,Search Ads,iOS
+3096,2026-01-23,USA,Paid Social,Android
+3097,2026-01-06,Spain,Organic,Android
+3098,2026-01-10,Germany,Paid Social,Android
+3099,2026-01-06,USA,Organic,iOS
+3100,2026-01-09,Germany,Referral,iOS
+3101,2026-01-11,USA,Search Ads,Android
+3102,2026-01-04,Greece,Search Ads,Android
+3103,2026-01-01,France,Referral,iOS
+3104,2026-01-14,Spain,Search Ads,Android
+3105,2026-01-22,USA,Paid Social,Android
+3106,2026-01-10,USA,Organic,Android
+3107,2026-01-26,Greece,Paid Social,Android
+3108,2026-01-12,USA,Referral,Android
+3109,2026-01-28,Germany,Referral,Android
+3110,2026-01-08,USA,Search Ads,Android
+3111,2026-01-17,Greece,Organic,Android
+3112,2026-01-23,USA,Organic,Android
+3113,2026-01-02,UK,Referral,Android
+3114,2026-01-28,USA,Organic,Android
+3115,2026-01-11,USA,Paid Social,iOS
+3116,2026-01-15,UK,Paid Social,iOS
+3117,2026-01-19,Germany,Paid Social,iOS
+3118,2026-01-20,France,Search Ads,Android
+3119,2026-01-01,USA,Referral,Android
+3120,2026-01-27,Greece,Search Ads,Android
+3121,2026-01-19,Germany,Paid Social,iOS
+3122,2026-01-30,UK,Paid Social,Android
+3123,2026-01-15,USA,Referral,Android
+3124,2026-01-19,USA,Paid Social,iOS
+3125,2026-01-14,Greece,Paid Social,Android
+3126,2026-01-27,USA,Search Ads,Android
+3127,2026-01-25,USA,Organic,Android
+3128,2026-01-28,France,Organic,iOS
+3129,2026-01-16,Greece,Referral,iOS
+3130,2026-01-24,UK,Paid Social,Android
+3131,2026-01-11,Germany,Organic,iOS
+3132,2026-01-14,UK,Organic,Android
+3133,2026-01-23,Germany,Referral,Android
+3134,2026-01-03,Greece,Paid Social,iOS
+3135,2026-01-22,Greece,Paid Social,iOS
+3136,2026-01-01,USA,Organic,iOS
+3137,2026-01-18,UK,Referral,iOS
+3138,2026-01-15,USA,Referral,Android
+3139,2026-01-15,Greece,Paid Social,Android
+3140,2026-01-15,USA,Paid Social,Android
+3141,2026-01-15,Germany,Search Ads,Android
+3142,2026-01-13,France,Search Ads,Android
+3143,2026-01-14,France,Search Ads,Android
+3144,2026-01-18,Germany,Referral,Android
+3145,2026-01-23,USA,Paid Social,iOS
+3146,2026-01-17,UK,Paid Social,Android
+3147,2026-01-20,USA,Paid Social,Android
+3148,2026-01-26,Greece,Search Ads,iOS
+3149,2026-01-30,Germany,Organic,iOS
+3150,2026-01-04,UK,Organic,Android
+3151,2026-01-22,France,Search Ads,iOS
+3152,2026-01-07,Germany,Paid Social,iOS
+3153,2026-01-06,USA,Search Ads,iOS
+3154,2026-01-24,Germany,Organic,Android
+3155,2026-01-03,UK,Paid Social,Android
+3156,2026-01-26,UK,Organic,iOS
+3157,2026-01-24,Spain,Search Ads,Android
+3158,2026-01-30,France,Search Ads,iOS
+3159,2026-01-21,Greece,Paid Social,iOS
+3160,2026-01-27,USA,Paid Social,iOS
+3161,2026-01-04,Germany,Organic,iOS
+3162,2026-01-27,Greece,Search Ads,Android
+3163,2026-01-05,USA,Referral,iOS
+3164,2026-01-10,Greece,Search Ads,iOS
+3165,2026-01-04,UK,Organic,Android
+3166,2026-01-13,USA,Paid Social,iOS
+3167,2026-01-23,UK,Organic,iOS
+3168,2026-01-09,France,Organic,iOS
+3169,2026-01-25,USA,Organic,Android
+3170,2026-01-19,France,Organic,Android
+3171,2026-01-19,USA,Organic,iOS
+3172,2026-01-29,France,Search Ads,Android
+3173,2026-01-13,Germany,Organic,iOS
+3174,2026-01-11,USA,Search Ads,Android
+3175,2026-01-30,USA,Referral,Android
+3176,2026-01-17,Spain,Paid Social,Android
+3177,2026-01-19,UK,Paid Social,iOS
+3178,2026-01-09,USA,Search Ads,Android
+3179,2026-01-07,France,Organic,iOS
+3180,2026-01-06,Germany,Paid Social,iOS
+3181,2026-01-07,France,Paid Social,iOS
+3182,2026-01-06,Germany,Search Ads,Android
+3183,2026-01-23,UK,Search Ads,Android
+3184,2026-01-02,USA,Search Ads,iOS
+3185,2026-01-19,Germany,Search Ads,Android
+3186,2026-01-29,Greece,Paid Social,Android
+3187,2026-01-23,Greece,Search Ads,iOS
+3188,2026-01-13,UK,Referral,Android
+3189,2026-01-02,France,Paid Social,Android
+3190,2026-01-26,France,Referral,iOS
+3191,2026-01-01,USA,Referral,Android
+3192,2026-01-21,Greece,Paid Social,Android
+3193,2026-01-21,USA,Organic,Android
+3194,2026-01-06,France,Organic,iOS
+3195,2026-01-23,USA,Search Ads,iOS
+3196,2026-01-06,UK,Organic,iOS
+3197,2026-01-07,Greece,Paid Social,iOS
+3198,2026-01-25,Spain,Paid Social,Android
+3199,2026-01-30,France,Referral,iOS
+3200,2026-01-08,Greece,Search Ads,Android
+3201,2026-01-28,France,Search Ads,iOS
+3202,2026-01-28,Greece,Paid Social,iOS
+3203,2026-01-24,Greece,Organic,Android
+3204,2026-01-05,France,Search Ads,iOS
+3205,2026-01-09,USA,Organic,iOS
+3206,2026-01-21,Germany,Paid Social,Android
+3207,2026-01-30,Spain,Referral,iOS
+3208,2026-01-25,France,Paid Social,iOS
+3209,2026-01-13,Greece,Paid Social,Android
+3210,2026-01-08,USA,Search Ads,Android
+3211,2026-01-29,France,Search Ads,iOS
+3212,2026-01-09,USA,Paid Social,Android
+3213,2026-01-11,Spain,Paid Social,Android
+3214,2026-01-29,USA,Organic,iOS
+3215,2026-01-17,Greece,Paid Social,iOS
+3216,2026-01-08,UK,Organic,Android
+3217,2026-01-01,France,Paid Social,Android
+3218,2026-01-13,Spain,Search Ads,iOS
+3219,2026-01-30,Greece,Organic,Android
+3220,2026-01-13,Greece,Paid Social,iOS
+3221,2026-01-21,France,Organic,iOS
+3222,2026-01-08,Greece,Organic,Android
+3223,2026-01-24,Greece,Organic,iOS
+3224,2026-01-24,France,Organic,iOS
+3225,2026-01-19,France,Referral,iOS
+3226,2026-01-24,France,Referral,Android
+3227,2026-01-18,USA,Search Ads,Android
+3228,2026-01-12,UK,Paid Social,iOS
+3229,2026-01-23,Spain,Search Ads,iOS
+3230,2026-01-26,UK,Referral,iOS
+3231,2026-01-26,UK,Paid Social,Android
+3232,2026-01-07,France,Organic,Android
+3233,2026-01-21,USA,Search Ads,Android
+3234,2026-01-01,France,Referral,iOS
+3235,2026-01-18,UK,Organic,iOS
+3236,2026-01-18,Spain,Paid Social,iOS
+3237,2026-01-11,USA,Paid Social,Android
+3238,2026-01-30,USA,Paid Social,iOS
+3239,2026-01-27,Spain,Search Ads,Android
+3240,2026-01-02,Germany,Paid Social,Android
+3241,2026-01-07,USA,Referral,Android
+3242,2026-01-07,USA,Search Ads,Android
+3243,2026-01-27,France,Organic,iOS
+3244,2026-01-16,France,Search Ads,iOS
+3245,2026-01-22,USA,Search Ads,Android
+3246,2026-01-25,Greece,Paid Social,Android
+3247,2026-01-24,UK,Paid Social,Android
+3248,2026-01-03,Spain,Search Ads,iOS
+3249,2026-01-05,Spain,Paid Social,Android
+3250,2026-01-12,Spain,Organic,Android
+3251,2026-01-11,Greece,Paid Social,Android
+3252,2026-01-23,Germany,Organic,iOS
+3253,2026-01-05,France,Search Ads,Android
+3254,2026-01-12,France,Organic,Android
+3255,2026-01-08,Greece,Paid Social,Android
+3256,2026-01-06,USA,Paid Social,Android
+3257,2026-01-06,Greece,Search Ads,Android
+3258,2026-01-06,Germany,Paid Social,Android
+3259,2026-01-17,UK,Referral,iOS
+3260,2026-01-13,Greece,Referral,Android
+3261,2026-01-14,Greece,Organic,Android
+3262,2026-01-15,Spain,Search Ads,iOS
+3263,2026-01-23,USA,Organic,Android
+3264,2026-01-26,Spain,Search Ads,Android
+3265,2026-01-16,Germany,Paid Social,Android
+3266,2026-01-20,Germany,Organic,Android
+3267,2026-01-23,Germany,Organic,Android
+3268,2026-01-21,USA,Paid Social,iOS
+3269,2026-01-05,Germany,Search Ads,Android
+3270,2026-01-30,USA,Search Ads,iOS
+3271,2026-01-05,France,Organic,iOS
+3272,2026-01-13,France,Paid Social,Android
+3273,2026-01-20,UK,Paid Social,iOS
+3274,2026-01-13,USA,Paid Social,Android
+3275,2026-01-08,UK,Organic,Android
+3276,2026-01-28,Greece,Paid Social,iOS
+3277,2026-01-03,USA,Referral,Android
+3278,2026-01-08,USA,Paid Social,iOS
+3279,2026-01-30,USA,Search Ads,Android
+3280,2026-01-22,Greece,Paid Social,Android
+3281,2026-01-03,Spain,Paid Social,Android
+3282,2026-01-23,Spain,Paid Social,Android
+3283,2026-01-30,Germany,Organic,Android
+3284,2026-01-03,France,Organic,Android
+3285,2026-01-13,UK,Referral,Android
+3286,2026-01-15,USA,Referral,Android
+3287,2026-01-04,France,Search Ads,iOS
+3288,2026-01-07,France,Organic,Android
+3289,2026-01-06,France,Organic,Android
+3290,2026-01-06,Germany,Organic,iOS
+3291,2026-01-13,France,Referral,iOS
+3292,2026-01-14,USA,Search Ads,iOS
+3293,2026-01-08,Greece,Paid Social,iOS
+3294,2026-01-09,Greece,Referral,Android
+3295,2026-01-06,France,Organic,Android
+3296,2026-01-24,USA,Paid Social,iOS
+3297,2026-01-07,USA,Organic,Android
+3298,2026-01-28,Spain,Paid Social,iOS
+3299,2026-01-17,USA,Referral,Android
+3300,2026-01-25,Germany,Referral,iOS
+3301,2026-01-20,Germany,Organic,iOS
+3302,2026-01-08,USA,Organic,Android
+3303,2026-01-19,France,Paid Social,Android
+3304,2026-01-09,USA,Organic,iOS
+3305,2026-01-04,USA,Paid Social,iOS
+3306,2026-01-08,USA,Paid Social,iOS
+3307,2026-01-09,USA,Organic,iOS
+3308,2026-01-05,France,Organic,Android
+3309,2026-01-01,Greece,Organic,Android
+3310,2026-01-29,France,Referral,Android
+3311,2026-01-16,USA,Paid Social,iOS
+3312,2026-01-13,Greece,Paid Social,iOS
+3313,2026-01-28,USA,Paid Social,Android
+3314,2026-01-07,USA,Search Ads,iOS
+3315,2026-01-13,USA,Organic,Android
+3316,2026-01-26,France,Organic,iOS
+3317,2026-01-19,UK,Search Ads,Android
+3318,2026-01-12,UK,Search Ads,Android
+3319,2026-01-08,Germany,Organic,Android
+3320,2026-01-02,Germany,Paid Social,iOS
+3321,2026-01-03,USA,Referral,iOS
+3322,2026-01-05,France,Organic,Android
+3323,2026-01-24,USA,Organic,Android
+3324,2026-01-20,UK,Paid Social,iOS
+3325,2026-01-14,Germany,Organic,Android
+3326,2026-01-24,UK,Paid Social,iOS
+3327,2026-01-05,USA,Search Ads,Android
+3328,2026-01-07,UK,Paid Social,iOS
+3329,2026-01-12,USA,Paid Social,iOS
+3330,2026-01-28,France,Paid Social,Android
+3331,2026-01-19,USA,Search Ads,iOS
+3332,2026-01-26,UK,Organic,Android
+3333,2026-01-08,UK,Paid Social,iOS
+3334,2026-01-26,USA,Search Ads,iOS
+3335,2026-01-03,USA,Paid Social,Android
+3336,2026-01-07,Greece,Organic,iOS
+3337,2026-01-16,France,Paid Social,Android
+3338,2026-01-02,USA,Search Ads,iOS
+3339,2026-01-26,Germany,Organic,iOS
+3340,2026-01-27,UK,Search Ads,iOS
+3341,2026-01-17,Germany,Search Ads,Android
+3342,2026-01-10,UK,Paid Social,iOS
+3343,2026-01-03,UK,Organic,Android
+3344,2026-01-19,USA,Search Ads,Android
+3345,2026-01-17,Germany,Organic,iOS
+3346,2026-01-23,France,Referral,Android
+3347,2026-01-19,Spain,Search Ads,Android
+3348,2026-01-04,UK,Organic,Android
+3349,2026-01-04,Greece,Search Ads,iOS
+3350,2026-01-24,France,Paid Social,iOS
+3351,2026-01-05,Spain,Paid Social,Android
+3352,2026-01-29,France,Paid Social,Android
+3353,2026-01-04,Greece,Paid Social,iOS
+3354,2026-01-22,UK,Search Ads,Android
+3355,2026-01-30,Greece,Referral,iOS
+3356,2026-01-14,France,Organic,iOS
+3357,2026-01-02,USA,Paid Social,iOS
+3358,2026-01-27,USA,Search Ads,Android
+3359,2026-01-06,USA,Search Ads,iOS
+3360,2026-01-16,UK,Paid Social,iOS
+3361,2026-01-30,USA,Paid Social,Android
+3362,2026-01-23,Greece,Search Ads,iOS
+3363,2026-01-02,USA,Paid Social,Android
+3364,2026-01-25,USA,Organic,iOS
+3365,2026-01-05,USA,Paid Social,iOS
+3366,2026-01-23,UK,Organic,Android
+3367,2026-01-19,France,Organic,Android
+3368,2026-01-09,USA,Organic,Android
+3369,2026-01-13,Greece,Search Ads,Android
+3370,2026-01-04,UK,Referral,iOS
+3371,2026-01-30,USA,Paid Social,Android
+3372,2026-01-08,UK,Organic,iOS
+3373,2026-01-10,Greece,Search Ads,Android
+3374,2026-01-16,UK,Organic,iOS
+3375,2026-01-21,UK,Referral,iOS
+3376,2026-01-16,Germany,Paid Social,iOS
+3377,2026-01-16,USA,Organic,iOS
+3378,2026-01-18,UK,Paid Social,iOS
+3379,2026-01-26,USA,Paid Social,iOS
+3380,2026-01-12,UK,Search Ads,iOS
+3381,2026-01-25,UK,Organic,Android
+3382,2026-01-24,UK,Referral,Android
+3383,2026-01-29,France,Search Ads,Android
+3384,2026-01-28,Spain,Referral,iOS
+3385,2026-01-24,Germany,Referral,iOS
+3386,2026-01-08,Greece,Organic,iOS
+3387,2026-01-24,UK,Paid Social,iOS
+3388,2026-01-23,UK,Search Ads,Android
+3389,2026-01-09,France,Paid Social,iOS
+3390,2026-01-21,Greece,Organic,Android
+3391,2026-01-08,Spain,Organic,Android
+3392,2026-01-16,USA,Organic,iOS
+3393,2026-01-24,USA,Referral,Android
+3394,2026-01-06,France,Paid Social,iOS
+3395,2026-01-11,Greece,Search Ads,iOS
+3396,2026-01-24,France,Referral,iOS
+3397,2026-01-14,Greece,Organic,Android
+3398,2026-01-29,France,Search Ads,Android
+3399,2026-01-01,USA,Organic,Android
+3400,2026-01-22,Greece,Organic,Android
+3401,2026-01-25,France,Organic,Android
+3402,2026-01-28,Greece,Paid Social,Android
+3403,2026-01-05,Greece,Paid Social,iOS
+3404,2026-01-30,France,Paid Social,iOS
+3405,2026-01-12,Germany,Organic,iOS
+3406,2026-01-11,France,Organic,Android
+3407,2026-01-11,USA,Search Ads,Android
+3408,2026-01-20,USA,Organic,Android
+3409,2026-01-20,UK,Search Ads,Android
+3410,2026-01-15,Greece,Referral,Android
+3411,2026-01-03,Spain,Search Ads,iOS
+3412,2026-01-30,Greece,Paid Social,iOS
+3413,2026-01-07,USA,Search Ads,Android
+3414,2026-01-03,UK,Search Ads,iOS
+3415,2026-01-18,UK,Referral,iOS
+3416,2026-01-13,USA,Referral,Android
+3417,2026-01-19,France,Paid Social,iOS
+3418,2026-01-27,France,Paid Social,Android
+3419,2026-01-03,France,Search Ads,Android
+3420,2026-01-09,UK,Organic,iOS
+3421,2026-01-16,Germany,Paid Social,Android
+3422,2026-01-24,Greece,Search Ads,iOS
+3423,2026-01-19,USA,Search Ads,Android
+3424,2026-01-12,UK,Paid Social,iOS
+3425,2026-01-19,USA,Organic,iOS
+3426,2026-01-30,UK,Organic,iOS
+3427,2026-01-15,France,Paid Social,iOS
+3428,2026-01-27,France,Referral,iOS
+3429,2026-01-24,France,Referral,Android
+3430,2026-01-10,Greece,Paid Social,Android
+3431,2026-01-08,Spain,Organic,iOS
+3432,2026-01-24,UK,Search Ads,Android
+3433,2026-01-07,UK,Search Ads,Android
+3434,2026-01-11,UK,Paid Social,iOS
+3435,2026-01-08,UK,Paid Social,Android
+3436,2026-01-19,USA,Organic,Android
+3437,2026-01-09,UK,Search Ads,iOS
+3438,2026-01-20,Germany,Paid Social,Android
+3439,2026-01-29,USA,Paid Social,iOS
+3440,2026-01-25,France,Referral,Android
+3441,2026-01-29,USA,Search Ads,Android
+3442,2026-01-01,USA,Referral,iOS
+3443,2026-01-14,Greece,Paid Social,Android
+3444,2026-01-07,France,Paid Social,iOS
+3445,2026-01-28,Greece,Referral,Android
+3446,2026-01-22,UK,Referral,Android
+3447,2026-01-10,Greece,Referral,Android
+3448,2026-01-17,USA,Search Ads,Android
+3449,2026-01-19,Germany,Paid Social,Android
+3450,2026-01-15,USA,Organic,iOS
+3451,2026-01-15,UK,Paid Social,Android
+3452,2026-01-02,Germany,Referral,Android
+3453,2026-01-14,Germany,Paid Social,Android
+3454,2026-01-11,Greece,Search Ads,Android
+3455,2026-01-25,Germany,Referral,Android
+3456,2026-01-26,USA,Referral,iOS
+3457,2026-01-23,USA,Referral,iOS
+3458,2026-01-01,Greece,Paid Social,iOS
+3459,2026-01-26,USA,Paid Social,Android
+3460,2026-01-12,UK,Referral,Android
+3461,2026-01-13,Greece,Organic,iOS
+3462,2026-01-29,UK,Organic,Android
+3463,2026-01-27,Germany,Referral,iOS
+3464,2026-01-02,UK,Search Ads,iOS
+3465,2026-01-11,USA,Paid Social,Android
+3466,2026-01-23,UK,Organic,iOS
+3467,2026-01-17,France,Paid Social,Android
+3468,2026-01-08,UK,Referral,Android
+3469,2026-01-16,USA,Paid Social,Android
+3470,2026-01-26,France,Paid Social,iOS
+3471,2026-01-07,Germany,Paid Social,Android
+3472,2026-01-23,Greece,Referral,iOS
+3473,2026-01-23,USA,Referral,iOS
+3474,2026-01-27,Spain,Paid Social,Android
+3475,2026-01-09,Spain,Paid Social,Android
+3476,2026-01-07,UK,Organic,iOS
+3477,2026-01-17,France,Paid Social,Android
+3478,2026-01-16,UK,Organic,iOS
+3479,2026-01-13,UK,Paid Social,Android
+3480,2026-01-24,USA,Paid Social,iOS
+3481,2026-01-24,USA,Paid Social,Android
+3482,2026-01-08,USA,Organic,Android
+3483,2026-01-24,France,Organic,iOS
+3484,2026-01-07,UK,Organic,Android
+3485,2026-01-13,USA,Search Ads,Android
+3486,2026-01-01,Germany,Organic,Android
+3487,2026-01-11,Greece,Organic,iOS
+3488,2026-01-29,Germany,Referral,Android
+3489,2026-01-14,Spain,Organic,Android
+3490,2026-01-22,Germany,Referral,Android
+3491,2026-01-04,Greece,Paid Social,Android
+3492,2026-01-20,USA,Search Ads,iOS
+3493,2026-01-12,Spain,Paid Social,Android
+3494,2026-01-23,Spain,Organic,Android
+3495,2026-01-28,USA,Search Ads,Android
+3496,2026-01-16,Germany,Search Ads,Android
+3497,2026-01-04,USA,Paid Social,iOS
+3498,2026-01-15,France,Search Ads,Android
+3499,2026-01-04,France,Paid Social,iOS
+3500,2026-01-14,France,Referral,Android
+3501,2026-01-02,Germany,Search Ads,iOS
+3502,2026-01-20,Greece,Organic,Android
+3503,2026-01-10,USA,Referral,Android
+3504,2026-01-07,UK,Referral,Android
+3505,2026-01-01,Greece,Search Ads,Android
+3506,2026-01-27,Germany,Organic,iOS
+3507,2026-01-26,USA,Search Ads,iOS
+3508,2026-01-25,France,Paid Social,Android
+3509,2026-01-02,France,Paid Social,Android
+3510,2026-01-11,France,Referral,iOS
+3511,2026-01-30,France,Paid Social,Android
+3512,2026-01-18,USA,Referral,Android
+3513,2026-01-04,Greece,Search Ads,iOS
+3514,2026-01-05,USA,Organic,Android
+3515,2026-01-08,Greece,Referral,Android
+3516,2026-01-30,Greece,Paid Social,Android
+3517,2026-01-06,UK,Paid Social,Android
+3518,2026-01-28,France,Paid Social,iOS
+3519,2026-01-21,USA,Organic,iOS
+3520,2026-01-28,Spain,Search Ads,iOS
+3521,2026-01-25,Spain,Paid Social,Android
+3522,2026-01-10,France,Referral,iOS
+3523,2026-01-25,Greece,Referral,iOS
+3524,2026-01-06,France,Search Ads,iOS
+3525,2026-01-09,France,Organic,iOS
+3526,2026-01-07,France,Search Ads,iOS
+3527,2026-01-04,UK,Organic,iOS
+3528,2026-01-03,Greece,Search Ads,iOS
+3529,2026-01-06,Spain,Paid Social,iOS
+3530,2026-01-04,UK,Referral,Android
+3531,2026-01-12,Germany,Paid Social,iOS
+3532,2026-01-03,Germany,Organic,iOS
+3533,2026-01-02,Greece,Referral,Android
+3534,2026-01-30,Greece,Paid Social,Android
+3535,2026-01-03,Spain,Referral,Android
+3536,2026-01-03,France,Referral,iOS
+3537,2026-01-01,Spain,Paid Social,Android
+3538,2026-01-04,UK,Paid Social,Android
+3539,2026-01-16,UK,Paid Social,Android
+3540,2026-01-25,Germany,Search Ads,Android
+3541,2026-01-23,Germany,Referral,iOS
+3542,2026-01-18,Greece,Paid Social,Android
+3543,2026-01-03,France,Search Ads,Android
+3544,2026-01-24,Spain,Organic,Android
+3545,2026-01-02,USA,Paid Social,iOS
+3546,2026-01-19,Germany,Search Ads,iOS
+3547,2026-01-13,Germany,Referral,Android
+3548,2026-01-27,Greece,Paid Social,Android
+3549,2026-01-10,UK,Paid Social,iOS
+3550,2026-01-20,USA,Organic,iOS
+3551,2026-01-14,Germany,Organic,iOS
+3552,2026-01-16,USA,Paid Social,Android
+3553,2026-01-29,France,Referral,iOS
+3554,2026-01-22,UK,Paid Social,iOS
+3555,2026-01-13,Greece,Paid Social,Android
+3556,2026-01-14,Greece,Search Ads,iOS
+3557,2026-01-22,Greece,Organic,iOS
+3558,2026-01-11,USA,Organic,iOS
+3559,2026-01-06,France,Referral,iOS
+3560,2026-01-15,France,Organic,Android
+3561,2026-01-03,USA,Paid Social,Android
+3562,2026-01-06,Germany,Paid Social,Android
+3563,2026-01-13,UK,Organic,Android
+3564,2026-01-24,Germany,Organic,Android
+3565,2026-01-24,UK,Organic,Android
+3566,2026-01-08,France,Paid Social,iOS
+3567,2026-01-13,Germany,Referral,Android
+3568,2026-01-05,UK,Paid Social,iOS
+3569,2026-01-23,UK,Paid Social,Android
+3570,2026-01-08,Greece,Paid Social,Android
+3571,2026-01-24,Spain,Referral,Android
+3572,2026-01-26,Greece,Organic,Android
+3573,2026-01-21,Greece,Referral,Android
+3574,2026-01-10,UK,Paid Social,Android
+3575,2026-01-29,France,Referral,iOS
+3576,2026-01-21,USA,Paid Social,Android
+3577,2026-01-20,USA,Organic,Android
+3578,2026-01-26,Germany,Paid Social,Android
+3579,2026-01-27,Greece,Organic,Android
+3580,2026-01-03,France,Search Ads,Android
+3581,2026-01-27,UK,Search Ads,Android
+3582,2026-01-23,Greece,Search Ads,iOS
+3583,2026-01-07,USA,Organic,iOS
+3584,2026-01-10,Greece,Search Ads,iOS
+3585,2026-01-23,Greece,Paid Social,iOS
+3586,2026-01-07,France,Referral,Android
+3587,2026-01-14,Germany,Search Ads,Android
+3588,2026-01-21,UK,Paid Social,Android
+3589,2026-01-20,UK,Referral,iOS
+3590,2026-01-28,USA,Paid Social,Android
+3591,2026-01-04,Greece,Paid Social,Android
+3592,2026-01-09,Greece,Organic,iOS
+3593,2026-01-30,USA,Search Ads,Android
+3594,2026-01-18,USA,Paid Social,Android
+3595,2026-01-08,Spain,Organic,iOS
+3596,2026-01-09,Germany,Search Ads,Android
+3597,2026-01-11,Greece,Organic,Android
+3598,2026-01-17,USA,Search Ads,Android
+3599,2026-01-09,USA,Organic,Android
+3600,2026-01-19,Greece,Paid Social,iOS
+3601,2026-01-14,USA,Referral,iOS
+3602,2026-01-19,UK,Organic,Android
+3603,2026-01-05,France,Search Ads,Android
+3604,2026-01-19,France,Paid Social,Android
+3605,2026-01-28,Germany,Referral,iOS
+3606,2026-01-05,Spain,Organic,Android
+3607,2026-01-10,Spain,Search Ads,Android
+3608,2026-01-21,Greece,Paid Social,iOS
+3609,2026-01-19,Germany,Paid Social,iOS
+3610,2026-01-21,USA,Paid Social,iOS
+3611,2026-01-17,Greece,Paid Social,iOS
+3612,2026-01-21,Germany,Paid Social,Android
+3613,2026-01-19,UK,Organic,iOS
+3614,2026-01-03,Spain,Paid Social,iOS
+3615,2026-01-23,Germany,Search Ads,Android
+3616,2026-01-14,France,Paid Social,Android
+3617,2026-01-02,Germany,Organic,Android
+3618,2026-01-13,Greece,Paid Social,iOS
+3619,2026-01-14,France,Paid Social,iOS
+3620,2026-01-03,Greece,Search Ads,iOS
+3621,2026-01-30,Greece,Referral,Android
+3622,2026-01-07,Germany,Paid Social,iOS
+3623,2026-01-10,USA,Search Ads,Android
+3624,2026-01-14,UK,Organic,Android
+3625,2026-01-25,Greece,Referral,iOS
+3626,2026-01-23,UK,Paid Social,iOS
+3627,2026-01-24,UK,Paid Social,iOS
+3628,2026-01-08,Greece,Organic,Android
+3629,2026-01-26,USA,Organic,Android
+3630,2026-01-25,Greece,Search Ads,Android
+3631,2026-01-14,UK,Organic,Android
+3632,2026-01-17,USA,Organic,iOS
+3633,2026-01-02,USA,Organic,Android
+3634,2026-01-23,UK,Referral,Android
+3635,2026-01-29,UK,Search Ads,Android
+3636,2026-01-15,UK,Referral,iOS
+3637,2026-01-17,Spain,Referral,iOS
+3638,2026-01-15,UK,Referral,Android
+3639,2026-01-03,UK,Paid Social,Android
+3640,2026-01-19,Germany,Organic,iOS
+3641,2026-01-22,UK,Paid Social,Android
+3642,2026-01-28,UK,Organic,Android
+3643,2026-01-28,Greece,Search Ads,Android
+3644,2026-01-15,USA,Organic,iOS
+3645,2026-01-29,USA,Organic,iOS
+3646,2026-01-16,USA,Search Ads,Android
+3647,2026-01-20,France,Organic,Android
+3648,2026-01-19,UK,Organic,Android
+3649,2026-01-30,Spain,Organic,Android
+3650,2026-01-23,USA,Search Ads,Android
+3651,2026-01-04,France,Organic,Android
+3652,2026-01-03,USA,Organic,Android
+3653,2026-01-13,Germany,Organic,Android
+3654,2026-01-16,UK,Search Ads,Android
+3655,2026-01-21,Germany,Organic,Android
+3656,2026-01-15,Greece,Organic,iOS
+3657,2026-01-16,Germany,Referral,Android
+3658,2026-01-28,Greece,Referral,iOS
+3659,2026-01-11,Greece,Organic,iOS
+3660,2026-01-15,Spain,Organic,iOS
+3661,2026-01-17,USA,Organic,Android
+3662,2026-01-15,USA,Search Ads,Android
+3663,2026-01-30,UK,Organic,iOS
+3664,2026-01-29,USA,Referral,Android
+3665,2026-01-16,France,Search Ads,Android
+3666,2026-01-14,USA,Paid Social,Android
+3667,2026-01-18,USA,Organic,iOS
+3668,2026-01-06,Germany,Referral,iOS
+3669,2026-01-13,UK,Search Ads,Android
+3670,2026-01-07,USA,Search Ads,iOS
+3671,2026-01-05,Spain,Organic,iOS
+3672,2026-01-03,Germany,Search Ads,Android
+3673,2026-01-18,Germany,Search Ads,Android
+3674,2026-01-01,Germany,Referral,Android
+3675,2026-01-20,Germany,Paid Social,iOS
+3676,2026-01-13,Spain,Paid Social,iOS
+3677,2026-01-11,USA,Paid Social,iOS
+3678,2026-01-24,Germany,Search Ads,iOS
+3679,2026-01-17,Germany,Referral,Android
+3680,2026-01-23,Germany,Paid Social,iOS
+3681,2026-01-22,Greece,Organic,iOS
+3682,2026-01-01,USA,Organic,iOS
+3683,2026-01-07,France,Paid Social,Android
+3684,2026-01-18,USA,Referral,Android
+3685,2026-01-30,UK,Organic,Android
+3686,2026-01-05,USA,Paid Social,Android
+3687,2026-01-04,USA,Referral,Android
+3688,2026-01-29,UK,Paid Social,iOS
+3689,2026-01-30,USA,Organic,iOS
+3690,2026-01-06,USA,Paid Social,Android
+3691,2026-01-13,France,Paid Social,Android
+3692,2026-01-19,Greece,Organic,Android
+3693,2026-01-06,UK,Search Ads,iOS
+3694,2026-01-10,Germany,Paid Social,iOS
+3695,2026-01-12,Greece,Paid Social,Android
+3696,2026-01-20,Germany,Paid Social,Android
+3697,2026-01-10,France,Organic,Android
+3698,2026-01-13,Greece,Organic,Android
+3699,2026-01-09,Germany,Organic,Android
+3700,2026-01-23,Spain,Organic,Android
+3701,2026-01-05,USA,Search Ads,Android
+3702,2026-01-07,Germany,Organic,Android
+3703,2026-01-08,USA,Search Ads,Android
+3704,2026-01-28,UK,Organic,iOS
+3705,2026-01-29,Greece,Organic,Android
+3706,2026-01-16,USA,Organic,Android
+3707,2026-01-05,Germany,Paid Social,iOS
+3708,2026-01-23,UK,Paid Social,Android
+3709,2026-01-15,Greece,Search Ads,iOS
+3710,2026-01-26,France,Organic,Android
+3711,2026-01-11,Greece,Paid Social,iOS
+3712,2026-01-30,USA,Search Ads,Android
+3713,2026-01-25,Germany,Paid Social,Android
+3714,2026-01-07,USA,Organic,Android
+3715,2026-01-22,UK,Organic,iOS
+3716,2026-01-09,UK,Organic,iOS
+3717,2026-01-11,USA,Referral,iOS
+3718,2026-01-08,USA,Paid Social,Android
+3719,2026-01-21,UK,Paid Social,iOS
+3720,2026-01-08,Germany,Search Ads,Android
+3721,2026-01-20,Germany,Paid Social,Android
+3722,2026-01-18,UK,Paid Social,Android
+3723,2026-01-23,USA,Organic,Android
+3724,2026-01-30,Greece,Paid Social,iOS
+3725,2026-01-01,USA,Organic,Android
+3726,2026-01-30,Greece,Organic,Android
+3727,2026-01-04,Germany,Organic,iOS
+3728,2026-01-16,UK,Search Ads,iOS
+3729,2026-01-11,Germany,Search Ads,Android
+3730,2026-01-20,Germany,Search Ads,iOS
+3731,2026-01-22,Spain,Organic,Android
+3732,2026-01-26,Germany,Referral,iOS
+3733,2026-01-13,France,Organic,Android
+3734,2026-01-28,UK,Search Ads,Android
+3735,2026-01-10,Germany,Search Ads,iOS
+3736,2026-01-07,Greece,Paid Social,Android
+3737,2026-01-12,Germany,Paid Social,iOS
+3738,2026-01-16,USA,Search Ads,Android
+3739,2026-01-21,France,Search Ads,Android
+3740,2026-01-25,USA,Organic,iOS
+3741,2026-01-07,USA,Search Ads,Android
+3742,2026-01-10,UK,Organic,iOS
+3743,2026-01-29,Greece,Paid Social,iOS
+3744,2026-01-14,France,Paid Social,Android
+3745,2026-01-08,UK,Search Ads,Android
+3746,2026-01-30,Greece,Paid Social,Android
+3747,2026-01-14,Spain,Organic,Android
+3748,2026-01-30,Spain,Paid Social,Android
+3749,2026-01-28,USA,Organic,Android
+3750,2026-01-28,Germany,Paid Social,iOS
+3751,2026-01-18,France,Paid Social,Android
+3752,2026-01-24,UK,Search Ads,iOS
+3753,2026-01-29,Germany,Organic,Android
+3754,2026-01-09,Germany,Organic,Android
+3755,2026-01-02,Spain,Paid Social,Android
+3756,2026-01-10,Spain,Organic,Android
+3757,2026-01-20,USA,Organic,iOS
+3758,2026-01-17,Greece,Paid Social,Android
+3759,2026-01-03,Germany,Paid Social,iOS
+3760,2026-01-17,UK,Organic,iOS
+3761,2026-01-06,France,Paid Social,Android
+3762,2026-01-16,Greece,Referral,iOS
+3763,2026-01-18,Greece,Paid Social,iOS
+3764,2026-01-20,USA,Organic,Android
+3765,2026-01-13,Germany,Organic,iOS
+3766,2026-01-13,France,Organic,Android
+3767,2026-01-21,Greece,Paid Social,iOS
+3768,2026-01-23,France,Search Ads,Android
+3769,2026-01-25,Greece,Organic,iOS
+3770,2026-01-11,Greece,Organic,iOS
+3771,2026-01-13,Germany,Paid Social,iOS
+3772,2026-01-10,UK,Paid Social,iOS
+3773,2026-01-16,USA,Referral,Android
+3774,2026-01-04,Greece,Organic,iOS
+3775,2026-01-13,Greece,Organic,Android
+3776,2026-01-06,USA,Paid Social,Android
+3777,2026-01-16,UK,Organic,Android
+3778,2026-01-26,USA,Organic,iOS
+3779,2026-01-30,USA,Paid Social,iOS
+3780,2026-01-14,Greece,Paid Social,Android
+3781,2026-01-02,France,Organic,iOS
+3782,2026-01-07,UK,Paid Social,iOS
+3783,2026-01-04,Germany,Paid Social,Android
+3784,2026-01-23,Greece,Organic,Android
+3785,2026-01-30,France,Referral,iOS
+3786,2026-01-17,USA,Organic,iOS
+3787,2026-01-06,USA,Referral,Android
+3788,2026-01-01,Spain,Referral,Android
+3789,2026-01-30,UK,Paid Social,Android
+3790,2026-01-10,France,Organic,Android
+3791,2026-01-04,USA,Search Ads,Android
+3792,2026-01-06,Spain,Paid Social,Android
+3793,2026-01-08,Spain,Organic,Android
+3794,2026-01-20,Spain,Paid Social,iOS
+3795,2026-01-27,Greece,Paid Social,Android
+3796,2026-01-09,France,Referral,Android
+3797,2026-01-21,France,Search Ads,Android
+3798,2026-01-02,USA,Referral,iOS
+3799,2026-01-01,UK,Search Ads,Android
+3800,2026-01-02,Spain,Paid Social,Android
+3801,2026-01-28,UK,Paid Social,Android
+3802,2026-01-18,Germany,Referral,iOS
+3803,2026-01-25,USA,Referral,Android
+3804,2026-01-01,UK,Search Ads,Android
+3805,2026-01-01,USA,Search Ads,iOS
+3806,2026-01-26,Greece,Paid Social,iOS
+3807,2026-01-04,USA,Organic,Android
+3808,2026-01-05,France,Referral,Android
+3809,2026-01-16,UK,Organic,iOS
+3810,2026-01-19,USA,Organic,iOS
+3811,2026-01-07,UK,Paid Social,iOS
+3812,2026-01-14,France,Paid Social,iOS
+3813,2026-01-21,Spain,Paid Social,iOS
+3814,2026-01-14,UK,Organic,iOS
+3815,2026-01-12,USA,Organic,Android
+3816,2026-01-03,USA,Organic,iOS
+3817,2026-01-14,USA,Paid Social,iOS
+3818,2026-01-25,USA,Organic,Android
+3819,2026-01-19,Germany,Search Ads,Android
+3820,2026-01-27,USA,Organic,Android
+3821,2026-01-04,UK,Paid Social,iOS
+3822,2026-01-01,Germany,Paid Social,iOS
+3823,2026-01-17,France,Paid Social,Android
+3824,2026-01-06,Greece,Referral,iOS
+3825,2026-01-18,USA,Organic,Android
+3826,2026-01-28,UK,Paid Social,Android
+3827,2026-01-11,France,Search Ads,Android
+3828,2026-01-17,USA,Organic,iOS
+3829,2026-01-21,Germany,Search Ads,Android
+3830,2026-01-05,UK,Referral,Android
+3831,2026-01-27,Germany,Paid Social,Android
+3832,2026-01-07,Spain,Referral,iOS
+3833,2026-01-25,USA,Paid Social,iOS
+3834,2026-01-20,Germany,Paid Social,iOS
+3835,2026-01-05,USA,Organic,iOS
+3836,2026-01-22,Germany,Organic,Android
+3837,2026-01-06,Germany,Organic,Android
+3838,2026-01-18,UK,Paid Social,iOS
+3839,2026-01-29,UK,Paid Social,Android
+3840,2026-01-29,USA,Organic,Android
+3841,2026-01-27,France,Paid Social,Android
+3842,2026-01-15,Spain,Organic,iOS
+3843,2026-01-17,France,Paid Social,Android
+3844,2026-01-10,Germany,Organic,Android
+3845,2026-01-28,UK,Search Ads,iOS
+3846,2026-01-15,USA,Paid Social,Android
+3847,2026-01-24,Spain,Search Ads,Android
+3848,2026-01-11,USA,Organic,iOS
+3849,2026-01-23,Germany,Paid Social,iOS
+3850,2026-01-07,USA,Referral,Android
+3851,2026-01-23,France,Organic,Android
+3852,2026-01-02,Spain,Paid Social,Android
+3853,2026-01-04,France,Organic,Android
+3854,2026-01-11,Germany,Organic,iOS
+3855,2026-01-15,UK,Paid Social,iOS
+3856,2026-01-22,Germany,Organic,Android
+3857,2026-01-11,UK,Paid Social,iOS
+3858,2026-01-01,Spain,Referral,Android
+3859,2026-01-10,USA,Organic,Android
+3860,2026-01-14,Germany,Organic,iOS
+3861,2026-01-17,UK,Search Ads,Android
+3862,2026-01-20,USA,Paid Social,Android
+3863,2026-01-08,USA,Referral,iOS
+3864,2026-01-19,Greece,Paid Social,Android
+3865,2026-01-19,France,Paid Social,Android
+3866,2026-01-24,Germany,Referral,Android
+3867,2026-01-16,Germany,Organic,Android
+3868,2026-01-25,UK,Search Ads,Android
+3869,2026-01-07,USA,Paid Social,Android
+3870,2026-01-22,USA,Search Ads,Android
+3871,2026-01-02,France,Organic,Android
+3872,2026-01-04,Greece,Paid Social,iOS
+3873,2026-01-26,Spain,Organic,iOS
+3874,2026-01-15,USA,Referral,iOS
+3875,2026-01-19,UK,Organic,iOS
+3876,2026-01-19,UK,Organic,iOS
+3877,2026-01-21,UK,Referral,Android
+3878,2026-01-08,France,Paid Social,Android
+3879,2026-01-06,UK,Paid Social,Android
+3880,2026-01-02,Germany,Organic,Android
+3881,2026-01-26,USA,Paid Social,iOS
+3882,2026-01-07,France,Organic,Android
+3883,2026-01-18,USA,Paid Social,iOS
+3884,2026-01-14,France,Paid Social,Android
+3885,2026-01-05,UK,Paid Social,Android
+3886,2026-01-13,France,Organic,Android
+3887,2026-01-03,UK,Organic,Android
+3888,2026-01-06,Greece,Search Ads,Android
+3889,2026-01-05,Spain,Organic,iOS
+3890,2026-01-25,UK,Organic,Android
+3891,2026-01-18,Greece,Paid Social,iOS
+3892,2026-01-28,USA,Paid Social,iOS
+3893,2026-01-14,UK,Search Ads,Android
+3894,2026-01-07,Greece,Paid Social,iOS
+3895,2026-01-19,USA,Referral,Android
+3896,2026-01-28,France,Search Ads,Android
+3897,2026-01-16,France,Search Ads,Android
+3898,2026-01-01,UK,Search Ads,Android
+3899,2026-01-10,USA,Organic,Android
+3900,2026-01-28,France,Referral,Android
+3901,2026-01-16,UK,Search Ads,iOS
+3902,2026-01-29,UK,Paid Social,Android
+3903,2026-01-16,Greece,Organic,iOS
+3904,2026-01-01,USA,Organic,Android
+3905,2026-01-27,UK,Paid Social,Android
+3906,2026-01-23,USA,Paid Social,Android
+3907,2026-01-22,Spain,Search Ads,Android
+3908,2026-01-30,UK,Paid Social,Android
+3909,2026-01-06,USA,Paid Social,iOS
+3910,2026-01-28,UK,Organic,Android
+3911,2026-01-07,Greece,Organic,Android
+3912,2026-01-30,France,Organic,iOS
+3913,2026-01-06,Germany,Search Ads,iOS
+3914,2026-01-17,Spain,Paid Social,iOS
+3915,2026-01-24,USA,Referral,Android
+3916,2026-01-03,UK,Search Ads,iOS
+3917,2026-01-03,Germany,Search Ads,Android
+3918,2026-01-26,UK,Paid Social,iOS
+3919,2026-01-02,France,Search Ads,Android
+3920,2026-01-19,USA,Referral,Android
+3921,2026-01-29,UK,Search Ads,iOS
+3922,2026-01-19,USA,Organic,iOS
+3923,2026-01-15,USA,Search Ads,iOS
+3924,2026-01-13,France,Organic,Android
+3925,2026-01-20,Greece,Organic,iOS
+3926,2026-01-18,Greece,Search Ads,Android
+3927,2026-01-16,Greece,Search Ads,Android
+3928,2026-01-05,Germany,Organic,Android
+3929,2026-01-20,Germany,Organic,Android
+3930,2026-01-23,Greece,Referral,Android
+3931,2026-01-22,Germany,Organic,iOS
+3932,2026-01-03,Germany,Organic,Android
+3933,2026-01-22,Greece,Search Ads,iOS
+3934,2026-01-22,Spain,Search Ads,iOS
+3935,2026-01-06,USA,Paid Social,Android
+3936,2026-01-26,Germany,Paid Social,iOS
+3937,2026-01-16,USA,Paid Social,Android
+3938,2026-01-15,UK,Organic,iOS
+3939,2026-01-22,France,Search Ads,Android
+3940,2026-01-16,USA,Search Ads,Android
+3941,2026-01-17,Germany,Paid Social,Android
+3942,2026-01-10,Spain,Organic,iOS
+3943,2026-01-28,France,Organic,Android
+3944,2026-01-30,France,Organic,iOS
+3945,2026-01-04,UK,Organic,Android
+3946,2026-01-22,UK,Organic,iOS
+3947,2026-01-01,USA,Search Ads,Android
+3948,2026-01-12,Germany,Organic,Android
+3949,2026-01-30,USA,Search Ads,Android
+3950,2026-01-06,France,Paid Social,Android
+3951,2026-01-12,UK,Search Ads,iOS
+3952,2026-01-07,UK,Referral,iOS
+3953,2026-01-22,Germany,Paid Social,Android
+3954,2026-01-14,UK,Organic,Android
+3955,2026-01-18,USA,Search Ads,Android
+3956,2026-01-29,USA,Organic,iOS
+3957,2026-01-16,Germany,Organic,iOS
+3958,2026-01-23,USA,Organic,iOS
+3959,2026-01-03,USA,Referral,iOS
+3960,2026-01-07,USA,Organic,Android
+3961,2026-01-29,UK,Paid Social,Android
+3962,2026-01-26,USA,Paid Social,iOS
+3963,2026-01-20,USA,Search Ads,Android
+3964,2026-01-12,UK,Organic,Android
+3965,2026-01-06,USA,Referral,Android
+3966,2026-01-26,France,Search Ads,iOS
+3967,2026-01-24,UK,Paid Social,iOS
+3968,2026-01-08,USA,Paid Social,iOS
+3969,2026-01-18,Spain,Search Ads,Android
+3970,2026-01-19,France,Search Ads,Android
+3971,2026-01-15,Germany,Paid Social,Android
+3972,2026-01-28,USA,Paid Social,iOS
+3973,2026-01-04,Spain,Organic,Android
+3974,2026-01-08,USA,Organic,iOS
+3975,2026-01-03,Greece,Organic,Android
+3976,2026-01-21,Greece,Organic,iOS
+3977,2026-01-20,France,Organic,iOS
+3978,2026-01-30,Germany,Referral,Android
+3979,2026-01-17,UK,Search Ads,iOS
+3980,2026-01-05,UK,Search Ads,Android
+3981,2026-01-14,France,Paid Social,iOS
+3982,2026-01-03,Germany,Paid Social,iOS
+3983,2026-01-21,France,Organic,Android
+3984,2026-01-21,USA,Search Ads,Android
+3985,2026-01-26,Spain,Organic,iOS
+3986,2026-01-11,France,Paid Social,iOS
+3987,2026-01-10,UK,Referral,iOS
+3988,2026-01-03,USA,Referral,iOS
+3989,2026-01-13,Greece,Organic,Android
+3990,2026-01-15,Spain,Search Ads,Android
+3991,2026-01-23,UK,Organic,Android
+3992,2026-01-23,USA,Organic,Android
+3993,2026-01-05,France,Organic,Android
+3994,2026-01-09,UK,Organic,iOS
+3995,2026-01-16,France,Search Ads,Android
+3996,2026-01-11,Greece,Paid Social,Android
+3997,2026-01-01,Germany,Organic,iOS
+3998,2026-01-26,Germany,Referral,iOS
+3999,2026-01-22,Germany,Paid Social,iOS
+4000,2026-01-16,USA,Paid Social,Android
+4001,2026-01-10,Spain,Paid Social,iOS
+4002,2026-01-26,UK,Paid Social,Android
+4003,2026-01-02,USA,Paid Social,Android
+4004,2026-01-14,France,Paid Social,iOS
+4005,2026-01-25,France,Referral,Android
+4006,2026-01-29,Greece,Paid Social,iOS
+4007,2026-01-08,Spain,Paid Social,Android
+4008,2026-01-20,Greece,Organic,Android
+4009,2026-01-06,USA,Referral,Android
+4010,2026-01-04,USA,Paid Social,Android
+4011,2026-01-11,France,Organic,Android
+4012,2026-01-27,Greece,Referral,Android
+4013,2026-01-21,UK,Paid Social,Android
+4014,2026-01-15,France,Organic,iOS
+4015,2026-01-09,Greece,Organic,Android
+4016,2026-01-05,Germany,Paid Social,iOS
+4017,2026-01-09,USA,Referral,Android
+4018,2026-01-05,USA,Paid Social,Android
+4019,2026-01-06,UK,Organic,Android
+4020,2026-01-21,UK,Paid Social,iOS
+4021,2026-01-04,Spain,Paid Social,iOS
+4022,2026-01-02,Germany,Organic,Android
+4023,2026-01-17,Greece,Referral,iOS
+4024,2026-01-09,UK,Organic,Android
+4025,2026-01-14,UK,Referral,Android
+4026,2026-01-05,Spain,Search Ads,Android
+4027,2026-01-07,UK,Organic,Android
+4028,2026-01-14,Greece,Search Ads,Android
+4029,2026-01-21,USA,Search Ads,Android
+4030,2026-01-13,Greece,Paid Social,Android
+4031,2026-01-17,UK,Paid Social,Android
+4032,2026-01-16,Spain,Organic,Android
+4033,2026-01-09,USA,Organic,iOS
+4034,2026-01-09,Greece,Search Ads,iOS
+4035,2026-01-13,Germany,Organic,Android
+4036,2026-01-01,UK,Organic,Android
+4037,2026-01-21,Greece,Paid Social,Android
+4038,2026-01-19,USA,Organic,iOS
+4039,2026-01-10,USA,Search Ads,Android
+4040,2026-01-12,USA,Search Ads,Android
+4041,2026-01-10,France,Search Ads,iOS
+4042,2026-01-20,UK,Organic,Android
+4043,2026-01-23,Spain,Paid Social,Android
+4044,2026-01-04,USA,Search Ads,iOS
+4045,2026-01-13,UK,Paid Social,iOS
+4046,2026-01-01,France,Search Ads,Android
+4047,2026-01-14,Greece,Paid Social,Android
+4048,2026-01-08,USA,Paid Social,Android
+4049,2026-01-11,USA,Organic,Android
+4050,2026-01-14,UK,Search Ads,Android
+4051,2026-01-10,France,Organic,Android
+4052,2026-01-12,UK,Referral,iOS
+4053,2026-01-23,France,Paid Social,iOS
+4054,2026-01-25,Greece,Organic,iOS
+4055,2026-01-01,UK,Search Ads,iOS
+4056,2026-01-12,Germany,Paid Social,Android
+4057,2026-01-26,France,Organic,Android
+4058,2026-01-16,Greece,Referral,Android
+4059,2026-01-07,France,Search Ads,Android
+4060,2026-01-18,UK,Paid Social,Android
+4061,2026-01-05,Germany,Search Ads,iOS
+4062,2026-01-01,Germany,Paid Social,Android
+4063,2026-01-19,Greece,Paid Social,Android
+4064,2026-01-16,Spain,Organic,Android
+4065,2026-01-23,Germany,Organic,iOS
+4066,2026-01-11,USA,Paid Social,iOS
+4067,2026-01-26,USA,Paid Social,Android
+4068,2026-01-13,USA,Search Ads,Android
+4069,2026-01-23,USA,Paid Social,iOS
+4070,2026-01-04,France,Paid Social,Android
+4071,2026-01-03,USA,Search Ads,iOS
+4072,2026-01-24,USA,Referral,iOS
+4073,2026-01-26,USA,Paid Social,iOS
+4074,2026-01-29,USA,Referral,Android
+4075,2026-01-10,Germany,Search Ads,iOS
+4076,2026-01-01,USA,Organic,Android
+4077,2026-01-30,Germany,Paid Social,Android
+4078,2026-01-19,France,Organic,Android
+4079,2026-01-08,Spain,Search Ads,Android
+4080,2026-01-23,Spain,Paid Social,Android
+4081,2026-01-28,France,Paid Social,iOS
+4082,2026-01-09,USA,Search Ads,iOS
+4083,2026-01-24,USA,Paid Social,Android
+4084,2026-01-24,UK,Paid Social,iOS
+4085,2026-01-16,Germany,Referral,iOS
+4086,2026-01-19,UK,Referral,Android
+4087,2026-01-09,Greece,Search Ads,iOS
+4088,2026-01-28,Spain,Organic,iOS
+4089,2026-01-30,France,Organic,iOS
+4090,2026-01-30,USA,Organic,Android
+4091,2026-01-23,UK,Paid Social,iOS
+4092,2026-01-02,USA,Organic,iOS
+4093,2026-01-11,Germany,Referral,Android
+4094,2026-01-14,France,Search Ads,Android
+4095,2026-01-29,Spain,Paid Social,Android
+4096,2026-01-17,UK,Organic,Android
+4097,2026-01-17,UK,Paid Social,Android
+4098,2026-01-05,UK,Paid Social,Android
+4099,2026-01-24,Greece,Search Ads,iOS
+4100,2026-01-11,Germany,Organic,iOS
+4101,2026-01-03,Greece,Search Ads,Android
+4102,2026-01-30,Greece,Organic,Android
+4103,2026-01-06,UK,Organic,Android
+4104,2026-01-01,UK,Referral,Android
+4105,2026-01-03,USA,Organic,iOS
+4106,2026-01-14,Greece,Organic,Android
+4107,2026-01-04,France,Paid Social,iOS
+4108,2026-01-26,UK,Paid Social,Android
+4109,2026-01-16,Greece,Organic,Android
+4110,2026-01-10,Greece,Organic,iOS
+4111,2026-01-01,USA,Organic,Android
+4112,2026-01-15,UK,Paid Social,Android
+4113,2026-01-05,USA,Organic,Android
+4114,2026-01-30,Greece,Search Ads,iOS
+4115,2026-01-09,Spain,Referral,Android
+4116,2026-01-15,Greece,Organic,iOS
+4117,2026-01-01,Germany,Paid Social,iOS
+4118,2026-01-04,France,Organic,iOS
+4119,2026-01-07,UK,Organic,iOS
+4120,2026-01-02,UK,Organic,iOS
+4121,2026-01-22,France,Search Ads,iOS
+4122,2026-01-29,UK,Paid Social,Android
+4123,2026-01-30,Greece,Paid Social,iOS
+4124,2026-01-08,Germany,Search Ads,iOS
+4125,2026-01-24,Greece,Search Ads,Android
+4126,2026-01-16,Spain,Paid Social,iOS
+4127,2026-01-02,USA,Organic,Android
+4128,2026-01-03,USA,Referral,Android
+4129,2026-01-17,UK,Paid Social,Android
+4130,2026-01-13,USA,Search Ads,Android
+4131,2026-01-01,USA,Search Ads,Android
+4132,2026-01-28,Greece,Paid Social,Android
+4133,2026-01-22,France,Organic,Android
+4134,2026-01-16,USA,Organic,Android
+4135,2026-01-30,France,Paid Social,Android
+4136,2026-01-30,UK,Paid Social,Android
+4137,2026-01-30,Greece,Search Ads,iOS
+4138,2026-01-08,USA,Search Ads,iOS
+4139,2026-01-27,France,Referral,Android
+4140,2026-01-16,Germany,Referral,Android
+4141,2026-01-22,Greece,Search Ads,Android
+4142,2026-01-26,France,Organic,Android
+4143,2026-01-05,UK,Paid Social,Android
+4144,2026-01-14,UK,Paid Social,iOS
+4145,2026-01-04,USA,Paid Social,iOS
+4146,2026-01-09,Greece,Organic,Android
+4147,2026-01-13,Greece,Paid Social,iOS
+4148,2026-01-26,Greece,Paid Social,Android
+4149,2026-01-26,Spain,Paid Social,iOS
+4150,2026-01-12,UK,Search Ads,iOS
+4151,2026-01-10,USA,Paid Social,Android
+4152,2026-01-16,Spain,Paid Social,iOS
+4153,2026-01-28,USA,Paid Social,iOS
+4154,2026-01-30,USA,Paid Social,Android
+4155,2026-01-07,USA,Organic,Android
+4156,2026-01-06,Germany,Paid Social,iOS
+4157,2026-01-22,USA,Paid Social,Android
+4158,2026-01-10,Spain,Search Ads,Android
+4159,2026-01-06,France,Organic,iOS
+4160,2026-01-01,Germany,Referral,Android
+4161,2026-01-13,UK,Search Ads,Android
+4162,2026-01-12,France,Paid Social,iOS
+4163,2026-01-17,Greece,Paid Social,Android
+4164,2026-01-07,France,Paid Social,Android
+4165,2026-01-22,UK,Search Ads,iOS
+4166,2026-01-21,USA,Search Ads,Android
+4167,2026-01-14,France,Search Ads,iOS
+4168,2026-01-06,Germany,Referral,iOS
+4169,2026-01-16,UK,Paid Social,Android
+4170,2026-01-21,France,Search Ads,Android
+4171,2026-01-12,Germany,Paid Social,iOS
+4172,2026-01-08,UK,Paid Social,iOS
+4173,2026-01-16,USA,Paid Social,Android
+4174,2026-01-11,Germany,Search Ads,Android
+4175,2026-01-13,USA,Organic,Android
+4176,2026-01-11,Greece,Organic,iOS
+4177,2026-01-10,Germany,Organic,iOS
+4178,2026-01-22,France,Referral,Android
+4179,2026-01-14,Greece,Paid Social,iOS
+4180,2026-01-14,Germany,Paid Social,Android
+4181,2026-01-20,USA,Paid Social,Android
+4182,2026-01-11,France,Paid Social,iOS
+4183,2026-01-04,USA,Referral,Android
+4184,2026-01-26,France,Referral,iOS
+4185,2026-01-02,UK,Search Ads,Android
+4186,2026-01-18,Germany,Search Ads,iOS
+4187,2026-01-08,Spain,Organic,iOS
+4188,2026-01-07,France,Organic,Android
+4189,2026-01-02,USA,Paid Social,Android
+4190,2026-01-28,Germany,Search Ads,iOS
+4191,2026-01-13,Germany,Organic,Android
+4192,2026-01-11,Greece,Search Ads,iOS
+4193,2026-01-23,France,Organic,Android
+4194,2026-01-02,France,Organic,Android
+4195,2026-01-17,Germany,Paid Social,iOS
+4196,2026-01-15,UK,Search Ads,Android
+4197,2026-01-17,UK,Search Ads,Android
+4198,2026-01-04,Greece,Paid Social,Android
+4199,2026-01-29,USA,Search Ads,iOS
+4200,2026-01-08,USA,Search Ads,iOS
+4201,2026-01-21,UK,Paid Social,Android
+4202,2026-01-23,USA,Search Ads,Android
+4203,2026-01-11,Spain,Organic,Android
+4204,2026-01-04,Greece,Paid Social,iOS
+4205,2026-01-09,Germany,Organic,Android
+4206,2026-01-25,Germany,Paid Social,Android
+4207,2026-01-28,UK,Paid Social,Android
+4208,2026-01-29,USA,Organic,Android
+4209,2026-01-07,USA,Paid Social,iOS
+4210,2026-01-19,UK,Search Ads,Android
+4211,2026-01-05,UK,Paid Social,Android
+4212,2026-01-22,France,Organic,Android
+4213,2026-01-13,UK,Organic,Android
+4214,2026-01-22,USA,Paid Social,Android
+4215,2026-01-21,USA,Search Ads,Android
+4216,2026-01-30,France,Referral,Android
+4217,2026-01-15,USA,Paid Social,Android
+4218,2026-01-11,France,Search Ads,Android
+4219,2026-01-16,USA,Paid Social,iOS
+4220,2026-01-05,Germany,Referral,Android
+4221,2026-01-04,Germany,Organic,Android
+4222,2026-01-16,Germany,Paid Social,iOS
+4223,2026-01-25,Germany,Paid Social,Android
+4224,2026-01-16,Greece,Paid Social,Android
+4225,2026-01-24,Germany,Organic,iOS
+4226,2026-01-06,Germany,Organic,Android
+4227,2026-01-14,Greece,Paid Social,iOS
+4228,2026-01-19,UK,Search Ads,Android
+4229,2026-01-11,France,Search Ads,iOS
+4230,2026-01-01,USA,Organic,iOS
+4231,2026-01-03,France,Referral,Android
+4232,2026-01-28,USA,Paid Social,Android
+4233,2026-01-19,France,Referral,iOS
+4234,2026-01-08,France,Organic,Android
+4235,2026-01-08,Greece,Search Ads,Android
+4236,2026-01-02,Spain,Referral,iOS
+4237,2026-01-29,Greece,Search Ads,iOS
+4238,2026-01-04,USA,Search Ads,iOS
+4239,2026-01-23,France,Paid Social,iOS
+4240,2026-01-08,UK,Search Ads,iOS
+4241,2026-01-11,USA,Paid Social,iOS
+4242,2026-01-09,Germany,Paid Social,iOS
+4243,2026-01-25,Greece,Referral,iOS
+4244,2026-01-01,Greece,Organic,iOS
+4245,2026-01-11,Greece,Paid Social,Android
+4246,2026-01-09,Greece,Referral,Android
+4247,2026-01-09,USA,Organic,Android
+4248,2026-01-06,USA,Organic,iOS
+4249,2026-01-28,Germany,Paid Social,iOS
+4250,2026-01-12,USA,Search Ads,Android
+4251,2026-01-13,Greece,Referral,Android
+4252,2026-01-12,UK,Organic,Android
+4253,2026-01-30,France,Paid Social,Android
+4254,2026-01-11,Spain,Paid Social,iOS
+4255,2026-01-11,Germany,Search Ads,iOS
+4256,2026-01-10,Greece,Search Ads,Android
+4257,2026-01-10,France,Referral,Android
+4258,2026-01-03,France,Paid Social,Android
+4259,2026-01-19,Germany,Organic,Android
+4260,2026-01-01,UK,Paid Social,iOS
+4261,2026-01-07,Greece,Paid Social,iOS
+4262,2026-01-07,USA,Paid Social,iOS
+4263,2026-01-09,Spain,Organic,Android
+4264,2026-01-23,USA,Organic,Android
+4265,2026-01-18,UK,Referral,iOS
+4266,2026-01-30,USA,Organic,iOS
+4267,2026-01-11,France,Paid Social,Android
+4268,2026-01-28,Germany,Search Ads,iOS
+4269,2026-01-02,France,Organic,Android
+4270,2026-01-16,Germany,Organic,Android
+4271,2026-01-24,UK,Paid Social,iOS
+4272,2026-01-16,USA,Paid Social,iOS
+4273,2026-01-28,Germany,Paid Social,iOS
+4274,2026-01-10,Spain,Paid Social,Android
+4275,2026-01-01,USA,Organic,Android
+4276,2026-01-24,Germany,Organic,iOS
+4277,2026-01-03,Germany,Organic,iOS
+4278,2026-01-23,USA,Paid Social,Android
+4279,2026-01-23,Germany,Paid Social,Android
+4280,2026-01-26,USA,Referral,Android
+4281,2026-01-15,Germany,Organic,iOS
+4282,2026-01-27,Germany,Paid Social,iOS
+4283,2026-01-06,USA,Paid Social,Android
+4284,2026-01-14,Greece,Search Ads,Android
+4285,2026-01-04,USA,Paid Social,Android
+4286,2026-01-24,USA,Organic,Android
+4287,2026-01-22,Germany,Paid Social,Android
+4288,2026-01-25,USA,Paid Social,Android
+4289,2026-01-23,France,Search Ads,iOS
+4290,2026-01-10,France,Organic,Android
+4291,2026-01-03,Germany,Search Ads,iOS
+4292,2026-01-28,UK,Paid Social,Android
+4293,2026-01-15,USA,Search Ads,Android
+4294,2026-01-03,USA,Organic,Android
+4295,2026-01-28,USA,Search Ads,iOS
+4296,2026-01-30,USA,Search Ads,Android
+4297,2026-01-14,France,Paid Social,Android
+4298,2026-01-24,UK,Paid Social,Android
+4299,2026-01-02,USA,Organic,Android
+4300,2026-01-03,UK,Organic,Android
+4301,2026-01-09,Germany,Search Ads,Android
+4302,2026-01-20,USA,Paid Social,Android
+4303,2026-01-05,Germany,Search Ads,Android
+4304,2026-01-02,Germany,Search Ads,iOS
+4305,2026-01-21,France,Search Ads,Android
+4306,2026-01-24,France,Search Ads,iOS
+4307,2026-01-23,USA,Paid Social,iOS
+4308,2026-01-24,Spain,Paid Social,Android
+4309,2026-01-25,Germany,Organic,iOS
+4310,2026-01-19,France,Search Ads,Android
+4311,2026-01-16,UK,Referral,iOS
+4312,2026-01-26,UK,Paid Social,iOS
+4313,2026-01-11,UK,Referral,iOS
+4314,2026-01-03,Greece,Referral,Android
+4315,2026-01-23,USA,Paid Social,iOS
+4316,2026-01-09,UK,Search Ads,iOS
+4317,2026-01-30,USA,Paid Social,iOS
+4318,2026-01-13,UK,Organic,Android
+4319,2026-01-26,Greece,Organic,iOS
+4320,2026-01-02,Spain,Paid Social,iOS
+4321,2026-01-20,USA,Search Ads,Android
+4322,2026-01-14,Spain,Paid Social,iOS
+4323,2026-01-14,Germany,Search Ads,iOS
+4324,2026-01-08,Greece,Search Ads,iOS
+4325,2026-01-30,USA,Search Ads,Android
+4326,2026-01-12,USA,Organic,Android
+4327,2026-01-26,Greece,Paid Social,iOS
+4328,2026-01-13,France,Organic,Android
+4329,2026-01-02,USA,Organic,iOS
+4330,2026-01-27,USA,Organic,iOS
+4331,2026-01-06,Germany,Organic,Android
+4332,2026-01-09,USA,Organic,iOS
+4333,2026-01-26,UK,Paid Social,Android
+4334,2026-01-27,Spain,Paid Social,iOS
+4335,2026-01-28,Germany,Organic,iOS
+4336,2026-01-13,UK,Referral,Android
+4337,2026-01-23,Greece,Paid Social,Android
+4338,2026-01-10,USA,Referral,Android
+4339,2026-01-23,Spain,Paid Social,Android
+4340,2026-01-16,France,Organic,iOS
+4341,2026-01-02,USA,Referral,Android
+4342,2026-01-13,Spain,Referral,Android
+4343,2026-01-15,USA,Paid Social,Android
+4344,2026-01-08,UK,Paid Social,iOS
+4345,2026-01-12,USA,Paid Social,iOS
+4346,2026-01-16,Greece,Paid Social,Android
+4347,2026-01-02,UK,Search Ads,Android
+4348,2026-01-05,Germany,Paid Social,Android
+4349,2026-01-24,UK,Organic,Android
+4350,2026-01-11,Spain,Organic,Android
+4351,2026-01-19,Spain,Organic,iOS
+4352,2026-01-17,Germany,Organic,Android
+4353,2026-01-17,USA,Paid Social,Android
+4354,2026-01-13,Germany,Referral,iOS
+4355,2026-01-15,Greece,Organic,iOS
+4356,2026-01-25,UK,Paid Social,Android
+4357,2026-01-29,UK,Organic,Android
+4358,2026-01-08,UK,Paid Social,iOS
+4359,2026-01-21,UK,Paid Social,Android
+4360,2026-01-30,Greece,Paid Social,iOS
+4361,2026-01-01,UK,Referral,iOS
+4362,2026-01-24,Spain,Referral,iOS
+4363,2026-01-15,Greece,Search Ads,Android
+4364,2026-01-30,UK,Search Ads,Android
+4365,2026-01-18,USA,Paid Social,iOS
+4366,2026-01-26,Germany,Paid Social,Android
+4367,2026-01-05,USA,Paid Social,Android
+4368,2026-01-05,Greece,Search Ads,Android
+4369,2026-01-28,USA,Organic,Android
+4370,2026-01-16,USA,Organic,iOS
+4371,2026-01-17,USA,Organic,iOS
+4372,2026-01-06,USA,Paid Social,iOS
+4373,2026-01-07,Germany,Search Ads,Android
+4374,2026-01-25,Germany,Organic,iOS
+4375,2026-01-10,UK,Paid Social,iOS
+4376,2026-01-18,USA,Paid Social,Android
+4377,2026-01-10,Greece,Search Ads,iOS
+4378,2026-01-08,UK,Organic,Android
+4379,2026-01-05,USA,Organic,Android
+4380,2026-01-28,Greece,Paid Social,iOS
+4381,2026-01-29,Greece,Paid Social,Android
+4382,2026-01-04,USA,Search Ads,Android
+4383,2026-01-11,Germany,Paid Social,iOS
+4384,2026-01-17,France,Referral,Android
+4385,2026-01-12,Spain,Paid Social,Android
+4386,2026-01-22,Spain,Paid Social,Android
+4387,2026-01-08,Germany,Referral,iOS
+4388,2026-01-02,UK,Organic,iOS
+4389,2026-01-11,USA,Search Ads,Android
+4390,2026-01-18,USA,Organic,iOS
+4391,2026-01-06,USA,Paid Social,Android
+4392,2026-01-25,UK,Organic,Android
+4393,2026-01-01,Greece,Paid Social,Android
+4394,2026-01-03,UK,Search Ads,Android
+4395,2026-01-16,UK,Organic,Android
+4396,2026-01-16,Greece,Organic,iOS
+4397,2026-01-09,Spain,Paid Social,iOS
+4398,2026-01-08,Greece,Organic,iOS
+4399,2026-01-03,USA,Paid Social,iOS
+4400,2026-01-20,Spain,Referral,Android
+4401,2026-01-12,Germany,Organic,Android
+4402,2026-01-04,USA,Paid Social,Android
+4403,2026-01-12,USA,Paid Social,Android
+4404,2026-01-29,UK,Organic,iOS
+4405,2026-01-08,Germany,Organic,Android
+4406,2026-01-27,France,Search Ads,Android
+4407,2026-01-08,USA,Paid Social,Android
+4408,2026-01-06,France,Search Ads,iOS
+4409,2026-01-08,Spain,Paid Social,Android
+4410,2026-01-10,Germany,Paid Social,iOS
+4411,2026-01-04,USA,Referral,Android
+4412,2026-01-18,USA,Referral,Android
+4413,2026-01-11,USA,Referral,Android
+4414,2026-01-22,USA,Organic,iOS
+4415,2026-01-15,USA,Referral,iOS
+4416,2026-01-14,France,Search Ads,Android
+4417,2026-01-15,UK,Search Ads,Android
+4418,2026-01-05,USA,Search Ads,Android
+4419,2026-01-22,UK,Referral,Android
+4420,2026-01-04,USA,Paid Social,Android
+4421,2026-01-22,France,Search Ads,Android
+4422,2026-01-30,France,Search Ads,iOS
+4423,2026-01-23,Germany,Search Ads,iOS
+4424,2026-01-14,USA,Search Ads,iOS
+4425,2026-01-10,UK,Organic,iOS
+4426,2026-01-27,UK,Paid Social,iOS
+4427,2026-01-08,UK,Paid Social,iOS
+4428,2026-01-15,Spain,Search Ads,Android
+4429,2026-01-24,UK,Search Ads,Android
+4430,2026-01-28,Spain,Search Ads,Android
+4431,2026-01-28,UK,Search Ads,iOS
+4432,2026-01-03,USA,Paid Social,Android
+4433,2026-01-27,USA,Organic,Android
+4434,2026-01-04,USA,Paid Social,Android
+4435,2026-01-18,USA,Referral,iOS
+4436,2026-01-28,USA,Paid Social,Android
+4437,2026-01-20,Spain,Referral,iOS
+4438,2026-01-29,USA,Referral,Android
+4439,2026-01-11,Greece,Paid Social,iOS
+4440,2026-01-10,UK,Search Ads,Android
+4441,2026-01-10,USA,Paid Social,iOS
+4442,2026-01-11,Germany,Paid Social,Android
+4443,2026-01-21,USA,Organic,Android
+4444,2026-01-14,USA,Organic,iOS
+4445,2026-01-23,Germany,Organic,iOS
+4446,2026-01-13,France,Paid Social,iOS
+4447,2026-01-10,USA,Organic,iOS
+4448,2026-01-06,USA,Paid Social,Android
+4449,2026-01-17,USA,Paid Social,Android
+4450,2026-01-27,France,Paid Social,Android
+4451,2026-01-26,USA,Referral,iOS
+4452,2026-01-08,Spain,Paid Social,iOS
+4453,2026-01-15,Greece,Organic,iOS
+4454,2026-01-22,USA,Referral,iOS
+4455,2026-01-19,USA,Search Ads,iOS
+4456,2026-01-03,Germany,Search Ads,Android
+4457,2026-01-18,UK,Search Ads,Android
+4458,2026-01-02,USA,Organic,Android
+4459,2026-01-04,Germany,Search Ads,iOS
+4460,2026-01-20,Spain,Organic,Android
+4461,2026-01-04,Germany,Paid Social,iOS
+4462,2026-01-11,UK,Organic,iOS
+4463,2026-01-18,USA,Search Ads,Android
+4464,2026-01-20,Germany,Organic,iOS
+4465,2026-01-14,Greece,Organic,Android
+4466,2026-01-03,USA,Organic,iOS
+4467,2026-01-24,USA,Search Ads,Android
+4468,2026-01-29,UK,Organic,Android
+4469,2026-01-27,USA,Paid Social,Android
+4470,2026-01-23,USA,Paid Social,Android
+4471,2026-01-13,France,Search Ads,iOS
+4472,2026-01-27,Germany,Organic,iOS
+4473,2026-01-15,UK,Referral,iOS
+4474,2026-01-05,Spain,Paid Social,Android
+4475,2026-01-26,USA,Organic,iOS
+4476,2026-01-10,Greece,Organic,Android
+4477,2026-01-29,France,Organic,Android
+4478,2026-01-12,UK,Paid Social,iOS
+4479,2026-01-27,France,Organic,iOS
+4480,2026-01-17,USA,Referral,iOS
+4481,2026-01-15,Spain,Paid Social,iOS
+4482,2026-01-09,Spain,Organic,Android
+4483,2026-01-26,UK,Paid Social,Android
+4484,2026-01-02,France,Organic,Android
+4485,2026-01-15,UK,Organic,Android
+4486,2026-01-12,USA,Paid Social,Android
+4487,2026-01-17,USA,Organic,Android
+4488,2026-01-08,Greece,Organic,Android
+4489,2026-01-20,Greece,Referral,Android
+4490,2026-01-12,Greece,Search Ads,iOS
+4491,2026-01-06,Greece,Referral,Android
+4492,2026-01-06,UK,Organic,Android
+4493,2026-01-21,Spain,Referral,iOS
+4494,2026-01-08,USA,Paid Social,iOS
+4495,2026-01-10,France,Organic,Android
+4496,2026-01-19,France,Search Ads,Android
+4497,2026-01-10,USA,Organic,iOS
+4498,2026-01-12,Germany,Paid Social,iOS
+4499,2026-01-08,France,Search Ads,Android
+4500,2026-01-11,USA,Paid Social,Android
+4501,2026-01-21,USA,Paid Social,Android
+4502,2026-01-17,Spain,Paid Social,Android
+4503,2026-01-30,USA,Organic,Android
+4504,2026-01-24,USA,Referral,iOS
+4505,2026-01-01,France,Organic,Android
+4506,2026-01-12,Germany,Organic,Android
+4507,2026-01-09,France,Organic,iOS
+4508,2026-01-18,Greece,Referral,Android
+4509,2026-01-08,Greece,Search Ads,iOS
+4510,2026-01-29,USA,Paid Social,Android
+4511,2026-01-09,Greece,Referral,Android
+4512,2026-01-16,Spain,Organic,Android
+4513,2026-01-04,Greece,Referral,iOS
+4514,2026-01-28,USA,Organic,iOS
+4515,2026-01-28,UK,Paid Social,iOS
+4516,2026-01-24,Spain,Organic,Android
+4517,2026-01-11,Germany,Referral,iOS
+4518,2026-01-02,Greece,Referral,Android
+4519,2026-01-22,Greece,Paid Social,iOS
+4520,2026-01-13,USA,Organic,Android
+4521,2026-01-30,Spain,Organic,iOS
+4522,2026-01-21,Spain,Paid Social,Android
+4523,2026-01-17,UK,Paid Social,Android
+4524,2026-01-30,Germany,Organic,iOS
+4525,2026-01-25,Greece,Search Ads,Android
+4526,2026-01-14,USA,Paid Social,Android
+4527,2026-01-01,USA,Referral,iOS
+4528,2026-01-03,UK,Paid Social,Android
+4529,2026-01-14,USA,Paid Social,Android
+4530,2026-01-17,France,Paid Social,iOS
+4531,2026-01-01,Greece,Organic,iOS
+4532,2026-01-04,UK,Paid Social,Android
+4533,2026-01-22,UK,Search Ads,Android
+4534,2026-01-23,Greece,Organic,Android
+4535,2026-01-01,UK,Paid Social,Android
+4536,2026-01-16,USA,Referral,iOS
+4537,2026-01-03,Greece,Paid Social,iOS
+4538,2026-01-22,USA,Paid Social,Android
+4539,2026-01-26,France,Search Ads,Android
+4540,2026-01-27,Spain,Paid Social,iOS
+4541,2026-01-18,USA,Organic,Android
+4542,2026-01-19,UK,Search Ads,iOS
+4543,2026-01-28,Greece,Referral,Android
+4544,2026-01-19,UK,Organic,Android
+4545,2026-01-14,Spain,Organic,iOS
+4546,2026-01-23,Spain,Search Ads,iOS
+4547,2026-01-18,Germany,Paid Social,Android
+4548,2026-01-26,UK,Paid Social,iOS
+4549,2026-01-16,USA,Paid Social,Android
+4550,2026-01-27,UK,Search Ads,Android
+4551,2026-01-02,Spain,Paid Social,Android
+4552,2026-01-02,UK,Organic,Android
+4553,2026-01-03,Germany,Organic,iOS
+4554,2026-01-17,Germany,Paid Social,Android
+4555,2026-01-22,Greece,Referral,Android
+4556,2026-01-07,Germany,Paid Social,Android
+4557,2026-01-05,France,Paid Social,iOS
+4558,2026-01-26,Greece,Referral,iOS
+4559,2026-01-23,USA,Paid Social,Android
+4560,2026-01-20,Germany,Paid Social,Android
+4561,2026-01-15,UK,Organic,iOS
+4562,2026-01-13,Greece,Search Ads,Android
+4563,2026-01-01,UK,Search Ads,iOS
+4564,2026-01-06,Greece,Search Ads,Android
+4565,2026-01-27,Germany,Paid Social,iOS
+4566,2026-01-11,France,Paid Social,Android
+4567,2026-01-22,USA,Organic,Android
+4568,2026-01-22,Spain,Referral,Android
+4569,2026-01-10,Germany,Organic,Android
+4570,2026-01-07,USA,Paid Social,Android
+4571,2026-01-21,USA,Search Ads,iOS
+4572,2026-01-03,UK,Organic,Android
+4573,2026-01-15,UK,Paid Social,Android
+4574,2026-01-27,USA,Organic,Android
+4575,2026-01-22,France,Paid Social,Android
+4576,2026-01-23,Germany,Referral,Android
+4577,2026-01-03,UK,Paid Social,Android
+4578,2026-01-06,Spain,Referral,iOS
+4579,2026-01-09,Greece,Organic,iOS
+4580,2026-01-09,Spain,Paid Social,Android
+4581,2026-01-06,France,Referral,iOS
+4582,2026-01-30,France,Referral,Android
+4583,2026-01-05,France,Paid Social,Android
+4584,2026-01-22,UK,Search Ads,iOS
+4585,2026-01-18,USA,Referral,iOS
+4586,2026-01-19,France,Search Ads,Android
+4587,2026-01-07,USA,Paid Social,Android
+4588,2026-01-10,UK,Organic,Android
+4589,2026-01-19,UK,Organic,Android
+4590,2026-01-09,UK,Paid Social,iOS
+4591,2026-01-21,Germany,Paid Social,Android
+4592,2026-01-02,USA,Organic,iOS
+4593,2026-01-03,France,Organic,iOS
+4594,2026-01-22,France,Paid Social,Android
+4595,2026-01-19,USA,Paid Social,iOS
+4596,2026-01-02,UK,Paid Social,iOS
+4597,2026-01-27,Germany,Paid Social,Android
+4598,2026-01-01,UK,Organic,Android
+4599,2026-01-29,UK,Referral,iOS
+4600,2026-01-22,Greece,Paid Social,iOS
+4601,2026-01-30,UK,Organic,Android
+4602,2026-01-29,UK,Paid Social,iOS
+4603,2026-01-10,USA,Paid Social,iOS
+4604,2026-01-23,Greece,Paid Social,iOS
+4605,2026-01-07,UK,Paid Social,Android
+4606,2026-01-15,Greece,Paid Social,Android
+4607,2026-01-08,USA,Search Ads,iOS
+4608,2026-01-15,USA,Organic,Android
+4609,2026-01-27,UK,Paid Social,Android
+4610,2026-01-14,Greece,Organic,Android
+4611,2026-01-03,Spain,Paid Social,Android
+4612,2026-01-10,USA,Paid Social,iOS
+4613,2026-01-24,USA,Search Ads,Android
+4614,2026-01-16,USA,Organic,iOS
+4615,2026-01-17,France,Paid Social,Android
+4616,2026-01-13,France,Paid Social,iOS
+4617,2026-01-09,Germany,Paid Social,Android
+4618,2026-01-18,USA,Search Ads,Android
+4619,2026-01-19,UK,Organic,iOS
+4620,2026-01-27,USA,Paid Social,iOS
+4621,2026-01-19,Germany,Paid Social,Android
+4622,2026-01-30,Greece,Search Ads,Android
+4623,2026-01-25,Spain,Organic,Android
+4624,2026-01-03,France,Referral,iOS
+4625,2026-01-12,UK,Referral,Android
+4626,2026-01-12,Spain,Search Ads,iOS
+4627,2026-01-01,UK,Organic,Android
+4628,2026-01-06,Germany,Search Ads,iOS
+4629,2026-01-23,France,Organic,Android
+4630,2026-01-11,UK,Referral,Android
+4631,2026-01-05,Germany,Paid Social,iOS
+4632,2026-01-09,USA,Organic,Android
+4633,2026-01-09,Greece,Paid Social,iOS
+4634,2026-01-06,Germany,Search Ads,Android
+4635,2026-01-04,UK,Referral,Android
+4636,2026-01-23,USA,Paid Social,iOS
+4637,2026-01-25,Greece,Paid Social,iOS
+4638,2026-01-15,UK,Search Ads,Android
+4639,2026-01-19,USA,Search Ads,Android
+4640,2026-01-28,UK,Search Ads,Android
+4641,2026-01-26,Germany,Paid Social,iOS
+4642,2026-01-01,USA,Paid Social,Android
+4643,2026-01-29,France,Referral,Android
+4644,2026-01-03,Greece,Organic,Android
+4645,2026-01-01,France,Paid Social,iOS
+4646,2026-01-13,USA,Organic,iOS
+4647,2026-01-23,UK,Paid Social,iOS
+4648,2026-01-03,France,Search Ads,Android
+4649,2026-01-09,USA,Organic,Android
+4650,2026-01-08,USA,Paid Social,Android
+4651,2026-01-12,USA,Organic,iOS
+4652,2026-01-30,USA,Referral,Android
+4653,2026-01-10,Spain,Search Ads,iOS
+4654,2026-01-07,USA,Paid Social,Android
+4655,2026-01-04,France,Search Ads,iOS
+4656,2026-01-06,USA,Organic,Android
+4657,2026-01-04,France,Search Ads,Android
+4658,2026-01-18,Spain,Search Ads,iOS
+4659,2026-01-13,UK,Organic,iOS
+4660,2026-01-15,UK,Referral,Android
+4661,2026-01-25,USA,Organic,iOS
+4662,2026-01-18,Germany,Paid Social,iOS
+4663,2026-01-05,USA,Organic,Android
+4664,2026-01-12,France,Search Ads,Android
+4665,2026-01-10,Spain,Organic,iOS
+4666,2026-01-25,Germany,Organic,iOS
+4667,2026-01-10,USA,Paid Social,Android
+4668,2026-01-05,UK,Referral,Android
+4669,2026-01-23,USA,Organic,iOS
+4670,2026-01-13,Greece,Paid Social,Android
+4671,2026-01-03,USA,Paid Social,iOS
+4672,2026-01-21,USA,Search Ads,iOS
+4673,2026-01-07,USA,Organic,Android
+4674,2026-01-27,USA,Paid Social,Android
+4675,2026-01-25,Germany,Referral,Android
+4676,2026-01-12,Greece,Paid Social,Android
+4677,2026-01-17,Greece,Paid Social,iOS
+4678,2026-01-18,Spain,Referral,iOS
+4679,2026-01-20,Spain,Paid Social,iOS
+4680,2026-01-03,UK,Paid Social,Android
+4681,2026-01-10,UK,Paid Social,iOS
+4682,2026-01-06,Germany,Search Ads,Android
+4683,2026-01-21,USA,Referral,iOS
+4684,2026-01-03,Germany,Paid Social,Android
+4685,2026-01-16,Greece,Paid Social,Android
+4686,2026-01-22,Germany,Paid Social,Android
+4687,2026-01-29,UK,Organic,Android
+4688,2026-01-09,UK,Organic,iOS
+4689,2026-01-01,UK,Organic,Android
+4690,2026-01-22,USA,Organic,Android
+4691,2026-01-01,USA,Search Ads,iOS
+4692,2026-01-02,UK,Organic,Android
+4693,2026-01-30,USA,Organic,Android
+4694,2026-01-26,Germany,Paid Social,Android
+4695,2026-01-22,France,Organic,Android
+4696,2026-01-26,Spain,Organic,iOS
+4697,2026-01-03,Greece,Organic,Android
+4698,2026-01-03,France,Organic,Android
+4699,2026-01-10,USA,Paid Social,Android
+4700,2026-01-01,USA,Search Ads,iOS
+4701,2026-01-27,Germany,Referral,iOS
+4702,2026-01-02,UK,Search Ads,Android
+4703,2026-01-17,Greece,Paid Social,iOS
+4704,2026-01-26,Spain,Referral,Android
+4705,2026-01-23,USA,Paid Social,Android
+4706,2026-01-08,Germany,Paid Social,iOS
+4707,2026-01-15,USA,Paid Social,iOS
+4708,2026-01-17,Greece,Paid Social,Android
+4709,2026-01-24,UK,Paid Social,iOS
+4710,2026-01-13,USA,Organic,iOS
+4711,2026-01-09,USA,Search Ads,iOS
+4712,2026-01-24,France,Organic,iOS
+4713,2026-01-27,USA,Search Ads,Android
+4714,2026-01-15,USA,Referral,iOS
+4715,2026-01-01,France,Paid Social,Android
+4716,2026-01-16,Greece,Organic,Android
+4717,2026-01-27,USA,Paid Social,Android
+4718,2026-01-30,USA,Paid Social,iOS
+4719,2026-01-13,UK,Referral,Android
+4720,2026-01-05,UK,Search Ads,Android
+4721,2026-01-18,UK,Search Ads,iOS
+4722,2026-01-25,UK,Paid Social,Android
+4723,2026-01-29,USA,Search Ads,Android
+4724,2026-01-02,Greece,Search Ads,Android
+4725,2026-01-09,USA,Organic,iOS
+4726,2026-01-15,Greece,Organic,Android
+4727,2026-01-03,Greece,Organic,Android
+4728,2026-01-27,UK,Paid Social,Android
+4729,2026-01-04,UK,Referral,iOS
+4730,2026-01-20,Spain,Paid Social,iOS
+4731,2026-01-28,UK,Paid Social,Android
+4732,2026-01-21,UK,Referral,iOS
+4733,2026-01-23,UK,Organic,iOS
+4734,2026-01-08,Germany,Organic,iOS
+4735,2026-01-25,USA,Referral,Android
+4736,2026-01-13,France,Referral,Android
+4737,2026-01-02,Germany,Search Ads,iOS
+4738,2026-01-11,USA,Organic,Android
+4739,2026-01-11,Germany,Referral,Android
+4740,2026-01-16,France,Search Ads,Android
+4741,2026-01-08,USA,Search Ads,Android
+4742,2026-01-14,UK,Organic,iOS
+4743,2026-01-13,USA,Paid Social,Android
+4744,2026-01-10,France,Search Ads,iOS
+4745,2026-01-21,Germany,Referral,iOS
+4746,2026-01-10,Spain,Paid Social,Android
+4747,2026-01-23,France,Paid Social,Android
+4748,2026-01-08,UK,Search Ads,Android
+4749,2026-01-26,France,Paid Social,Android
+4750,2026-01-11,USA,Paid Social,iOS
+4751,2026-01-02,USA,Organic,iOS
+4752,2026-01-05,USA,Organic,iOS
+4753,2026-01-25,France,Search Ads,iOS
+4754,2026-01-27,USA,Organic,Android
+4755,2026-01-07,USA,Organic,iOS
+4756,2026-01-19,Greece,Referral,Android
+4757,2026-01-18,Germany,Search Ads,Android
+4758,2026-01-05,Spain,Organic,Android
+4759,2026-01-14,USA,Paid Social,Android
+4760,2026-01-21,Greece,Search Ads,iOS
+4761,2026-01-30,France,Paid Social,iOS
+4762,2026-01-26,France,Paid Social,Android
+4763,2026-01-03,USA,Paid Social,Android
+4764,2026-01-08,Greece,Organic,Android
+4765,2026-01-14,USA,Search Ads,iOS
+4766,2026-01-05,Greece,Organic,Android
+4767,2026-01-18,UK,Paid Social,Android
+4768,2026-01-01,USA,Organic,Android
+4769,2026-01-04,Spain,Organic,iOS
+4770,2026-01-02,Germany,Organic,iOS
+4771,2026-01-09,France,Referral,Android
+4772,2026-01-23,Spain,Organic,Android
+4773,2026-01-06,Greece,Organic,Android
+4774,2026-01-30,UK,Organic,iOS
+4775,2026-01-09,USA,Search Ads,Android
+4776,2026-01-02,France,Paid Social,iOS
+4777,2026-01-11,Germany,Referral,iOS
+4778,2026-01-23,USA,Search Ads,Android
+4779,2026-01-04,USA,Paid Social,Android
+4780,2026-01-03,USA,Search Ads,Android
+4781,2026-01-26,USA,Organic,Android
+4782,2026-01-18,Greece,Referral,iOS
+4783,2026-01-11,UK,Referral,iOS
+4784,2026-01-23,Greece,Organic,Android
+4785,2026-01-26,Spain,Paid Social,iOS
+4786,2026-01-11,Spain,Organic,Android
+4787,2026-01-17,France,Paid Social,Android
+4788,2026-01-01,Greece,Search Ads,iOS
+4789,2026-01-10,USA,Referral,Android
+4790,2026-01-18,UK,Paid Social,Android
+4791,2026-01-06,Germany,Search Ads,iOS
+4792,2026-01-30,UK,Search Ads,Android
+4793,2026-01-30,France,Organic,iOS
+4794,2026-01-08,Greece,Paid Social,Android
+4795,2026-01-12,USA,Search Ads,Android
+4796,2026-01-06,Spain,Search Ads,iOS
+4797,2026-01-16,USA,Referral,Android
+4798,2026-01-04,Greece,Organic,Android
+4799,2026-01-12,Spain,Organic,Android
+4800,2026-01-17,USA,Organic,Android
+4801,2026-01-19,Germany,Organic,Android
+4802,2026-01-18,USA,Paid Social,Android
+4803,2026-01-07,France,Referral,Android
+4804,2026-01-24,Germany,Paid Social,Android
+4805,2026-01-21,USA,Search Ads,iOS
+4806,2026-01-23,Germany,Paid Social,iOS
+4807,2026-01-15,Greece,Paid Social,Android
+4808,2026-01-27,France,Search Ads,iOS
+4809,2026-01-12,Greece,Search Ads,iOS
+4810,2026-01-25,Germany,Paid Social,iOS
+4811,2026-01-07,Germany,Referral,iOS
+4812,2026-01-08,UK,Paid Social,Android
+4813,2026-01-16,Germany,Organic,Android
+4814,2026-01-17,USA,Paid Social,iOS
+4815,2026-01-23,UK,Search Ads,Android
+4816,2026-01-09,UK,Paid Social,iOS
+4817,2026-01-27,France,Search Ads,iOS
+4818,2026-01-10,Spain,Paid Social,Android
+4819,2026-01-17,Germany,Paid Social,Android
+4820,2026-01-28,UK,Referral,iOS
+4821,2026-01-17,Greece,Paid Social,Android
+4822,2026-01-21,Greece,Paid Social,iOS
+4823,2026-01-28,Germany,Organic,iOS
+4824,2026-01-30,Spain,Paid Social,Android
+4825,2026-01-15,USA,Paid Social,Android
+4826,2026-01-13,UK,Organic,Android
+4827,2026-01-06,Spain,Paid Social,iOS
+4828,2026-01-17,Germany,Organic,Android
+4829,2026-01-28,UK,Organic,Android
+4830,2026-01-15,Germany,Paid Social,Android
+4831,2026-01-11,UK,Organic,Android
+4832,2026-01-04,France,Paid Social,Android
+4833,2026-01-12,Germany,Search Ads,Android
+4834,2026-01-08,USA,Paid Social,iOS
+4835,2026-01-30,Germany,Organic,Android
+4836,2026-01-16,Spain,Paid Social,iOS
+4837,2026-01-05,USA,Organic,iOS
+4838,2026-01-03,Germany,Paid Social,iOS
+4839,2026-01-26,Greece,Search Ads,iOS
+4840,2026-01-28,Spain,Paid Social,Android
+4841,2026-01-23,USA,Paid Social,Android
+4842,2026-01-04,UK,Referral,Android
+4843,2026-01-03,France,Organic,Android
+4844,2026-01-06,Greece,Referral,Android
+4845,2026-01-23,UK,Search Ads,Android
+4846,2026-01-23,USA,Paid Social,Android
+4847,2026-01-26,UK,Organic,iOS
+4848,2026-01-03,Germany,Organic,Android
+4849,2026-01-05,UK,Referral,Android
+4850,2026-01-28,Greece,Organic,Android
+4851,2026-01-28,Greece,Referral,Android
+4852,2026-01-22,UK,Paid Social,Android
+4853,2026-01-04,Spain,Paid Social,Android
+4854,2026-01-03,USA,Paid Social,Android
+4855,2026-01-02,Germany,Organic,iOS
+4856,2026-01-21,Germany,Paid Social,iOS
+4857,2026-01-26,USA,Referral,Android
+4858,2026-01-19,Greece,Organic,Android
+4859,2026-01-08,UK,Referral,iOS
+4860,2026-01-23,USA,Referral,iOS
+4861,2026-01-02,Germany,Organic,iOS
+4862,2026-01-25,France,Paid Social,Android
+4863,2026-01-27,France,Organic,Android
+4864,2026-01-22,France,Paid Social,Android
+4865,2026-01-27,UK,Referral,iOS
+4866,2026-01-18,Greece,Referral,Android
+4867,2026-01-15,UK,Referral,iOS
+4868,2026-01-10,France,Organic,Android
+4869,2026-01-28,Spain,Paid Social,iOS
+4870,2026-01-21,Spain,Organic,Android
+4871,2026-01-06,UK,Referral,Android
+4872,2026-01-29,France,Organic,Android
+4873,2026-01-02,USA,Organic,iOS
+4874,2026-01-18,France,Organic,Android
+4875,2026-01-06,USA,Organic,Android
+4876,2026-01-20,Greece,Organic,iOS
+4877,2026-01-13,Greece,Organic,iOS
+4878,2026-01-14,Spain,Referral,iOS
+4879,2026-01-21,Germany,Search Ads,iOS
+4880,2026-01-23,Germany,Organic,Android
+4881,2026-01-12,Germany,Search Ads,iOS
+4882,2026-01-30,Germany,Paid Social,Android
+4883,2026-01-15,Spain,Search Ads,iOS
+4884,2026-01-05,Greece,Paid Social,iOS
+4885,2026-01-01,Greece,Paid Social,Android
+4886,2026-01-07,France,Paid Social,Android
+4887,2026-01-21,USA,Organic,iOS
+4888,2026-01-17,Greece,Paid Social,iOS
+4889,2026-01-11,Greece,Search Ads,iOS
+4890,2026-01-15,UK,Search Ads,iOS
+4891,2026-01-26,UK,Paid Social,Android
+4892,2026-01-18,Greece,Paid Social,Android
+4893,2026-01-02,UK,Search Ads,Android
+4894,2026-01-02,USA,Organic,Android
+4895,2026-01-15,France,Organic,Android
+4896,2026-01-13,France,Paid Social,iOS
+4897,2026-01-26,Germany,Organic,Android
+4898,2026-01-18,UK,Paid Social,iOS
+4899,2026-01-23,Spain,Organic,iOS
+4900,2026-01-18,France,Paid Social,Android
+4901,2026-01-11,USA,Search Ads,iOS
+4902,2026-01-20,UK,Search Ads,iOS
+4903,2026-01-19,UK,Search Ads,Android
+4904,2026-01-22,USA,Paid Social,Android
+4905,2026-01-06,USA,Referral,Android
+4906,2026-01-20,Greece,Search Ads,iOS
+4907,2026-01-09,Spain,Paid Social,Android
+4908,2026-01-24,USA,Organic,Android
+4909,2026-01-24,USA,Paid Social,iOS
+4910,2026-01-19,UK,Paid Social,iOS
+4911,2026-01-29,France,Search Ads,iOS
+4912,2026-01-17,USA,Search Ads,iOS
+4913,2026-01-01,Greece,Referral,Android
+4914,2026-01-19,USA,Referral,Android
+4915,2026-01-24,USA,Paid Social,iOS
+4916,2026-01-04,France,Referral,Android
+4917,2026-01-04,UK,Referral,Android
+4918,2026-01-09,France,Organic,iOS
+4919,2026-01-26,Germany,Paid Social,Android
+4920,2026-01-16,Greece,Organic,Android
+4921,2026-01-30,Greece,Organic,Android
+4922,2026-01-27,UK,Organic,iOS
+4923,2026-01-17,UK,Paid Social,Android
+4924,2026-01-21,Germany,Organic,Android
+4925,2026-01-10,USA,Organic,iOS
+4926,2026-01-03,UK,Organic,iOS
+4927,2026-01-12,Spain,Search Ads,Android
+4928,2026-01-18,UK,Referral,Android
+4929,2026-01-06,USA,Referral,Android
+4930,2026-01-07,Spain,Paid Social,Android
+4931,2026-01-01,France,Organic,Android
+4932,2026-01-23,USA,Referral,Android
+4933,2026-01-27,USA,Organic,Android
+4934,2026-01-25,Greece,Referral,Android
+4935,2026-01-12,Greece,Search Ads,Android
+4936,2026-01-18,Germany,Paid Social,iOS
+4937,2026-01-29,Greece,Organic,Android
+4938,2026-01-18,Germany,Organic,Android
+4939,2026-01-09,UK,Paid Social,Android
+4940,2026-01-11,Spain,Paid Social,iOS
+4941,2026-01-22,France,Search Ads,Android
+4942,2026-01-14,France,Paid Social,Android
+4943,2026-01-26,USA,Paid Social,iOS
+4944,2026-01-26,UK,Organic,iOS
+4945,2026-01-02,Greece,Paid Social,iOS
+4946,2026-01-22,USA,Organic,Android
+4947,2026-01-12,USA,Search Ads,Android
+4948,2026-01-16,Germany,Paid Social,Android
+4949,2026-01-08,Germany,Search Ads,Android
+4950,2026-01-12,Germany,Paid Social,Android
+4951,2026-01-10,UK,Organic,Android
+4952,2026-01-02,UK,Search Ads,Android
+4953,2026-01-24,Germany,Search Ads,iOS
+4954,2026-01-05,USA,Search Ads,Android
+4955,2026-01-12,Spain,Paid Social,Android
+4956,2026-01-06,USA,Referral,iOS
+4957,2026-01-05,USA,Organic,iOS
+4958,2026-01-12,France,Paid Social,Android
+4959,2026-01-28,Greece,Search Ads,iOS
+4960,2026-01-29,USA,Organic,Android
+4961,2026-01-12,Germany,Search Ads,iOS
+4962,2026-01-16,USA,Paid Social,Android
+4963,2026-01-30,Greece,Organic,iOS
+4964,2026-01-08,Spain,Organic,Android
+4965,2026-01-29,Spain,Search Ads,iOS
+4966,2026-01-04,Greece,Search Ads,Android
+4967,2026-01-07,UK,Organic,Android
+4968,2026-01-11,UK,Organic,Android
+4969,2026-01-02,France,Organic,iOS
+4970,2026-01-25,USA,Organic,Android
+4971,2026-01-26,UK,Search Ads,iOS
+4972,2026-01-12,France,Organic,Android
+4973,2026-01-26,Germany,Organic,iOS
+4974,2026-01-24,Germany,Organic,iOS
+4975,2026-01-25,Germany,Paid Social,Android
+4976,2026-01-25,USA,Search Ads,iOS
+4977,2026-01-18,Germany,Search Ads,iOS
+4978,2026-01-04,UK,Paid Social,iOS
+4979,2026-01-28,Germany,Referral,Android
+4980,2026-01-19,Spain,Paid Social,iOS
+4981,2026-01-28,USA,Referral,Android
+4982,2026-01-29,Spain,Paid Social,Android
+4983,2026-01-06,USA,Organic,Android
+4984,2026-01-13,France,Search Ads,iOS
+4985,2026-01-06,UK,Paid Social,iOS
+4986,2026-01-02,France,Search Ads,Android
+4987,2026-01-29,UK,Organic,Android
+4988,2026-01-28,Greece,Paid Social,Android
+4989,2026-01-28,UK,Referral,Android
+4990,2026-01-27,Greece,Organic,iOS
+4991,2026-01-20,Spain,Organic,iOS
+4992,2026-01-16,Spain,Organic,iOS
+4993,2026-01-30,France,Paid Social,iOS
+4994,2026-01-17,Greece,Search Ads,Android
+4995,2026-01-20,France,Paid Social,Android
+4996,2026-01-07,USA,Referral,Android
+4997,2026-01-23,UK,Paid Social,iOS
+4998,2026-01-25,USA,Paid Social,iOS
+4999,2026-01-21,USA,Organic,Android
+5000,2026-01-15,Greece,Organic,Android

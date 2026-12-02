@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: stg_players
+    description: "Cleaned staging model containing player information."
+    columns:
+      - name: player_id
+        description: "Unique identifier for each player."
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_activity
+    description: "Cleaned staging model containing player activity information."
+    columns:
+      - name: player_id
+        description: "Identifier of the player associated with the activity record."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_players')
+                field: player_id
+
+
+  - name: stg_events
+    description: "Cleaned staging model containing player event information."
+    columns:
+      - name: event_id
+        description: "Unique identifier for each recorded event."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: player_id
+        description: "Identifier of the player associated with the event."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_players')
+                field: player_id
+
+  - name: stg_purchases
+    description: "Cleaned staging model containing player purchase information."
+    columns:
+      - name: transaction_id
+        description: "Unique identifier for each purchase transaction."
+        data_tests:
+          - unique
+          - not_null
+
+      - name: player_id
+        description: "Identifier of the player associated with the purchase."
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_players')
+                field: player_id
